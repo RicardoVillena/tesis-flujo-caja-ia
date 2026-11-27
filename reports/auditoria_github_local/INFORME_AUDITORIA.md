@@ -125,8 +125,22 @@ Debe **ignorar** la mitad superior del `README.md` raíz como fuente de técnica
 En `feature/consolidacion-cientifica-github`, sobre la base `32d459a`. Los commits figuran en `git log origin/sprint-09-variantes-importancia..feature/consolidacion-cientifica-github`.
 
 **M. ¿Se realizó el push y cuál es su resultado verificable?**
-Ver la sección «Publicación», que se completa después del push.
+Sí. Detalle en la sección «Publicación».
 
 ## Publicación
 
-*(pendiente)*
+- **Push** de `feature/consolidacion-cientifica-github` a `origin`, sin `--force` ni merge: la rama se creó nueva (`* [new branch]`).
+- **Verificación posterior:** `git ls-remote` y la API de GitHub devuelven, para esa rama, el mismo commit que el local, `8c08fcfbf6c8d683ec507dbad66419251448f428`. Este informe se añadió después en un commit de avance rápido.
+- **Las demás ramas no cambiaron:** `main` `b74a5d7077`, `sprint-09-variantes-importancia` `32d459a848`, `sprint-06-data-modeling` `b286885200`, `feature-engineering` `485d2ce6e7`, `feature-engineering-semana5-presentacion` `83484e6be5`, `eda-2005-2025` `ce5ca109c4`. La rama predeterminada sigue siendo `main`.
+- **Commits de la rama**, sobre `32d459a`:
+  1. `220def8`: herramientas de auditoría;
+  2. `db581cb`: auditoría y catálogos;
+  3. `8c08fcf`: documentación y aviso en el README;
+  4. el commit de este informe.
+- **Controles previos al push:**
+  - el diff solo modifica `README.md` (+4 líneas) y añade 24 archivos;
+  - no se tocó `data/`, `src/`, `tests/`, `notebooks/` ni los resultados existentes;
+  - 0 credenciales;
+  - archivo nuevo más grande: 0,5 MiB (`inventario.csv`);
+  - se retiraron de las salidas el nombre del equipo de auditoría y los datos ajenos a la tesis.
+- **Pull request:** no se abrió. Para integrar, el investigador puede abrirlo en `https://github.com/RicardoVillena/tesis-flujo-caja-ia/pull/new/feature/consolidacion-cientifica-github`.
