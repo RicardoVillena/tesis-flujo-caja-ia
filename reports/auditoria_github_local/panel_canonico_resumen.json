@@ -1,0 +1,33 @@
+{
+ "archivo": "data/processed/panel_financiero_macro_bursatil.csv",
+ "sha256": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+ "filas": 4221,
+ "columnas": 68,
+ "empresas": 336,
+ "ejercicios": [
+  2005,
+  2025
+ ],
+ "supervisadas": 3560,
+ "empresas_supervisadas": 309,
+ "por_moneda_y_particion": {
+  "D lares|entrenamiento": 353,
+  "D lares|prueba": 92,
+  "Soles|entrenamiento": 2516,
+  "Soles|prueba": 599
+ },
+ "por_tiposector_supervisadas": {
+  "DIVERSOS": 952,
+  "INDUSTRIALES": 755,
+  "SERVICIOS PUBLICOS": 431,
+  "MINERAS": 343,
+  "SEGUROS": 312,
+  "BANCOS": 254,
+  "AGRICOLAS": 249,
+  "FINANCIERAS": 180,
+  "A.F.P.": 79,
+  "INDUSTRIALES DEL TRABAJO": 5
+ },
+ "predictores_E2": 26,
+ "faltantes_pct_E2_entrenamiento": 11.11
+}

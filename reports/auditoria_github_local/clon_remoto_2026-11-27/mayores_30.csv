@@ -1,0 +1,31 @@
+ruta,bytes,grupo_publicacion,estado_git,riesgo
+data/raw/sectorial_documental/cosapi24corp.pdf,15525450,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_06/mejoras/predicciones_mejoras.csv,12796955,A,rastreado_sin_cambios,
+reports/ia07/trials.csv,7646282,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/luzdelsur24.pdf,5790832,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_documental/aceros24.pdf,5729427,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_09/experimento_final/predicciones.csv,5017862,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/inretail25.pdf,4707223,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_06/predicciones_baseline.csv,4668374,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/michell25.pdf,4631970,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_08/ablacion/predicciones_validacion.csv,4494545,A,rastreado_sin_cambios,
+data/raw/sectorial_fase3/sanjuan24.pdf,4173713,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_documental/saga24.pdf,3933623,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_documental/ferreycorp24.pdf,3531527,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/processed/panel_financiero_macro_bursatil.csv,3198858,B,rastreado_sin_cambios,derivado de SMV/BCRP/BVL; ODbL según data/README.md
+data/processed/panel_financiero_macroeconomico.csv,2876949,B,rastreado_sin_cambios,derivado de SMV/BCRP/BVL; ODbL según data/README.md
+data/raw/sectorial_fase3/laredo24.pdf,2702109,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/processed/features_financieras.csv,2514572,B,rastreado_sin_cambios,derivado de SMV/BCRP/BVL; ODbL según data/README.md
+reports/sprint_07/fase_3/catalogo_empresa_anio.csv,2370116,A,rastreado_sin_cambios,
+reports/sprint_07/enriquecimiento/catalogo_empresa_anio.csv,2362206,A,rastreado_sin_cambios,
+data/raw/sectorial_fase3/laredo20.pdf,2320659,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_09/alineacion_investigacion/predicciones.csv,2273600,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/minem24_cap3.xlsx,2269063,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_09/predicciones.csv,2147465,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/electroperu24.pdf,2123957,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_documental/positivavida25.pdf,2093205,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+reports/sprint_07/enriquecimiento/observaciones_pendientes.csv,1942838,A,rastreado_sin_cambios,
+reports/sprint_07/fase_3/observaciones_pendientes.csv,1933074,A,rastreado_sin_cambios,
+data/raw/sectorial_documental/inretail24.pdf,1794703,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_fase3/rep23bvl.pdf,1784174,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada
+data/raw/sectorial_documental/gloria24.pdf,1699686,B,rastreado_sin_cambios,documento de terceros (memorias o estadísticas públicas); licencia de redistribución no verificada

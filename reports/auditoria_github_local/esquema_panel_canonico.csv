@@ -1,0 +1,69 @@
+columna,tipo,rol,en_E2,faltantes_pct_todas,faltantes_pct_supervisadas,faltantes_pct_entrenamiento
+RPJ,string,identificador de empresa,no,0.0,0.0,0.0
+RUC,string,identificador de empresa,no,0.0,0.0,0.0
+NombreEmpresa,str,identificador de empresa,no,0.0,0.0,0.0
+Ejercicio,int64,variable temporal (año fiscal t),no,0.0,0.0,0.0
+TipoEmpresa,str,sector o tipo de empresa,no,0.0,0.0,0.0
+TipoSector,str,sector o tipo de empresa,no,0.0,0.0,0.0
+CIIU,float64,sector o tipo de empresa,no,91.73,95.25,100.0
+TipoInformacion,str,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+Trimestre,str,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+Moneda,str,moneda,no,0.0,0.0,0.0
+MetodoFlujoEfectivo,str,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+ActivoTotal,int64,cuenta fuente SMV (año t),no,0.0,0.0,0.0
+PasivoTotal,int64,cuenta fuente SMV (año t),no,0.0,0.0,0.0
+PatrimonioTotal,int64,cuenta fuente SMV (año t),no,0.0,0.0,0.0
+TotalIngreso,int64,cuenta fuente SMV (año t),no,0.0,0.0,0.0
+UtilidadNeta,int64,cuenta fuente SMV (año t),no,0.0,0.0,0.0
+FCO,float64,cuenta fuente SMV (año t),no,2.13,1.43,1.78
+CAPEX_reportado,float64,cuenta fuente SMV (año t),no,5.85,1.4,1.74
+FCL_preliminar,float64,cuenta fuente SMV (año t),no,7.65,2.92,3.45
+codigo_FCO,str,"control, bandera o metadato (no es predictor)",no,2.13,1.43,1.78
+codigo_CAPEX,str,"control, bandera o metadato (no es predictor)",no,5.85,1.4,1.74
+revision_interanual,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+estado_FCL,str,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+segmento_temporal,int64,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+historial_previo_contiguo,int64,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+pasivo_activo,float64,predictor financiero (E0),sí,0.0,0.0,0.0
+margen_neto,float64,predictor financiero (E0),sí,6.42,6.26,5.86
+rentabilidad_activo_cierre,float64,predictor financiero (E0),sí,0.0,0.0,0.0
+rotacion_activo_cierre,float64,predictor financiero (E0),sí,6.42,6.26,5.86
+fco_activo,float64,predictor financiero (E0),sí,2.13,1.43,1.78
+fco_ingresos,float64,predictor financiero (E0),sí,8.43,7.64,7.56
+inversion_capex_activo,float64,predictor financiero (E0),sí,6.37,1.88,2.16
+fcl_activo,float64,"característica exportada, excluida por redundancia",no,7.65,2.92,3.45
+crecimiento_ActivoTotal,float64,predictor financiero (E0),sí,9.45,8.6,10.28
+crecimiento_TotalIngreso,float64,predictor financiero (E0),sí,15.47,14.47,15.55
+cambio_FCO_activo_previo,float64,predictor financiero (E0),sí,12.32,10.81,13.04
+FCO_lag1,float64,predictor financiero (E0),sí,11.54,10.34,12.44
+FCO_lag2,float64,predictor financiero (E0),sí,19.64,18.2,21.65
+FCO_lag3,float64,predictor financiero (E0),sí,27.2,25.67,30.46
+FCO_mean3_previa,float64,"característica exportada, excluida por redundancia",no,28.62,27.25,32.42
+FCO_std3_previa,float64,predictor financiero (E0),sí,28.62,27.25,32.42
+cambio_FCL_preliminar_activo_previo,float64,predictor financiero (E0),sí,18.12,13.6,16.14
+FCL_preliminar_lag1,float64,predictor financiero (E0),sí,16.94,12.78,15.27
+FCL_preliminar_lag2,float64,predictor financiero (E0),sí,24.92,21.46,25.48
+FCL_preliminar_lag3,float64,predictor financiero (E0),sí,32.39,29.63,35.17
+FCL_preliminar_mean3_previa,float64,"característica exportada, excluida por redundancia",no,34.47,31.94,37.68
+FCL_preliminar_std3_previa,float64,predictor financiero (E0),sí,34.47,31.94,37.68
+moneda_objetivo,str,moneda,no,8.32,0.0,0.0
+objetivo_fcl_t1,float64,VARIABLE OBJETIVO: FCL_preliminar(t+1) = FCO(t+1) + CAPEX_reportado(t+1),no,14.55,0.0,0.0
+anio_objetivo,int64,variable temporal del objetivo (t+1),no,0.0,0.0,0.0
+objetivo_moneda_consistente,bool,control de elegibilidad o partición (no es predictor),no,0.0,0.0,0.0
+utilizable_supervisado,bool,control de elegibilidad o partición (no es predictor),no,0.0,0.0,0.0
+particion,str,control de elegibilidad o partición (no es predictor),no,0.0,0.0,0.0
+n_features_disponibles,int64,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+ingresos_no_positivos,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+capex_signo_revisar,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+patrimonio_no_positivo,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+pbi_real_millones_soles_2007,float64,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+inflacion_lima_dic_dic_pct,float64,predictor macroeconómico (E1/E2),sí,0.0,0.0,0.0
+tipo_cambio_promedio_soles_usd,float64,predictor macroeconómico (E1/E2),sí,0.0,0.0,0.0
+tasa_referencia_promedio_pct,float64,predictor macroeconómico (E1/E2),sí,0.0,0.0,0.0
+crecimiento_pbi_real_pct,float64,predictor macroeconómico (E1/E2),sí,0.0,0.0,0.0
+rentabilidad_indice_anual_pct,float64,predictor bursátil (E2/E3),sí,0.0,0.0,0.0
+volatilidad_diaria_anualizada_pct,float64,predictor bursátil (E2/E3),sí,0.0,0.0,0.0
+monto_renta_variable_anual_millones_pen,float64,predictor bursátil (E2/E3),sí,0.0,0.0,0.0
+transicion_metodologica_2015,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+regimen_documentado,str,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0
+diferencia_diario_mensual_revisar,bool,"control, bandera o metadato (no es predictor)",no,0.0,0.0,0.0

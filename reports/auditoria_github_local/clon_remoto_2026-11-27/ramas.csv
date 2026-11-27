@@ -1,0 +1,7 @@
+rama,commit,fecha,mensaje,archivos,contenida_en_HEAD,notebooks,informes_md,modulos_src,pruebas
+origin/eda-2005-2025,ce5ca109c4,2026-10-08,Agregar EDA del flujo de caja libre 2005-2025,5,sí,1,1,1,0
+origin/feature-engineering,485d2ce6e7,2026-10-16,Enlaza la revisión final de Semana 5 desde el README,54,sí,2,10,2,3
+origin/feature-engineering-semana5-presentacion,83484e6be5,2026-10-16,Completa Semana 5: ingeniería de características y correcciones de auditoría,17,sí,2,5,2,1
+origin/main,b74a5d7077,2026-10-02,Organizar estructura de datos del proyecto,3,sí,0,1,1,0
+origin/sprint-06-data-modeling,b286885200,2026-10-21,"Sprint 06: EDA, integracion de datos y modelos predictivos",1206,sí,9,22,2,3
+origin/sprint-09-variantes-importancia,32d459a848,2026-11-05,Actualiza inferencia pareada IA07 y registra auditorias del avance,1766,sí,16,68,13,13

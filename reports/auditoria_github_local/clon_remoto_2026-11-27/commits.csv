@@ -1,0 +1,28 @@
+commit,fecha,autor,mensaje
+32d459a,2026-11-05,Ricardo Villena,Actualiza inferencia pareada IA07 y registra auditorias del avance
+c6bb6df,2026-11-03,Ricardo Villena,IA07: registra el dictamen de Kimi y su revision independiente
+998411b,2026-11-03,Ricardo Villena,Registra la memoria de decisiones y propuestas de investigacion
+e68d3e2,2026-11-03,Ricardo Villena,IA07: optimiza hiperparametros de Ridge con Random Search y Optuna TPE
+8239c27,2026-10-30,Ricardo Villena,"Sprint 09: entrega escenarios, importancia final y matrices de investigacion"
+9e1fee3,2026-10-30,Ricardo Villena,Sprint 09: documenta el estado de publicacion en GitHub
+078158c,2026-10-30,Ricardo Villena,"Sprint 09: ejecuta variantes E0-E4, sensibilidad t-1 e importancia; informe y matriz"
+cdf93a1,2026-10-30,Ricardo Villena,"Sprint 09: fija protocolo de variantes E0-E4, sensibilidad t-1 e importancia por bloques"
+6eeac16,2026-10-30,Ricardo Villena,Sprint 09: compara variantes y documenta importancia y matriz de consistencia
+8404fce,2026-10-29,Ricardo Villena,Integra historial de presentacion Semana 5 conservando las versiones vigentes
+ecf7f16,2026-10-29,Ricardo Villena,"Cierra localmente Sprints 07 y 08 con auditorias, modelos y entrega consolidada"
+b286885,2026-10-21,Ricardo Villena,"Sprint 06: EDA, integracion de datos y modelos predictivos"
+485d2ce,2026-10-16,Ricardo Villena,Enlaza la revisión final de Semana 5 desde el README
+e71d51b,2026-10-16,Ricardo Villena,Semana 5: revision final y trazabilidad
+52b66a3,2026-10-16,Ricardo Villena,Registra validación de la entrega desde clon sin archivos privados
+21ec232,2026-10-16,Ricardo Villena,"Entrega completa Semana 5: cálculos, datos SMV ODbL y reproducción verificable"
+9900f0f,2026-10-16,Ricardo Villena,Completa Semana 5 con trazabilidad SMV y publicación selectiva
+83484e6,2026-10-16,Ricardo Villena,Completa Semana 5: ingeniería de características y correcciones de auditoría
+ce5ca10,2026-10-08,Ricardo Villena,Agregar EDA del flujo de caja libre 2005-2025
+b74a5d7,2026-10-02,Ricardo Villena,Organizar estructura de datos del proyecto
+6d3793c,2026-10-02,Ricardo Villena,Ampliar ingesta SMV anual de 2005 a 2025
+2b4b4c6,2026-10-02,Ricardo Villena,Agregar ingesta automatizada de datos financieros SMV
+b55ab0c,2026-10-02,Ricardo Villena Presentacion,Document SMV Financial Information Web Service integration
+15720b5,2026-10-02,Ricardo Villena Presentacion,Add files via upload
+51d9321,2026-10-02,Ricardo Villena Presentacion,Expand README with data ingestion methodology
+85e69d2,2026-10-02,Ricardo Villena Presentacion,Enhance README with project details and structure
+e3b5eb3,2026-10-02,Ricardo Villena Presentacion,Initial commit
