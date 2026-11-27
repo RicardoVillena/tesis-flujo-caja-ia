@@ -1,6 +1,10 @@
 # tesis-flujo-caja-ia
 # Predicción del Flujo de Caja Libre mediante Inteligencia Artificial
 
+> **Estado actual (27 de noviembre de 2026).** Las secciones de este README hasta «Semana 5» describen el **plan inicial**: ARIMA, XGBoost, LSTM, SHAP, Monte Carlo, Streamlit y las carpetas `models/`, `results/` y `app/`. **No están implementadas.** Lo implementado es la regresión del FCL preliminar t+1 sobre `data/processed/panel_financiero_macro_bursatil.csv`, con media histórica, persistencia, Ridge, Elastic Net y HistGradientBoosting, y validación temporal anidada (Sprints 06–09 e IA07).
+>
+> **Punto de entrada:** [docs/INDICE_PARA_AGENTES_IA.md](docs/INDICE_PARA_AGENTES_IA.md). Resultados finales: [reports/sprint_09/experimento_final/resumen_tecnico.md](reports/sprint_09/experimento_final/resumen_tecnico.md). Reproducción: [docs/GUIA_REPRODUCIBILIDAD.md](docs/GUIA_REPRODUCIBILIDAD.md).
+
 ## Descripción del proyecto
 
 Este proyecto corresponde al desarrollo de una tesis de Maestría en Inteligencia Artificial orientada a la predicción del Flujo de Caja Libre (Free Cash Flow, FCL) mediante técnicas de Machine Learning, Deep Learning e Inteligencia Artificial Explicable.
