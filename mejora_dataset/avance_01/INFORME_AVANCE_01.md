@@ -1,7 +1,7 @@
 # Primera mejora del dataset SMV: verificación de la selección de registros y anotaciones de calidad por registro
 
 **Proyecto:** Predicción del flujo de caja libre preliminar (FCL) con inteligencia artificial — panel SMV 2005–2025
-**Avance:** 01 · **Fecha:** 2 de diciembre de 2026 · **Rama:** `feature/mejora-dataset-smv-avance-01`
+**Avance:** 01, revisión local v1.1 · **Fecha:** 2 de diciembre de 2026 · **Rama:** `feature/mejora-dataset-smv-avance-01`
 **Naturaleza del resultado:** dataset con anotaciones de calidad. No es un dataset contablemente corregido.
 
 ## 1. Objetivo
@@ -17,8 +17,8 @@ La finalidad es mejorar la **trazabilidad** y la **capacidad de detección** del
 
 La documentación previa dejaba abiertos tres vacíos:
 
-- **Selección no explicada.** `reports/procedimiento_smv.md` (L28-29) indica que no existía procedimiento registrado para explicar por qué el panel contiene 4.221 de los 5.997 registros disponibles en los XML de `obtener_InfoFinanciera`.
-- **Incidencias conocidas solo en agregado.** `reports/revision_entrega_semana5.md` (L66-82) enumeraba los códigos contables utilizados, la duda sobre si una cuenta ausente equivale a cero, la existencia de 1.271 banderas de revisión y los recuentos de faltantes. Ninguna de esas situaciones estaba localizada por registro ni reunida en un instrumento único.
+- **Selección no explicada.** La conciliación previa ya había establecido la coincidencia de las 4.221 claves y sus campos compartidos. Faltaba un procedimiento registrado para explicar la inclusión y exclusión frente a los 5.997 registros fuente. [Procedimiento SMV](../../reports/procedimiento_smv.md)
+- **Incidencias conocidas solo en agregado.** `reports/revision_entrega_semana5.md` (L66-82) enumeraba los códigos contables utilizados, la duda sobre si una cuenta ausente equivale a cero, la existencia de 1.271 banderas de revisión y los recuentos de faltantes. El avance reúne estas señales en una matriz por registro y conserva el vínculo con casos de auditorías anteriores.
 - **Escala revisada solo en entrenamiento.** Las revisiones de escala previas (Sprint 08 y auditoría de unidades del Sprint 09) se limitaron a la partición de entrenamiento o a la población elegible.
 
 ## 3. Metodología
@@ -39,7 +39,7 @@ El procedimiento sigue cuatro principios:
 | Versión derivada de auditoría | Copia literal de las 23 columnas originales más 21 columnas de diagnóstico `q_*`. | `salidas/panel_smv_anotaciones_calidad.csv`, `salidas/diccionario_anotaciones.csv` |
 | Exposición de resultados previos | Cruce de las incidencias con los 666 pares empresa-año de la evaluación externa 2017–2021 del experimento final, en t (atributos) y t+1 (objetivo). | `salidas/exposicion_evaluacion_externa.csv` |
 | Medición del avance | Tabla de indicadores antes/después generada por el mismo script. | `salidas/indicadores_antes_despues.csv` |
-| Pruebas automatizadas | 22 pruebas. Entre ellas, pruebas negativas que alteran copias en memoria para demostrar que el verificador detecta discrepancias. | `tests/test_verificar_dataset_smv.py` |
+| Pruebas automatizadas | 33 pruebas. Entre ellas, pruebas negativas que alteran copias en memoria para demostrar que el verificador detecta discrepancias. | `tests/test_verificar_dataset_smv.py` |
 
 ## 5. Resultados
 
@@ -56,7 +56,7 @@ El procedimiento sigue cuatro principios:
 | Registros excluidos (17 categorías de `TipoEmpresa`, 170 RPJ) | 1.776 |
 | RPJ excluidos que aparecen en el panel en cualquier año | 0 |
 
-La regla reproduce la selección de forma exacta. Entre las categorías excluidas destacan las sociedades agentes de bolsa (463), las administradoras de fondos mutuos (284) y las de fondos de inversión (278). No obstante, la coincidencia **no acredita** que esa haya sido la regla aplicada históricamente: no se conserva el script de consolidación. Por esa razón, la regla se registra como **inferida**.
+La regla reproduce la selección de forma exacta con las claves textuales originales. Los XML incluyen dos grafías de `SG0005` en 2017 que solo difieren por espacios finales. Ambas filas se excluyen por tipo de empresa. El universo de 5.997 corresponde a filas tras deduplicar archivos. Si se recortaran los RPJ, se obtendrían 5.996 claves. Entre las categorías excluidas destacan las sociedades agentes de bolsa (463), las administradoras de fondos mutuos (284) y las de fondos de inversión (278). No obstante, la coincidencia **no acredita** que esa haya sido la regla aplicada históricamente: no se conserva el script de consolidación. Por esa razón, la regla se registra como **inferida**.
 
 ### 5.2 Incidencias detectadas
 
@@ -75,13 +75,13 @@ Se registraron **2.385 observaciones** en **1.920 de las 4.221 filas**. De ellas
 | Escala sospechosa | Salto ≥ 100× frente a t−1 | 29 | 28 | 18 |
 | Escala sospechosa | \|FCO / Activo\| > 1 | 15 | 15 | 10 |
 
-La regla de prefijos de FCO y CAPEX distintos en una misma fila no produjo observaciones, lo que indica que ambas partidas provienen siempre de la misma familia de formato.
+Entre las filas con ambos códigos presentes, los dos prefijos coinciden. La comparación utiliza el último código disponible de la misma empresa y admite huecos entre ejercicios. Los prefijos se usan como familias operativas de códigos, con su interpretación oficial pendiente.
 
 Tres resultados merecen atención:
 
-- **Formatos contables heterogéneos en la población no financiera.** Diez emisoras clasificadas en DIVERSOS presentan FCO y CAPEX en formato `3F` (o `3E` en un caso), el mismo que usan bancos y financieras: Credicorp, Intercorp Perú, Intercorp Financial Services, Edyficar, Solución EAH, Hipotecaria Sura, Crédito Leasing, Leasing Perú, Factoring Total y Latina Holding. Ocho RPJ cambian de formato en el tiempo: cuatro AFP pasan de `3D` a `3A` en 2010, y Credicorp e Intercorp Financial Services pasan de `3F` a `3D` en 2025.
+- **Formatos contables heterogéneos en la población no financiera.** Diez emisoras clasificadas en DIVERSOS presentan FCO y CAPEX en formato `3F` (o `3E` en un caso), el mismo que usan bancos y financieras: Credicorp, Intercorp Perú, Intercorp Financial Services, Edyficar, Solución EAH, Hipotecaria Sura, Crédito Leasing, Leasing Perú, Factoring Total y Latina Holding. Ocho RPJ cambian de formato en el tiempo: cuatro AFP pasan de `3D` a `3A` en 2010, y Credicorp e Intercorp Financial Services pasan de `3F` a `3D` en 2025, Edyficar pasa de `3F` a `3D` en 2016 y Latina Holding de `3E` a `3D` en 2007. Se observan 16 transiciones por partida en 8 filas empresa-año y 8 RPJ.
 - **CAPEX igual a cero.** Es 2,4 veces más frecuente que el CAPEX faltante (583 frente a 247). Si un cero representara una cuenta no reportada, el FCL preliminar de esas filas sería igual al FCO.
-- **Saltos de escala.** Los 23 cambios documentados por el Sprint 08 en entrenamiento están todos incluidos, lo que se verifica por prueba. Se añaden 6 cambios al extender la regla a todo el panel 2005–2025.
+- **Saltos de escala.** Al aplicar el mismo alcance del Sprint 08 se reproducen sus 23 cambios, con coincidencia exacta de las claves y variables. En el panel completo se identifican 29 saltos en 24 filas. Cuatro saltos presentan una reversión en la misma variable al año siguiente, en tres filas. Esta señal es retrospectiva.
 
 ### 5.3 Exposición de la evaluación externa ya publicada
 
@@ -95,7 +95,7 @@ De los 666 pares evaluados (119 en dólares y 547 en soles, años objetivo 2017�
 | Salto de escala ≥ 100× | 4 | 11 |
 | \|FCO / Activo\| > 1 | 3 | 0 |
 
-Esta tabla cuantifica **exposición**, no efecto: no permite afirmar que las métricas publicadas estén sesgadas en un sentido u otro.
+En dólares se observaron 58 de 119 pares y en soles 348 de 547. Hubo 297 pares con observación en t, 292 en t+1 y 183 en ambos. La desagregación por año objetivo, moneda y tipo se conserva en [el CSV de exposición](salidas/exposicion_evaluacion_externa.csv). El recuento mide exposición retrospectiva. El efecto sobre las métricas queda sin evaluar.
 
 ## 6. Indicadores antes y después
 
@@ -103,18 +103,18 @@ Esta tabla cuantifica **exposición**, no efecto: no permite afirmar que las mé
 
 | Código | Indicador | Situación original | Después | Variación | Evidencia |
 |---|---|---|---|---|---|
-| A1 | Registros fuente con inclusión/exclusión reproducida por código | 0 de 5.997 | 5.997 de 5.997 | +5.997 | `verificacion_seleccion.json` |
+| A1 | Registros fuente con inclusión/exclusión reproducida por código | Conciliación de 4.221 claves ya documentada | 5.997 de 5.997 | Regla inferida automatizada | `verificacion_seleccion.json` |
 | A2 | Diferencias regla–panel (claves y campos) | No medido como selección | 0 en 67.536 celdas | Medición nueva | `diferencias_seleccion.csv` |
-| A3 | Pruebas automáticas del criterio y del derivado | 0 | 22 | +22 | `tests/` |
+| A3 | Pruebas específicas del Avance 01 | 0 | 33 | +33 | `tests/` |
 | A4 | Filas con formato contable anotado (FCO / CAPEX) | Códigos sin cuantificar | 4.131 / 3.974 de 4.221 | +4.131 / +3.974 | `panel_smv_anotaciones_calidad.csv` |
 | B1 | Filas no financieras con formato distinto de 3D | No cuantificado | 96 (10 RPJ) | Detección nueva | `matriz_incidencias.csv` |
-| B2 | Cambios de formato dentro de una RPJ | No cuantificado | 16 transiciones (8 RPJ) | Detección nueva | ídem |
+| B2 | Cambios de formato dentro de una RPJ | No cuantificado | 16 transiciones por partida (8 RPJ) | Detección nueva | ídem |
 | B3 | CAPEX = 0 localizado | Pregunta abierta | 583 (555 no financieras) | Detección nueva | ídem |
 | B4 | Faltantes FCO / CAPEX por registro | 90 / 247 en agregado | 90 / 247 con identificador | Localización | ídem |
 | B5 | CAPEX positivo | 22 | 22 | Localización | ídem |
 | B6 | Revisiones interanuales | 1.271 (columna) | 1.271 en la matriz | Integración | ídem |
-| B7 | Saltos de escala ≥ 100× | 23 (solo entrenamiento) | 29 (panel completo) | +6 | ídem |
-| B8 | \|FCO/Activo\| > 1 | 5 (entrenamiento elegible) | 15 (panel completo) | Universo ampliado | ídem |
+| B7 | Saltos de escala ≥ 100× | 23 (alcance del Sprint 08) | 23 en el mismo alcance y 29 en todo el panel | Mismo alcance 23/23, seis adicionales fuera de este | ídem |
+| B8 | \|FCO/Activo\| > 1 | 5 (entrenamiento no financiero elegible) | 5 en el mismo alcance y 15 en todo el panel | Universo ampliado | ídem |
 | B9 | Filas con al menos una observación | No calculado | 1.920 de 4.221 | Medición nueva | `panel_smv_anotaciones_calidad.csv` |
 | B10 | Pares de la evaluación externa con observación | No calculado | 406 de 666 | Medición nueva | `exposicion_evaluacion_externa.csv` |
 
@@ -124,7 +124,7 @@ Esta tabla cuantifica **exposición**, no efecto: no permite afirmar que las mé
 |---|---|---|---|---|
 | C1 | Errores contables confirmados documentalmente | 0 | 0 | 0 |
 | C2 | Importes financieros corregidos o modificados | 0 | 0 | 0 |
-| D1 | RMSE / MAE del pronóstico | E1: USD 188.714,03; PEN 233.620,76 | No evaluado | No aplica |
+| D1 | RMSE / MAE del pronóstico | RMSE anual medio E1 de 188.714,03 en USD y 233.620,76 en PEN | No evaluado | No aplica |
 
 El avance es de **trazabilidad y detección**. No se corrigió ningún dato ni se entrenó ningún modelo, por lo que no se atribuye al avance ninguna mejora del error predictivo. La versión completa de la tabla, con las limitaciones de cada indicador, está en `salidas/indicadores_antes_despues.csv`.
 
@@ -155,7 +155,7 @@ El avance es de **trazabilidad y detección**. No se corrigió ningún dato ni s
 ## 9. Siguientes actividades
 
 1. **Decisiones metodológicas previas (puerta G0).** Fijar la fecha operativa de pronóstico y el criterio para las 96 filas con formato distinto de 3D en sectores no financieros, antes de observar cualquier métrica.
-2. **Piloto acotado de `obtener_FlujoEfectivo`.** Sin extracción masiva, sobre una muestra fija que incluya: las emisoras con CAPEX = 0 de la evaluación externa, las 10 emisoras con formato financiero, las 8 RPJ con cambio de formato y las 24 filas con saltos de escala. Su objetivo es determinar si la fuente actual reproduce el panel.
+2. **Piloto acotado de `obtener_FlujoEfectivo`.** Sin extracción masiva, sobre una muestra fija que incluya: las emisoras con CAPEX = 0 de la evaluación externa, las 10 emisoras con formato financiero, las 8 RPJ con cambio de formato y las 24 filas con saltos de escala. Su objetivo es obtener y cotejar estados de t y, cuando exista, el comparativo de t publicado en t+1, con código, unidad, signo, fecha de presentación y versión por partida. Conviene incluir controles sin banderas y fijar el tamaño antes de consultar la fuente.
 3. **Conciliación documental de escala del balance** para las filas con saltos y reversión (por ejemplo CD0009 2016), contra los estados financieros publicados.
 4. **Evaluación de sensibilidad.** Solo tras una autorización separada, y sobre años ya examinados (por tanto, exploratoria), para estimar si las observaciones afectan la comparación frente a la persistencia.
 
@@ -164,10 +164,9 @@ El avance es de **trazabilidad y detección**. No se corrigió ningún dato ni s
 Desde la raíz del repositorio, con Python 3.10 o superior:
 
 ```bash
-git switch feature/mejora-dataset-smv-avance-01
 python mejora_dataset/avance_01/verificar_dataset_smv.py --check
 python -m unittest discover -s mejora_dataset/avance_01/tests -v
 sha256sum data/processed/panel_fcl_preliminar.csv
 ```
 
-El resultado esperado es `CHECK OK`, 22 pruebas superadas y el hash `5e27fa02d209b571c4e4e5da26137d6f12a3d7b8c2c1125f6de2d982a6ac8008`, idéntico al registrado antes de este avance.
+El resultado esperado es `CHECK OK`, 33 pruebas superadas y el hash `5e27fa02d209b571c4e4e5da26137d6f12a3d7b8c2c1125f6de2d982a6ac8008`, idéntico al registrado antes de este avance.

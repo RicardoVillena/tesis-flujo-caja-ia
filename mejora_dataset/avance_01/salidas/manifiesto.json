@@ -1,5 +1,5 @@
 {
-  "version": "avance_01 v1.0",
+  "version": "avance_01 v1.1",
   "comando": "python mejora_dataset/avance_01/verificar_dataset_smv.py",
   "python_minimo": "3.10 (solo biblioteca estándar)",
   "entradas": {
@@ -34,18 +34,19 @@
     "data/raw/smv/smv_infofinanciera_2025_A_I_20261002_213002.xml": "9c2dd5411066e2f635bb23b5f84741acbc4069c9053704f480331e079afd16e5"
   },
   "controles": {
+    "seleccion_y_campos_conciliados": true,
     "entradas_sin_cambios_durante_ejecucion": true,
     "panel_igual_a_referencia_trazabilidad_smv": true,
     "xml_iguales_a_referencia_trazabilidad_smv": true
   },
   "salidas": {
-    "diccionario_anotaciones.csv": "e04c292612591b6a9a28e836d5ef56e5b2be613e5505575d4b7b62f3ecee2bb7",
+    "diccionario_anotaciones.csv": "5e5f80c3c1c387ce4a78e6da4bc92310a43a332289df9efb758181a8f9c936a4",
     "diferencias_seleccion.csv": "da5a4ff426be1315c4087eb77b2d2a9d023a390aef0b579117fffb88a80eca44",
-    "exposicion_evaluacion_externa.csv": "7a608e8b172779c130c100a32efa5e73cd290e38cd67df6d4897f3fa93199587",
-    "indicadores_antes_despues.csv": "02bcb46a824a5732abc93638aac581c39b7f1f6f7774f13f356e0f74e57f5e2e",
-    "matriz_incidencias.csv": "937bf58daa51e26da24dee37b994bea6f380e48c008d6f7041aec111123a360b",
+    "exposicion_evaluacion_externa.csv": "63d2fd75257d215c28638b68803fa45f8c59c732dd26f2141c427c40a11b60a5",
+    "indicadores_antes_despues.csv": "5835c8614cd149464b0e035106dd0110ec9ff2d96de0d1f61df05446b0ee9060",
+    "matriz_incidencias.csv": "389c9cadf794d5099698a4cb75bfb02028c222c90255aaced2df73140d6856df",
     "panel_smv_anotaciones_calidad.csv": "1e87cd24dc9c7bcbe16ef9fff58c1ed635eb60989f451d069b0858df6ccf3fed",
     "resumen_incidencias.csv": "a9efd656e79e6f5d90b53ccd5aa7e5ad4357f11289ee83aa1c53005a7bcc20ca",
-    "verificacion_seleccion.json": "41592908106f2b88abe8bb2d4e9972d29ecc5883fbb782e8036852a3c932b000"
+    "verificacion_seleccion.json": "43fc35a4a8edf7dbc6c4e59f5817398a283f2ef2323f56dcdc4de5bc33f61f37"
   }
 }

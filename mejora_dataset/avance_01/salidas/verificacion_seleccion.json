@@ -1,9 +1,19 @@
 {
-  "version": "avance_01 v1.0",
+  "version": "avance_01 v1.1",
   "regla": "TipoEmpresa == \"EMPRESAS EMISORAS\"",
   "estado_regla": "INFERIDA: reproduce exactamente la selección observada; no existe script ni documento histórico que acredite que fue el criterio original (reports/procedimiento_smv.md).",
   "registros_xml_sin_archivos_duplicados": 5997,
   "claves_xml_distintas": 5997,
+  "claves_xml_con_variantes_de_espacios": [
+    {
+      "RPJ": "SG0005",
+      "Ejercicio": "2017",
+      "variantes": [
+        "SG0005",
+        "SG0005    "
+      ]
+    }
+  ],
   "registros_seleccionados_por_regla": 4221,
   "registros_excluidos_por_regla": 1776,
   "filas_panel": 4221,
@@ -12,6 +22,7 @@
   "no_emisoras_en_panel": 0,
   "claves_panel_sin_xml": 0,
   "claves_duplicadas_xml": 0,
+  "claves_duplicadas_panel": 0,
   "celdas_compartidas_comparadas": 67536,
   "celdas_compartidas_distintas": 0,
   "rpj_excluidos": 170,

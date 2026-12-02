@@ -1,37 +1,235 @@
-tipo_incidencia,moneda,pares_evaluados,con_observacion_en_t,con_observacion_en_t_mas_1,con_observacion_en_t_o_t_mas_1
-fco_faltante,D lares,119,0,0,0
-fco_faltante,Soles,547,0,0,0
-fco_faltante,TOTAL,666,0,0,0
-capex_faltante,D lares,119,0,0,0
-capex_faltante,Soles,547,0,0,0
-capex_faltante,TOTAL,666,0,0,0
-capex_cero,D lares,119,14,16,16
-capex_cero,Soles,547,118,123,137
-capex_cero,TOTAL,666,132,139,153
-fco_cero,D lares,119,0,0,0
-fco_cero,Soles,547,3,2,5
-fco_cero,TOTAL,666,3,2,5
-capex_positivo,D lares,119,0,0,0
-capex_positivo,Soles,547,1,0,1
-capex_positivo,TOTAL,666,1,0,1
-formato_no_3D_sector_no_financiero,D lares,119,0,0,0
-formato_no_3D_sector_no_financiero,Soles,547,21,21,21
-formato_no_3D_sector_no_financiero,TOTAL,666,21,21,21
-formato_fco_capex_distinto,D lares,119,0,0,0
-formato_fco_capex_distinto,Soles,547,0,0,0
-formato_fco_capex_distinto,TOTAL,666,0,0,0
-cambio_formato_fco,D lares,119,0,0,0
-cambio_formato_fco,Soles,547,0,0,0
-cambio_formato_fco,TOTAL,666,0,0,0
-cambio_formato_capex,D lares,119,0,0,0
-cambio_formato_capex,Soles,547,0,0,0
-cambio_formato_capex,TOTAL,666,0,0,0
-revision_interanual_marcada,D lares,119,29,24,43
-revision_interanual_marcada,Soles,547,162,150,261
-revision_interanual_marcada,TOTAL,666,191,174,304
-salto_escala_100x,D lares,119,2,3,4
-salto_escala_100x,Soles,547,7,5,11
-salto_escala_100x,TOTAL,666,9,8,15
-fco_mayor_que_activo,D lares,119,1,2,3
-fco_mayor_que_activo,Soles,547,0,0,0
-fco_mayor_que_activo,TOTAL,666,1,2,3
+tipo_incidencia,moneda,anio_objetivo,pares_evaluados,con_observacion_en_t,con_observacion_en_t_mas_1,con_observacion_en_t_o_t_mas_1
+fco_faltante,D lares,2017,21,0,0,0
+fco_faltante,D lares,2018,25,0,0,0
+fco_faltante,D lares,2019,26,0,0,0
+fco_faltante,D lares,2020,24,0,0,0
+fco_faltante,D lares,2021,23,0,0,0
+fco_faltante,D lares,TOTAL,119,0,0,0
+fco_faltante,Soles,2017,120,0,0,0
+fco_faltante,Soles,2018,113,0,0,0
+fco_faltante,Soles,2019,106,0,0,0
+fco_faltante,Soles,2020,106,0,0,0
+fco_faltante,Soles,2021,102,0,0,0
+fco_faltante,Soles,TOTAL,547,0,0,0
+fco_faltante,TOTAL,2017,141,0,0,0
+fco_faltante,TOTAL,2018,138,0,0,0
+fco_faltante,TOTAL,2019,132,0,0,0
+fco_faltante,TOTAL,2020,130,0,0,0
+fco_faltante,TOTAL,2021,125,0,0,0
+fco_faltante,TOTAL,TOTAL,666,0,0,0
+capex_faltante,D lares,2017,21,0,0,0
+capex_faltante,D lares,2018,25,0,0,0
+capex_faltante,D lares,2019,26,0,0,0
+capex_faltante,D lares,2020,24,0,0,0
+capex_faltante,D lares,2021,23,0,0,0
+capex_faltante,D lares,TOTAL,119,0,0,0
+capex_faltante,Soles,2017,120,0,0,0
+capex_faltante,Soles,2018,113,0,0,0
+capex_faltante,Soles,2019,106,0,0,0
+capex_faltante,Soles,2020,106,0,0,0
+capex_faltante,Soles,2021,102,0,0,0
+capex_faltante,Soles,TOTAL,547,0,0,0
+capex_faltante,TOTAL,2017,141,0,0,0
+capex_faltante,TOTAL,2018,138,0,0,0
+capex_faltante,TOTAL,2019,132,0,0,0
+capex_faltante,TOTAL,2020,130,0,0,0
+capex_faltante,TOTAL,2021,125,0,0,0
+capex_faltante,TOTAL,TOTAL,666,0,0,0
+capex_cero,D lares,2017,21,1,1,1
+capex_cero,D lares,2018,25,2,3,3
+capex_cero,D lares,2019,26,3,4,4
+capex_cero,D lares,2020,24,4,4,4
+capex_cero,D lares,2021,23,4,4,4
+capex_cero,D lares,TOTAL,119,14,16,16
+capex_cero,Soles,2017,120,25,28,32
+capex_cero,Soles,2018,113,26,28,31
+capex_cero,Soles,2019,106,24,20,24
+capex_cero,Soles,2020,106,20,23,24
+capex_cero,Soles,2021,102,23,24,26
+capex_cero,Soles,TOTAL,547,118,123,137
+capex_cero,TOTAL,2017,141,26,29,33
+capex_cero,TOTAL,2018,138,28,31,34
+capex_cero,TOTAL,2019,132,27,24,28
+capex_cero,TOTAL,2020,130,24,27,28
+capex_cero,TOTAL,2021,125,27,28,30
+capex_cero,TOTAL,TOTAL,666,132,139,153
+fco_cero,D lares,2017,21,0,0,0
+fco_cero,D lares,2018,25,0,0,0
+fco_cero,D lares,2019,26,0,0,0
+fco_cero,D lares,2020,24,0,0,0
+fco_cero,D lares,2021,23,0,0,0
+fco_cero,D lares,TOTAL,119,0,0,0
+fco_cero,Soles,2017,120,1,0,1
+fco_cero,Soles,2018,113,0,0,0
+fco_cero,Soles,2019,106,0,2,2
+fco_cero,Soles,2020,106,2,0,2
+fco_cero,Soles,2021,102,0,0,0
+fco_cero,Soles,TOTAL,547,3,2,5
+fco_cero,TOTAL,2017,141,1,0,1
+fco_cero,TOTAL,2018,138,0,0,0
+fco_cero,TOTAL,2019,132,0,2,2
+fco_cero,TOTAL,2020,130,2,0,2
+fco_cero,TOTAL,2021,125,0,0,0
+fco_cero,TOTAL,TOTAL,666,3,2,5
+capex_positivo,D lares,2017,21,0,0,0
+capex_positivo,D lares,2018,25,0,0,0
+capex_positivo,D lares,2019,26,0,0,0
+capex_positivo,D lares,2020,24,0,0,0
+capex_positivo,D lares,2021,23,0,0,0
+capex_positivo,D lares,TOTAL,119,0,0,0
+capex_positivo,Soles,2017,120,0,0,0
+capex_positivo,Soles,2018,113,0,0,0
+capex_positivo,Soles,2019,106,1,0,1
+capex_positivo,Soles,2020,106,0,0,0
+capex_positivo,Soles,2021,102,0,0,0
+capex_positivo,Soles,TOTAL,547,1,0,1
+capex_positivo,TOTAL,2017,141,0,0,0
+capex_positivo,TOTAL,2018,138,0,0,0
+capex_positivo,TOTAL,2019,132,1,0,1
+capex_positivo,TOTAL,2020,130,0,0,0
+capex_positivo,TOTAL,2021,125,0,0,0
+capex_positivo,TOTAL,TOTAL,666,1,0,1
+formato_no_3D_sector_no_financiero,D lares,2017,21,0,0,0
+formato_no_3D_sector_no_financiero,D lares,2018,25,0,0,0
+formato_no_3D_sector_no_financiero,D lares,2019,26,0,0,0
+formato_no_3D_sector_no_financiero,D lares,2020,24,0,0,0
+formato_no_3D_sector_no_financiero,D lares,2021,23,0,0,0
+formato_no_3D_sector_no_financiero,D lares,TOTAL,119,0,0,0
+formato_no_3D_sector_no_financiero,Soles,2017,120,5,5,5
+formato_no_3D_sector_no_financiero,Soles,2018,113,4,4,4
+formato_no_3D_sector_no_financiero,Soles,2019,106,4,4,4
+formato_no_3D_sector_no_financiero,Soles,2020,106,4,4,4
+formato_no_3D_sector_no_financiero,Soles,2021,102,4,4,4
+formato_no_3D_sector_no_financiero,Soles,TOTAL,547,21,21,21
+formato_no_3D_sector_no_financiero,TOTAL,2017,141,5,5,5
+formato_no_3D_sector_no_financiero,TOTAL,2018,138,4,4,4
+formato_no_3D_sector_no_financiero,TOTAL,2019,132,4,4,4
+formato_no_3D_sector_no_financiero,TOTAL,2020,130,4,4,4
+formato_no_3D_sector_no_financiero,TOTAL,2021,125,4,4,4
+formato_no_3D_sector_no_financiero,TOTAL,TOTAL,666,21,21,21
+formato_fco_capex_distinto,D lares,2017,21,0,0,0
+formato_fco_capex_distinto,D lares,2018,25,0,0,0
+formato_fco_capex_distinto,D lares,2019,26,0,0,0
+formato_fco_capex_distinto,D lares,2020,24,0,0,0
+formato_fco_capex_distinto,D lares,2021,23,0,0,0
+formato_fco_capex_distinto,D lares,TOTAL,119,0,0,0
+formato_fco_capex_distinto,Soles,2017,120,0,0,0
+formato_fco_capex_distinto,Soles,2018,113,0,0,0
+formato_fco_capex_distinto,Soles,2019,106,0,0,0
+formato_fco_capex_distinto,Soles,2020,106,0,0,0
+formato_fco_capex_distinto,Soles,2021,102,0,0,0
+formato_fco_capex_distinto,Soles,TOTAL,547,0,0,0
+formato_fco_capex_distinto,TOTAL,2017,141,0,0,0
+formato_fco_capex_distinto,TOTAL,2018,138,0,0,0
+formato_fco_capex_distinto,TOTAL,2019,132,0,0,0
+formato_fco_capex_distinto,TOTAL,2020,130,0,0,0
+formato_fco_capex_distinto,TOTAL,2021,125,0,0,0
+formato_fco_capex_distinto,TOTAL,TOTAL,666,0,0,0
+cambio_formato_fco,D lares,2017,21,0,0,0
+cambio_formato_fco,D lares,2018,25,0,0,0
+cambio_formato_fco,D lares,2019,26,0,0,0
+cambio_formato_fco,D lares,2020,24,0,0,0
+cambio_formato_fco,D lares,2021,23,0,0,0
+cambio_formato_fco,D lares,TOTAL,119,0,0,0
+cambio_formato_fco,Soles,2017,120,0,0,0
+cambio_formato_fco,Soles,2018,113,0,0,0
+cambio_formato_fco,Soles,2019,106,0,0,0
+cambio_formato_fco,Soles,2020,106,0,0,0
+cambio_formato_fco,Soles,2021,102,0,0,0
+cambio_formato_fco,Soles,TOTAL,547,0,0,0
+cambio_formato_fco,TOTAL,2017,141,0,0,0
+cambio_formato_fco,TOTAL,2018,138,0,0,0
+cambio_formato_fco,TOTAL,2019,132,0,0,0
+cambio_formato_fco,TOTAL,2020,130,0,0,0
+cambio_formato_fco,TOTAL,2021,125,0,0,0
+cambio_formato_fco,TOTAL,TOTAL,666,0,0,0
+cambio_formato_capex,D lares,2017,21,0,0,0
+cambio_formato_capex,D lares,2018,25,0,0,0
+cambio_formato_capex,D lares,2019,26,0,0,0
+cambio_formato_capex,D lares,2020,24,0,0,0
+cambio_formato_capex,D lares,2021,23,0,0,0
+cambio_formato_capex,D lares,TOTAL,119,0,0,0
+cambio_formato_capex,Soles,2017,120,0,0,0
+cambio_formato_capex,Soles,2018,113,0,0,0
+cambio_formato_capex,Soles,2019,106,0,0,0
+cambio_formato_capex,Soles,2020,106,0,0,0
+cambio_formato_capex,Soles,2021,102,0,0,0
+cambio_formato_capex,Soles,TOTAL,547,0,0,0
+cambio_formato_capex,TOTAL,2017,141,0,0,0
+cambio_formato_capex,TOTAL,2018,138,0,0,0
+cambio_formato_capex,TOTAL,2019,132,0,0,0
+cambio_formato_capex,TOTAL,2020,130,0,0,0
+cambio_formato_capex,TOTAL,2021,125,0,0,0
+cambio_formato_capex,TOTAL,TOTAL,666,0,0,0
+revision_interanual_marcada,D lares,2017,21,5,8,10
+revision_interanual_marcada,D lares,2018,25,10,6,13
+revision_interanual_marcada,D lares,2019,26,7,4,9
+revision_interanual_marcada,D lares,2020,24,4,3,6
+revision_interanual_marcada,D lares,2021,23,3,3,5
+revision_interanual_marcada,D lares,TOTAL,119,29,24,43
+revision_interanual_marcada,Soles,2017,120,39,47,69
+revision_interanual_marcada,Soles,2018,113,45,25,57
+revision_interanual_marcada,Soles,2019,106,27,27,43
+revision_interanual_marcada,Soles,2020,106,27,24,43
+revision_interanual_marcada,Soles,2021,102,24,27,49
+revision_interanual_marcada,Soles,TOTAL,547,162,150,261
+revision_interanual_marcada,TOTAL,2017,141,44,55,79
+revision_interanual_marcada,TOTAL,2018,138,55,31,70
+revision_interanual_marcada,TOTAL,2019,132,34,31,52
+revision_interanual_marcada,TOTAL,2020,130,31,27,49
+revision_interanual_marcada,TOTAL,2021,125,27,30,54
+revision_interanual_marcada,TOTAL,TOTAL,666,191,174,304
+salto_escala_100x,D lares,2017,21,0,0,0
+salto_escala_100x,D lares,2018,25,0,0,0
+salto_escala_100x,D lares,2019,26,0,1,1
+salto_escala_100x,D lares,2020,24,1,1,2
+salto_escala_100x,D lares,2021,23,1,1,1
+salto_escala_100x,D lares,TOTAL,119,2,3,4
+salto_escala_100x,Soles,2017,120,2,2,3
+salto_escala_100x,Soles,2018,113,2,1,3
+salto_escala_100x,Soles,2019,106,1,1,2
+salto_escala_100x,Soles,2020,106,1,1,2
+salto_escala_100x,Soles,2021,102,1,0,1
+salto_escala_100x,Soles,TOTAL,547,7,5,11
+salto_escala_100x,TOTAL,2017,141,2,2,3
+salto_escala_100x,TOTAL,2018,138,2,1,3
+salto_escala_100x,TOTAL,2019,132,1,2,3
+salto_escala_100x,TOTAL,2020,130,2,2,4
+salto_escala_100x,TOTAL,2021,125,2,1,2
+salto_escala_100x,TOTAL,TOTAL,666,9,8,15
+fco_mayor_que_activo,D lares,2017,21,0,0,0
+fco_mayor_que_activo,D lares,2018,25,0,0,0
+fco_mayor_que_activo,D lares,2019,26,0,1,1
+fco_mayor_que_activo,D lares,2020,24,1,0,1
+fco_mayor_que_activo,D lares,2021,23,0,1,1
+fco_mayor_que_activo,D lares,TOTAL,119,1,2,3
+fco_mayor_que_activo,Soles,2017,120,0,0,0
+fco_mayor_que_activo,Soles,2018,113,0,0,0
+fco_mayor_que_activo,Soles,2019,106,0,0,0
+fco_mayor_que_activo,Soles,2020,106,0,0,0
+fco_mayor_que_activo,Soles,2021,102,0,0,0
+fco_mayor_que_activo,Soles,TOTAL,547,0,0,0
+fco_mayor_que_activo,TOTAL,2017,141,0,0,0
+fco_mayor_que_activo,TOTAL,2018,138,0,0,0
+fco_mayor_que_activo,TOTAL,2019,132,0,1,1
+fco_mayor_que_activo,TOTAL,2020,130,1,0,1
+fco_mayor_que_activo,TOTAL,2021,125,0,1,1
+fco_mayor_que_activo,TOTAL,TOTAL,666,1,2,3
+TOTAL_OBSERVACIONES,D lares,2017,21,6,9,11
+TOTAL_OBSERVACIONES,D lares,2018,25,12,9,16
+TOTAL_OBSERVACIONES,D lares,2019,26,10,7,12
+TOTAL_OBSERVACIONES,D lares,2020,24,7,7,9
+TOTAL_OBSERVACIONES,D lares,2021,23,7,8,10
+TOTAL_OBSERVACIONES,D lares,TOTAL,119,42,40,58
+TOTAL_OBSERVACIONES,Soles,2017,120,57,67,85
+TOTAL_OBSERVACIONES,Soles,2018,113,63,49,74
+TOTAL_OBSERVACIONES,Soles,2019,106,47,42,59
+TOTAL_OBSERVACIONES,Soles,2020,106,42,46,61
+TOTAL_OBSERVACIONES,Soles,2021,102,46,48,69
+TOTAL_OBSERVACIONES,Soles,TOTAL,547,255,252,348
+TOTAL_OBSERVACIONES,TOTAL,2017,141,63,76,96
+TOTAL_OBSERVACIONES,TOTAL,2018,138,75,58,90
+TOTAL_OBSERVACIONES,TOTAL,2019,132,57,49,71
+TOTAL_OBSERVACIONES,TOTAL,2020,130,49,53,70
+TOTAL_OBSERVACIONES,TOTAL,2021,125,53,56,79
+TOTAL_OBSERVACIONES,TOTAL,TOTAL,666,297,292,406
