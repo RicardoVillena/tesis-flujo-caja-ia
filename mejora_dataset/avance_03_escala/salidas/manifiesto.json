@@ -1,0 +1,26 @@
+{
+  "version": "avance_03 v1.0",
+  "comando": "python mejora_dataset/avance_03_escala/verificar_escala.py",
+  "reportes_sha256_bytes_originales": {
+    "flujo_2009": "4d47584be925a4a29dc4cae40b8e8bb0f05302b2a5976ce1bfee8df1d0ccc144",
+    "balance_2009": "e077575a08c7094f0ac3cbc6d488d059625f4b541bfe5c93ec06e81b16f95885",
+    "flujo_2010": "6e732e835f8e233f19c5babb7010aa6acf6a2ff7f6ec5d3f72449d339f015c88",
+    "balance_2010": "6af85de5f9105061fe349af7f2b6f65a987e255e26218c4fb88591a0ee0c0a4d",
+    "flujo_2015": "d148d01de010f05590f2b2e90157104b84b4dae8c165d6eaa62e1b4e6bcf1597",
+    "balance_2015": "87c9885323b1539dac79c7f5ed9268cbb2e9d5f9da13ab0a83d0bb2b1c3a29bc",
+    "flujo_2016": "9700c5c29da958aa17dfc307d0bae89138b95d7afa47a641223ca6a30fcf0101",
+    "balance_2016": "fcfdc3abf584c0b97c0c2cd1e8a624c4173f4159640156857ac08e04ccac3db0",
+    "flujo_2017": "05282ab70594c39af30c5e85da6989ca27f923e2888507a20559e538c3ad5392",
+    "balance_2017": "d95a830c29a8fe9fe7938439e06eb1044d624492258dabe7bdb08c2883735e87"
+  },
+  "controles": {
+    "panel_igual_a_referencia": true,
+    "muestra_igual_a_preregistro": true,
+    "reportes_iguales_a_registro_de_descarga": true
+  },
+  "salidas": {
+    "escala_por_fila.csv": "3a9b245b94127f21adce5700ab2f5fbae6215499900d0c631154ff3b2947a960",
+    "resumen_comparaciones.csv": "cd105a4df11e5ef78decb4448b507e6380fe31f7a1c9a63e32700eae8c175c80",
+    "subgrupos_preregistrados.csv": "8872fa7d493ff7a6c9b6fc8aeeeead53fc2fc5b75d027f3ed259e17b9a3ac880"
+  }
+}
