@@ -1,0 +1,13 @@
+categoria,tipo_incidencia,incidencias,en_sectores_no_financieros,rpj_distintas,estado_verificacion
+dato_ausente,fco_faltante,90,59,74,OBSERVACION_NO_VERIFICADA
+dato_ausente,capex_faltante,247,41,55,OBSERVACION_NO_VERIFICADA
+valor_ambiguo,capex_cero,583,555,138,OBSERVACION_NO_VERIFICADA
+valor_ambiguo,fco_cero,16,16,6,OBSERVACION_NO_VERIFICADA
+signo_atipico,capex_positivo,22,8,16,OBSERVACION_NO_VERIFICADA
+comparabilidad,formato_no_3D_sector_no_financiero,96,96,10,OBSERVACION_NO_VERIFICADA
+comparabilidad,formato_fco_capex_distinto,0,0,0,OBSERVACION_NO_VERIFICADA
+comparabilidad,cambio_formato_fco,8,4,8,OBSERVACION_NO_VERIFICADA
+comparabilidad,cambio_formato_capex,8,4,8,OBSERVACION_NO_VERIFICADA
+temporalidad,revision_interanual_marcada,1271,960,289,OBSERVACION_NO_VERIFICADA
+escala_sospechosa,salto_escala_100x,29,28,18,OBSERVACION_NO_VERIFICADA
+escala_sospechosa,fco_mayor_que_activo,15,15,10,OBSERVACION_NO_VERIFICADA

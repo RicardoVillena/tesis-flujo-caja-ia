@@ -1,0 +1,37 @@
+tipo_incidencia,moneda,pares_evaluados,con_observacion_en_t,con_observacion_en_t_mas_1,con_observacion_en_t_o_t_mas_1
+fco_faltante,D lares,119,0,0,0
+fco_faltante,Soles,547,0,0,0
+fco_faltante,TOTAL,666,0,0,0
+capex_faltante,D lares,119,0,0,0
+capex_faltante,Soles,547,0,0,0
+capex_faltante,TOTAL,666,0,0,0
+capex_cero,D lares,119,14,16,16
+capex_cero,Soles,547,118,123,137
+capex_cero,TOTAL,666,132,139,153
+fco_cero,D lares,119,0,0,0
+fco_cero,Soles,547,3,2,5
+fco_cero,TOTAL,666,3,2,5
+capex_positivo,D lares,119,0,0,0
+capex_positivo,Soles,547,1,0,1
+capex_positivo,TOTAL,666,1,0,1
+formato_no_3D_sector_no_financiero,D lares,119,0,0,0
+formato_no_3D_sector_no_financiero,Soles,547,21,21,21
+formato_no_3D_sector_no_financiero,TOTAL,666,21,21,21
+formato_fco_capex_distinto,D lares,119,0,0,0
+formato_fco_capex_distinto,Soles,547,0,0,0
+formato_fco_capex_distinto,TOTAL,666,0,0,0
+cambio_formato_fco,D lares,119,0,0,0
+cambio_formato_fco,Soles,547,0,0,0
+cambio_formato_fco,TOTAL,666,0,0,0
+cambio_formato_capex,D lares,119,0,0,0
+cambio_formato_capex,Soles,547,0,0,0
+cambio_formato_capex,TOTAL,666,0,0,0
+revision_interanual_marcada,D lares,119,29,24,43
+revision_interanual_marcada,Soles,547,162,150,261
+revision_interanual_marcada,TOTAL,666,191,174,304
+salto_escala_100x,D lares,119,2,3,4
+salto_escala_100x,Soles,547,7,5,11
+salto_escala_100x,TOTAL,666,9,8,15
+fco_mayor_que_activo,D lares,119,1,2,3
+fco_mayor_que_activo,Soles,547,0,0,0
+fco_mayor_que_activo,TOTAL,666,1,2,3

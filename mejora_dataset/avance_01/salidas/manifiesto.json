@@ -1,0 +1,51 @@
+{
+  "version": "avance_01 v1.0",
+  "comando": "python mejora_dataset/avance_01/verificar_dataset_smv.py",
+  "python_minimo": "3.10 (solo biblioteca estándar)",
+  "entradas": {
+    "data/processed/panel_fcl_preliminar.csv": "5e27fa02d209b571c4e4e5da26137d6f12a3d7b8c2c1125f6de2d982a6ac8008",
+    "reports/trazabilidad_smv.json": "92e7db3d004d85c4a7a18f7fba48531b24ae87310a072541e5f50c231174af2c",
+    "reports/sprint_09/experimento_final/auditoria_unidades_casos.csv": "346294a0cc3d18318beefe4df40df5a3210c25b88762623480c0f4550b04ed68",
+    "reports/sprint_08/saltos_escala_train.csv": "30c73a8618ef67595add2b9cd50483ab2fd6889b72612bb78337dfaa3f972ca7",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434"
+  },
+  "xml_smv": {
+    "data/raw/smv/smv_infofinanciera_2005_A_I.xml": "aa67fcd07a7e6e33b05d2c825c3671aedcdcb1031b8451e9ff336460ad929831",
+    "data/raw/smv/smv_infofinanciera_2006_A_I.xml": "576d1a4e254700fd6dfab59afdf2c82f9fe193c671c2a8dd4c406d05c2fe4527",
+    "data/raw/smv/smv_infofinanciera_2007_A_I.xml": "2366fe014034bc86729ef52fbec4b4654e5531d5052d8da3b8ca42aa7b8d92d5",
+    "data/raw/smv/smv_infofinanciera_2008_A_I.xml": "9fd010d7feaeea117d878a7eb7df8d3477ec7194842e665accce373bfc1b568d",
+    "data/raw/smv/smv_infofinanciera_2009_A_I.xml": "2e9d2ad9783305edea9ddde0e66ffcbc0b733579f8f0491c4bc2b1a1558bd057",
+    "data/raw/smv/smv_infofinanciera_2010_A_I.xml": "5582a139f83a1b6205b015d4247f4c61a3008aebdd93b497960f2a9e4d70e592",
+    "data/raw/smv/smv_infofinanciera_2011_A_I.xml": "c517285915bdfad4948b365cf9cd2c7fe54e7defbfe959f1b7cb2b34ffe5638b",
+    "data/raw/smv/smv_infofinanciera_2012_A_I.xml": "c975cb2581fea87ae20ce07deb7772c5b7c9cac888462874f1589ee02ff2dcc4",
+    "data/raw/smv/smv_infofinanciera_2013_A_I.xml": "dff77007d2899f77cfbc00e951a0d5e136cf6caee1b43f6d1351486128f3457e",
+    "data/raw/smv/smv_infofinanciera_2014_A_I.xml": "17e2484b1e9a10c2495586b8618edb2826cd84a7b40533cf7153c347db3d4460",
+    "data/raw/smv/smv_infofinanciera_2015_A_I.xml": "67c7c9951f18b688d54e5ef037e705ccc80442bfa3b6c0241ceec1467a7f4597",
+    "data/raw/smv/smv_infofinanciera_2016_A_I.xml": "459bcc7672c1c17d1aec5c9092b01f009b34b3aace762faf7db374e771be4dbe",
+    "data/raw/smv/smv_infofinanciera_2017_A_I.xml": "7d6da0d28c668d1c95f4d9eb6511c0ce428c8ea79c6738941b11c9054f487918",
+    "data/raw/smv/smv_infofinanciera_2018_A_I.xml": "8d8cdd21cd94ff80eb6a3b0fc93273686dfd9250569af778917202bc23eebedf",
+    "data/raw/smv/smv_infofinanciera_2019_A_I.xml": "9ee5362d38d01b270793934e7c6b4d37c30e80a3986e29291379254a177d8f70",
+    "data/raw/smv/smv_infofinanciera_2020_A_I.xml": "d5255bb411dbda49d27690687b687439960953c4db2146b65aef1f06a9446471",
+    "data/raw/smv/smv_infofinanciera_2021_A_I.xml": "e358852429878ba80ab0fdab76cc055266d6c4d6dec784e6a68794b524268849",
+    "data/raw/smv/smv_infofinanciera_2022_A_I.xml": "d7da9611726bea003145e5bbeb191dec5e4e3ac21e4bae8fe56a50ee3487c585",
+    "data/raw/smv/smv_infofinanciera_2023_A_I.xml": "36747c36bcdc668ef70b6706a0efb23d32a3eb6393554a2a6cff71c516fd22c3",
+    "data/raw/smv/smv_infofinanciera_2024_A_I.xml": "51c1a21243e0a240317d9969e1e888c31a61247fbdcccc1465512d3ef471bae2",
+    "data/raw/smv/smv_infofinanciera_2025_A_I.xml": "9c2dd5411066e2f635bb23b5f84741acbc4069c9053704f480331e079afd16e5",
+    "data/raw/smv/smv_infofinanciera_2025_A_I_20261002_213002.xml": "9c2dd5411066e2f635bb23b5f84741acbc4069c9053704f480331e079afd16e5"
+  },
+  "controles": {
+    "entradas_sin_cambios_durante_ejecucion": true,
+    "panel_igual_a_referencia_trazabilidad_smv": true,
+    "xml_iguales_a_referencia_trazabilidad_smv": true
+  },
+  "salidas": {
+    "diccionario_anotaciones.csv": "e04c292612591b6a9a28e836d5ef56e5b2be613e5505575d4b7b62f3ecee2bb7",
+    "diferencias_seleccion.csv": "da5a4ff426be1315c4087eb77b2d2a9d023a390aef0b579117fffb88a80eca44",
+    "exposicion_evaluacion_externa.csv": "7a608e8b172779c130c100a32efa5e73cd290e38cd67df6d4897f3fa93199587",
+    "indicadores_antes_despues.csv": "02bcb46a824a5732abc93638aac581c39b7f1f6f7774f13f356e0f74e57f5e2e",
+    "matriz_incidencias.csv": "937bf58daa51e26da24dee37b994bea6f380e48c008d6f7041aec111123a360b",
+    "panel_smv_anotaciones_calidad.csv": "1e87cd24dc9c7bcbe16ef9fff58c1ed635eb60989f451d069b0858df6ccf3fed",
+    "resumen_incidencias.csv": "a9efd656e79e6f5d90b53ccd5aa7e5ad4357f11289ee83aa1c53005a7bcc20ca",
+    "verificacion_seleccion.json": "41592908106f2b88abe8bb2d4e9972d29ecc5883fbb782e8036852a3c932b000"
+  }
+}

@@ -1,0 +1,22 @@
+columna,tipo,definicion
+q_regla_seleccion_emisora,booleano,"TipoEmpresa == ""EMPRESAS EMISORAS"" (regla de selección inferida)"
+q_registro_xml_coincide,booleano,La clave RPJ/Ejercicio existe en los XML y coinciden todos los campos compartidos
+q_sector_no_financiero,booleano,"TipoSector fuera de BANCOS, SEGUROS, FINANCIERAS y A.F.P. (población del experimento final)"
+q_formato_fco,texto,"Prefijo de dos caracteres de codigo_FCO (3D, 3F, 3E, 3A) o SIN_CODIGO; el significado del prefijo no está acreditado"
+q_formato_capex,texto,Prefijo de dos caracteres de codigo_CAPEX o SIN_CODIGO
+q_formato_no_3D_sector_no_financiero,booleano,Sector no financiero con FCO o CAPEX de prefijo distinto de 3D
+q_formato_fco_capex_distinto,booleano,Prefijos de FCO y CAPEX distintos en la misma fila (ambos con código)
+q_cambio_formato_fco,texto,Prefijo anterior->actual si cambia frente a la observación previa de la RPJ; vacío si no cambia
+q_cambio_formato_capex,texto,Igual que el anterior para CAPEX
+q_fco_faltante,booleano,FCO vacío
+q_capex_faltante,booleano,CAPEX_reportado vacío
+q_fcl_faltante,booleano,FCL_preliminar vacío
+q_fco_cero,booleano,"FCO == 0 (valor ambiguo, no faltante)"
+q_capex_cero,booleano,"CAPEX_reportado == 0 (valor ambiguo, no faltante)"
+q_capex_positivo,booleano,CAPEX_reportado > 0
+q_salto_escala_100x,texto,"Variables (;) con cambio >= 100x o <= 1/100 frente a t-1, misma RPJ y moneda"
+q_pico_escala_reversion,booleano,Salto en t que revierte en t+1 en sentido contrario (patrón compatible con unidades vs miles)
+q_fco_mayor_que_activo,booleano,|FCO / ActivoTotal| > 1 con ActivoTotal > 0
+q_caso_auditoria_unidades_previa,texto,Tipos (;) con que la fila figura en reports/sprint_09/experimento_final/auditoria_unidades_casos.csv
+q_n_observaciones,entero,Número de tipos de observación presentes en la fila (incluye revision_interanual original)
+q_estado_calidad,texto,SIN_OBSERVACIONES o CON_OBSERVACIONES_NO_VERIFICADAS; nunca indica error confirmado

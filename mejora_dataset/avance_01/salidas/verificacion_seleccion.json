@@ -1,0 +1,173 @@
+{
+  "version": "avance_01 v1.0",
+  "regla": "TipoEmpresa == \"EMPRESAS EMISORAS\"",
+  "estado_regla": "INFERIDA: reproduce exactamente la selección observada; no existe script ni documento histórico que acredite que fue el criterio original (reports/procedimiento_smv.md).",
+  "registros_xml_sin_archivos_duplicados": 5997,
+  "claves_xml_distintas": 5997,
+  "registros_seleccionados_por_regla": 4221,
+  "registros_excluidos_por_regla": 1776,
+  "filas_panel": 4221,
+  "seleccion_igual_a_panel": true,
+  "emisoras_fuera_del_panel": 0,
+  "no_emisoras_en_panel": 0,
+  "claves_panel_sin_xml": 0,
+  "claves_duplicadas_xml": 0,
+  "celdas_compartidas_comparadas": 67536,
+  "celdas_compartidas_distintas": 0,
+  "rpj_excluidos": 170,
+  "rpj_excluidos_presentes_en_panel": 0,
+  "excluidos_por_tipo_empresa": {
+    "BOLSA DE PRODUCTOS": 2,
+    "BOLSAS DE VALORES Y OTRAS ENTIDADES RESPONSABLES DE LA CONDUCCIÓN DE MECANISMOS CENTRALIZADOS DE NEG": 5,
+    "EMPRESAS ADMINISTRADORAS DE FONDOS COLECTIVOS": 116,
+    "EMPRESAS CLASIFICADORAS DE RIESGO": 90,
+    "EMPRESAS MERCADO ALTERNATIVO DE VALORES": 85,
+    "EMPRESAS MERCADO INVERSIONISTA INSTITUCIONAL": 128,
+    "EMPRESAS PROVEEDORAS DE PRECIOS": 19,
+    "EMPRESAS VALORIZADORAS": 31,
+    "INSTITUCION DE COMPENSACION Y LIQUIDACION DE VALORES": 21,
+    "OTRAS EMPRESAS": 29,
+    "SOCIEDADES ADMINISTRADORAS DE FONDOS DE INVERSION": 278,
+    "SOCIEDADES ADMINISTRADORAS DE FONDOS MUTUOS Y FONDOS DE INVERSION": 284,
+    "SOCIEDADES ADMINISTRADORAS DE PLATAFORMAS DE FINANCIAMIENTO PARTICIPATIVO FINANCIERO": 11,
+    "SOCIEDADES AGENTES DE BOLSA": 463,
+    "SOCIEDADES CORREDORAS DE PRODUCTOS": 1,
+    "SOCIEDADES ESTRUCTURADORAS - SES": 49,
+    "SOCIEDADES TITULIZADORAS": 164
+  },
+  "total_diferencias": 0,
+  "archivos_xml": [
+    {
+      "archivo": "smv_infofinanciera_2005_A_I.xml",
+      "sha256": "aa67fcd07a7e6e33b05d2c825c3671aedcdcb1031b8451e9ff336460ad929831",
+      "registros": 246,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2006_A_I.xml",
+      "sha256": "576d1a4e254700fd6dfab59afdf2c82f9fe193c671c2a8dd4c406d05c2fe4527",
+      "registros": 242,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2007_A_I.xml",
+      "sha256": "2366fe014034bc86729ef52fbec4b4654e5531d5052d8da3b8ca42aa7b8d92d5",
+      "registros": 263,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2008_A_I.xml",
+      "sha256": "9fd010d7feaeea117d878a7eb7df8d3477ec7194842e665accce373bfc1b568d",
+      "registros": 275,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2009_A_I.xml",
+      "sha256": "2e9d2ad9783305edea9ddde0e66ffcbc0b733579f8f0491c4bc2b1a1558bd057",
+      "registros": 278,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2010_A_I.xml",
+      "sha256": "5582a139f83a1b6205b015d4247f4c61a3008aebdd93b497960f2a9e4d70e592",
+      "registros": 279,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2011_A_I.xml",
+      "sha256": "c517285915bdfad4948b365cf9cd2c7fe54e7defbfe959f1b7cb2b34ffe5638b",
+      "registros": 289,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2012_A_I.xml",
+      "sha256": "c975cb2581fea87ae20ce07deb7772c5b7c9cac888462874f1589ee02ff2dcc4",
+      "registros": 294,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2013_A_I.xml",
+      "sha256": "dff77007d2899f77cfbc00e951a0d5e136cf6caee1b43f6d1351486128f3457e",
+      "registros": 293,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2014_A_I.xml",
+      "sha256": "17e2484b1e9a10c2495586b8618edb2826cd84a7b40533cf7153c347db3d4460",
+      "registros": 291,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2015_A_I.xml",
+      "sha256": "67c7c9951f18b688d54e5ef037e705ccc80442bfa3b6c0241ceec1467a7f4597",
+      "registros": 311,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2016_A_I.xml",
+      "sha256": "459bcc7672c1c17d1aec5c9092b01f009b34b3aace762faf7db374e771be4dbe",
+      "registros": 310,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2017_A_I.xml",
+      "sha256": "7d6da0d28c668d1c95f4d9eb6511c0ce428c8ea79c6738941b11c9054f487918",
+      "registros": 319,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2018_A_I.xml",
+      "sha256": "8d8cdd21cd94ff80eb6a3b0fc93273686dfd9250569af778917202bc23eebedf",
+      "registros": 310,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2019_A_I.xml",
+      "sha256": "9ee5362d38d01b270793934e7c6b4d37c30e80a3986e29291379254a177d8f70",
+      "registros": 296,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2020_A_I.xml",
+      "sha256": "d5255bb411dbda49d27690687b687439960953c4db2146b65aef1f06a9446471",
+      "registros": 297,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2021_A_I.xml",
+      "sha256": "e358852429878ba80ab0fdab76cc055266d6c4d6dec784e6a68794b524268849",
+      "registros": 290,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2022_A_I.xml",
+      "sha256": "d7da9611726bea003145e5bbeb191dec5e4e3ac21e4bae8fe56a50ee3487c585",
+      "registros": 284,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2023_A_I.xml",
+      "sha256": "36747c36bcdc668ef70b6706a0efb23d32a3eb6393554a2a6cff71c516fd22c3",
+      "registros": 280,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2024_A_I.xml",
+      "sha256": "51c1a21243e0a240317d9969e1e888c31a61247fbdcccc1465512d3ef471bae2",
+      "registros": 276,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2025_A_I.xml",
+      "sha256": "9c2dd5411066e2f635bb23b5f84741acbc4069c9053704f480331e079afd16e5",
+      "registros": 274,
+      "duplicado_de": null
+    },
+    {
+      "archivo": "smv_infofinanciera_2025_A_I_20261002_213002.xml",
+      "sha256": "9c2dd5411066e2f635bb23b5f84741acbc4069c9053704f480331e079afd16e5",
+      "registros": 274,
+      "duplicado_de": "smv_infofinanciera_2025_A_I.xml"
+    }
+  ]
+}
