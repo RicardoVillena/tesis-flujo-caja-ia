@@ -57,41 +57,21 @@ flowchart TD
 
 **Nota metodológica.** H1, H2 y H4 son propuestas de contraste y **no resultados demostrados**. La estructura se basa en la [propuesta de objetivos existente](alineacion_tesis/PROPUESTA_OBJETIVOS.md), que debe ser aprobada por el asesor si sustituye el alcance original de valoración DCF. El criterio de sustitución de modelos documentado en el [plan de mejora](plan_mejora_resultados.ipynb) es una regla de selección técnica; no equivale automáticamente a significación estadística.
 
-## 4. Matriz de operacionalización de variables
+## 4. Matriz de operacionalización de variables — formato académico formal
 
-### 4.1 Variable objetivo: FCL preliminar futuro
+**[ABRIR LA MATRIZ DE OPERACIONALIZACIÓN ACADÉMICA COMPLETA](MATRIZ_OPERACIONALIZACION_ACADEMICA.md)**
 
-| Campo | Operacionalización |
-|:--|:--|
-| **Definición conceptual** | Aproximación a la generación anual de efectivo disponible después de desembolsos de inversión, **sin asumir equivalencia plena con FCFF**. |
-| **Definición operacional** | FCL_preliminar(i,t+1) = FCO(i,t+1) + CAPEX_reportado(i,t+1), según codificación y signo original de la fuente. |
-| **Dimensión** | Flujo de efectivo anual de la empresa. |
-| **Indicador** | Importe anual observado del FCL preliminar en moneda reportada. |
-| **Escala / unidad** | Cuantitativa continua; unidades monetarias de la fuente, con análisis separado en PEN y USD. |
-| **Fuente** | Estados financieros SMV y panel consolidado; conciliación contable pendiente. |
-| **Precaución** | No mezclar monedas; no confundir el objetivo futuro con una característica observable en t. |
+La matriz formal se presenta **en un documento independiente** para facilitar su lectura y revisión docente. Incluye por cada variable: **definición conceptual, definición operacional, dimensiones, indicadores, fórmula o forma de medición, escala, técnica, instrumento y fuente**.
 
-### 4.2 Factores explicativos y de comparación
+| Variable / constructo | Papel en el estudio | Dimensiones e indicadores principales |
+|:--|:--|:--|
+| **VI: estrategia de modelamiento predictivo** | Factor de comparación | Referencias, procedimientos candidatos y condiciones de evaluación. |
+| **VD: desempeño predictivo del FCL preliminar** | Resultado de la comparación de procedimientos | Exactitud absoluta (MAE), cuadrática (RMSE), R² y mejora relativa. |
+| **VO: FCL preliminar futuro observado** | Variable objetivo del pronóstico, distinta del desempeño | FCO, CAPEX reportado, FCL preliminar (t+1). |
+| **VC: información explicativa histórica** | Covariables y análisis incremental | Indicadores financieros, temporales, macroeconómicos y bursátiles. |
+| **VR: resultados complementarios** | Intervalos y regla retrospectiva de revisión | Cobertura, amplitud, detección de negativos y carga de revisión. |
 
-| Constructo / factor | Definición operacional | Dimensiones / indicadores | Escala y fuente |
-|:--|:--|:--|:--|
-| **Información financiera histórica** | Indicadores calculados únicamente con información conocida hasta t. | Rentabilidad, liquidez, solvencia, actividad, variaciones interanuales, rezagos y agregados temporales; especificar fórmulas exactas en diccionario de características. | Cuantitativa; EEFF SMV. |
-| **Información macroeconómica** | Series agregadas disponibles en la fecha pertinente para la predicción. | Crecimiento del PBI, inflación, tipo de cambio, tasa de referencia, según disponibilidad y desfase de publicación. | Cuantitativa; BCRP. |
-| **Información bursátil** | Información de mercado atribuible a la empresa y temporalmente disponible. | Indicadores de cotización/negociación efectivamente homologados; declarar cobertura reducida y ausencia estructural. | Cuantitativa; información bursátil/SMV. |
-| **Procedimiento predictivo** | Familia/modelo + especificación + referencia común, evaluados fuera de muestra. | Persistencia, E1 y candidatos evaluados; configuración nominal por experimento. | Nominal; protocolo de evaluación y resultados. |
-| **Moneda y año objetivo** | Estratos que definen la comparación. | PEN/USD y ejercicio objetivo. | Nominal/ordinal temporal; panel. |
-
-Las variables financieras, macroeconómicas y bursátiles constituyen **bloques de predictores**, no dimensiones del concepto «inteligencia artificial». Su operacionalización final requiere las fórmulas del diccionario de variables, la fecha efectiva de disponibilidad y el tratamiento de datos faltantes.
-
-### 4.3 Variables de evaluación del desempeño
-
-| Resultado medido | Definición operacional | Indicadores | Unidad / interpretación |
-|:--|:--|:--|:--|
-| **Precisión puntual** | Diferencia entre el FCL observado y el pronosticado en idénticos casos. | MAE; RMSE; R² fuera de muestra. | MAE/RMSE: unidad monetaria; menor es mejor. R²: adimensional; puede ser negativo. |
-| **Calidad del intervalo** | Concordancia del intervalo pronosticado con el valor observado y su amplitud. | Cobertura empírica, amplitud media, puntuación de intervalo. | %; moneda; puntuación (menor, según definición). |
-| **Detección retrospectiva** | Caso a revisión si el límite inferior del intervalo es ≤ 0. | Negativos observados señalados / negativos observados totales. | Porcentaje; mide detección retrospectiva, no eficacia clínica ni financiera. |
-| **Carga de revisión** | Porcentaje de observaciones marcadas por la regla. | Casos marcados / casos totales. | Porcentaje; menor carga no implica mejor detección. |
-| **Aporte incremental de predictores** | Variación del error al retirar un bloque y mantener la evaluación comparable. | ΔRMSE y ΔMAE respecto a la especificación de referencia. | % de variación o diferencia absoluta; verificar estabilidad por año y moneda. |
+**Nota:** las categorías de modelos no se presentan como dimensiones de la IA; el FCL real y el error predictivo no se tratan como una misma variable. Las hipótesis y las variables se vinculan al final de la matriz formal.
 
 ## 5. Diseño metodológico y validez
 
