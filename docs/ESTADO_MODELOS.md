@@ -18,6 +18,29 @@ Estas cifras se copian sin recalcular de los `resumen_procedimientos.csv` de cad
 | | **persistencia\|boosting_abs:E1** | 188.714 (−1,75 % frente a la persistencia, 5/5 años) | 233.621 (−1,06 %, 4/5) | idem; `resumen_comparaciones.csv` |
 | | relativa\|boosting:E1 | 171.286 (no consistente: 2/5 años) | explota | idem |
 
+## R² en validación 2017–2021
+
+El punto P4 añade un cálculo descriptivo con las predicciones externas ya publicadas. El R² anual medio da el mismo peso a cada año. El R² concatenado reúne todas las observaciones de una moneda y usa una sola media observada como referencia para el denominador. Un R² negativo indica un error cuadrático mayor al de predecir esa media dentro del grupo evaluado.
+
+| Experimento | Moneda | Procedimiento | Casos | R² anual medio | R² concatenado |
+|---|---|---|---:|---:|---:|
+| Sprint 08, población completa | USD | Persistencia | 119 | 0,324 | 0,569 |
+| Sprint 08, población completa | PEN | Persistencia | 829 | −1,946 | −0,895 |
+| Sprint 09 final, población no financiera | USD | Persistencia | 119 | 0,324 | 0,569 |
+| Sprint 09 final, población no financiera | USD | Corrección de persistencia E1 | 119 | **0,351** | **0,580** |
+| Sprint 09 final, población no financiera | PEN | Persistencia | 547 | 0,271 | 0,303 |
+| Sprint 09 final, población no financiera | PEN | Corrección de persistencia E1 | 547 | **0,291** | **0,323** |
+
+En el Sprint 09 final, `persistencia|boosting_abs:E1` supera a persistencia en R² anual en cinco de cinco años en USD y cuatro de cinco en PEN. El R² de E1 sigue siendo negativo en 2018 en USD y en 2019 en PEN. En PEN, cada sprint usa una población distinta, de modo que la comparación de cada procedimiento se hace dentro de su experimento. Se mantiene el criterio original de selección por RMSE y MAE. La evaluación anual independiente de 2026 sigue pendiente.
+
+[Notebook con código y resultados](../reports/mejoras_metodologicas/p4_r2_validacion/r2_validacion.ipynb) · [Tabla por año](../reports/mejoras_metodologicas/p4_r2_validacion/r2_por_anio.csv) · [Resumen de los 86 pares moneda-procedimiento por experimento](../reports/mejoras_metodologicas/p4_r2_validacion/r2_resumen.csv) · [Protocolo](../reports/mejoras_metodologicas/p4_r2_validacion/protocolo.json)
+
+El siguiente comando verifica las tablas desde la raíz del repositorio.
+
+```bash
+python reports/mejoras_metodologicas/p4_r2_validacion/calcular_r2.py --check
+```
+
 ## Métricas de prueba 2022–2025 (ya inspeccionada; no confirmatoria)
 
 | Etapa | Procedimiento | Dólares RMSE / R² | Soles RMSE / R² | Fuente |

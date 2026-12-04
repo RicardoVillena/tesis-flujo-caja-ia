@@ -1,6 +1,42 @@
-# Indicadores de mejora del dataset SMV (propuesta, no ejecutada)
+# Indicadores de mejora del dataset SMV
 
-**Versión:** 0.1 — 2 de diciembre de 2026. **Estado:** propuesta para revisión crítica de Claude y aprobación humana. Referencia de fases: [PLAN_TRABAJO.md](PLAN_TRABAJO.md). Las metas no equivalen a resultados.
+**Matriz original:** versión 0.1, 2 de diciembre de 2026. [Plan de trabajo](PLAN_TRABAJO.md).
+
+
+## Resultados medidos del Avance 05
+
+| Indicador | Resultado |
+|---|---|
+| K02. Conciliación con fuente | FCL con ambas partidas corroboradas y fórmula consistente pasó de 3.897 a 3.986 de 4.221 filas. |
+| K08. Completitud | 89 FCO y 35 CAPEX recuperados. Los pares elegibles en la población no financiera pasaron de 2.735 a 2.783 (+1,76 %). |
+| K10. Trazabilidad del derivado | 124 partidas incorporadas con código y hash del XML, en 89 filas. En esas filas se calculó el FCL preliminar correspondiente. |
+| K11. Integridad del panel original | SHA-256 histórico verificado antes y después de generar el derivado. |
+
+[Informe de resultados](../../mejora_dataset/avance_05_resultados/INFORME_AVANCE_05.md) · [Cobertura antes y después](../../mejora_dataset/avance_05_resultados/salidas/cobertura_antes_despues.csv)
+
+La matriz siguiente conserva las definiciones y metas propuestas en el plan original.
+
+## Auditoría de disponibilidad temporal (Avance 06)
+
+**K05.** Se fijó el 30 de abril de t+1 como fecha de corte operativa. Se auditaron las 4.221 filas y los 26 atributos del inventario histórico. La evidencia disponible acredita **0 de 26 atributos** y **0 de 3.986 FCL conciliados** al corte. El filtro temporal queda reproducible y la habilitación histórica depende de recuperar las versiones publicadas. [Informe de cierre técnico](../../mejora_dataset/avance_06_cierre_dataset/INFORME_CIERRE.md)
+
+**Seguimiento (Avance 07).** Se recuperaron 21 años de inflación y seis de PBI real publicados al corte. En un piloto de tres emisoras, 17 atributos financieros tienen alguna coincidencia exacta al corte y seis FCL coinciden con el panel. La habilitación del panel completo sigue pendiente. [Informe de versiones históricas](../../mejora_dataset/avance_07_versiones_historicas/INFORME_VERSIONES.md)
+
+**Seguimiento (Avance 08).** Con FCL e inflación publicados al corte, y FCL del año siguiente documentado, se obtuvieron **7 pares** sobre **2.822** orígenes no financieros con año siguiente y moneda consistente (0,25 %). La muestra queda disponible para verificar el procedimiento. [Informe de muestra histórica](../../mejora_dataset/avance_08_muestra_historica/INFORME_MUESTRA.md)
+
+**Seguimiento (Avance 09).** Con el mismo corte y las mismas variables, la muestra se amplió de 7 a **15 pares** y de 2 a **4 emisoras**. La cobertura pasó de 0,25 % a **0,53 %** sobre los mismos 2.822 candidatos. [Informe de ampliación](../../mejora_dataset/avance_09_ampliacion/INFORME_AMPLIACION.md)
+
+**Seguimiento (Avance 10).** El panel derivado integra 19 versiones fechadas de FCL. Conserva 4.221 filas y lleva la cobertura de FCL del 92,35 % al 94,46 % frente al original, con las recuperaciones del Avance 05. En los 666 casos de 2017–2021, la combinación 75/25 con el derivado redujo el RMSE un 4,58 % y el MAE un 2,47 % en USD. En PEN el RMSE aumentó un 0,84 % y el MAE bajó un 0,56 %. El resultado es exploratorio y conserva Sprint 09 como referencia vigente. [Informe de datos y predicción](../../mejora_dataset/avance_10_datos_prediccion/INFORME_AVANCE_10.md)
+
+**Seguimiento (Avance 11).** La verificación histórica incorporó 11 estados auditados y elevó la muestra de 15 a **23 pares** y de 4 a **7 emisoras**. La cobertura pasó del 0,53 % al **0,82 %** sobre los mismos 2.822 candidatos. [Informe de verificación histórica](../../mejora_dataset/avance_11_verificacion_historica/INFORME_VERIFICACION.md)
+
+**Seguimiento (Avance 12).** En 22 pares documentados de 2022–2025, la combinación 75/25 con el dataset documental redujo el RMSE un **4,45 % en USD** y un **18,03 % en PEN**, frente a la referencia E1 reajustada hasta 2021. El MAE bajó un **0,66 % en USD** y un **18,73 % en PEN**. Es una verificación retrospectiva con confirmación temporal independiente pendiente. [Informe de verificación predictiva](../../mejora_dataset/avance_12_verificacion_predictiva/INFORME_PREDICCION.md)
+
+**Comparación ampliada (Avance 12).** Entre **388 casos** con entradas completas y FCL cotejado con los XML de la SMV, el RMSE bajó un **7,87 % en USD** y un **12,10 % en PEN** frente a E1. El MAE bajó un **6,19 % en USD** y un **8,56 % en PEN**. La muestra ampliada incluye los 22 casos con evidencia temporal y usa el FCL archivado como objetivo. [Resultados ampliados](../../mejora_dataset/avance_12_verificacion_predictiva/INFORME_PREDICCION.md#comparación-ampliada-en-388-casos-con-entradas-completas)
+
+**Seguimiento (Avance 13).** El pronóstico de 2026 quedó congelado localmente para **7 emisoras**, con evidencia al corte del FCL y el activo total de 2025 en las siete. Los resultados anuales de 2026 siguen pendientes de incorporar. [Informe de pronóstico 2026](../../mejora_dataset/avance_13_pronostico_2026/INFORME_PRONOSTICO.md)
+
+**Seguimiento (Avance 14).** Se cotejaron **175 valores por panel** para las siete emisoras del pronóstico 2026, correspondientes a 23 predictores E1 más el activo y el FCL de origen. Con la evidencia oficial, a precisión publicada y complementaria, coinciden **166** valores del panel documental y **135** del original. Se acreditaron **20 de 21** rezagos de flujo con documentos fechados y se corroboró el restante con una fuente complementaria. Los **12 valores mensuales** del tipo de cambio 2025 coinciden a los tres decimales del BCRP. El cotejo se circunscribe a las entradas de pronóstico de las siete emisoras. [Cotejo de insumos](../../mejora_dataset/avance_14_evidencia_al_corte/INFORME_EVIDENCIA.md)
 
 ## Reglas de medición
 
@@ -27,9 +63,9 @@
 | **K11** | **Preservación de evidencias históricas**. Control de integridad de archivos protegidos | Cantidad de archivos originales/históricos modificados sin autorización; conteo + verificación SHA-256 cuando exista registro | Resultados y datos históricos existentes con controles de hashes; no se fija cifra total sin inventario congelado | **0 modificaciones** de `data/raw/`, `data/processed/` y resultados/protocolos históricos durante F0-F3; en F4, nuevo derivado separado | `docs/EXPERIMENTOS_Y_RESULTADOS.md`; todas |
 | **K12** | **Desempeño predictivo comparable**. Diferencias de error sólo entre experimentos compatibles | ΔRMSE% = 100 × (RMSE_nuevo − RMSE_referencia)/RMSE_referencia; análogamente MAE, más número de años favorables | Exploratorio, 2017–2021: persistencia→boosting_abs E1, RMSE USD 192.066,28→188.714,03 (−1,75 %); PEN 236.116,91→233.620,76 (−1,06 %) | **No fijar mejora numérica anticipada**. Preservar monedas, unidades, población, filas, objetivo, horizonte y criterio; si cambian, separar los resultados. Confirmación sólo con información no examinada y protocolo congelado | `docs/ESTADO_MODELOS.md`, `reports/sprint_09/experimento_final/resumen_tecnico.md`; F5, previa aprobación |
 
-## Prioridad de medición y estados
+## Prioridad prevista en el plan original
 
-1. **F0 (actual):** validar definiciones, denominadores, metas y pertinencia con el alcance. Ningún valor nuevo se declara medido.
+1. **F0:** validar definiciones, denominadores, metas y pertinencia con el alcance. Ningún valor nuevo se declara medido.
 2. **F1:** calcular universos efectivos y coberturas K01, K02, K06, K08 y K09 donde la auditoría documental lo permita.
 3. **F2–F3 (requieren aprobación):** acreditar procedencia y evidencias para K02–K05.
 4. **F4 (requiere aprobación):** demostrar K07, K09–K11 sobre **nueva versión derivada**, sin alterar históricos.
