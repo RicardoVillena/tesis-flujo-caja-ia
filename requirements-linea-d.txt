@@ -1,0 +1,10 @@
+# Entorno con el que se reprodujo byte a byte la Línea D (src/linea_d_algoritmos.py --check).
+# Python 3.12 en un venv aislado; equivale al entorno conda tesis-fcl de
+# requirements-feature-engineering.txt más LightGBM y XGBoost (CPU).
+pandas==3.0.6
+numpy==2.5.4
+scikit-learn==1.9.1
+scipy==1.18.1
+lightgbm==4.6.0
+xgboost-cpu==3.1.3
+threadpoolctl
