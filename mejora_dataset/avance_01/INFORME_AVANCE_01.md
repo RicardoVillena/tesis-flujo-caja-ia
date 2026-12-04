@@ -1,5 +1,7 @@
 # Primera mejora del dataset SMV: verificación de la selección de registros y anotaciones de calidad por registro
 
+> **Resultados actualizados:** el [Avance 05](../avance_05_resultados/INFORME_AVANCE_05.md) mide la reducción de faltantes y verifica la trazabilidad e integridad del panel reconstruido.
+
 **Proyecto:** Predicción del flujo de caja libre preliminar (FCL) con inteligencia artificial — panel SMV 2005–2025
 **Avance:** 01, revisión local v1.1 · **Fecha:** 2 de diciembre de 2026 · **Rama:** `feature/mejora-dataset-smv-avance-01`
 **Naturaleza del resultado:** dataset con anotaciones de calidad. No es un dataset contablemente corregido.

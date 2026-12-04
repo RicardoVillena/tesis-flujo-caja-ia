@@ -1,0 +1,29 @@
+RPJ,Moneda,fecha_evidencia,fuente,posicion_miles,nota,variable,valor_documentado,valor_usado,coincide
+B20027,D lares,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,USD,Ventas de productos,ActivoTotal,8770128,8770128,True
+CM0006,D lares,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,USD,Cotejo documentado en el Avance 07,ActivoTotal,9224620,9224620,True
+B30121,Soles,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,PEN,Ingresos de actividades ordinarias,ActivoTotal,6712804,6712804,True
+B30140,Soles,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,PEN,Importes en miles de la BVL,ActivoTotal,365032,365032,True
+B60001,Soles,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,PEN,Suma de ingresos sin la participación en resultados de subsidiarias,ActivoTotal,3096176,3096176,True
+CI0003,Soles,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,PEN,Ingresos de actividades ordinarias,ActivoTotal,5771493,5771493,True
+CI0011,Soles,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,PEN,Cotejo documentado en el Avance 08,ActivoTotal,498518,498518,True
+B20027,D lares,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,USD,Ventas de productos,PasivoTotal,1765070,1765070,True
+CM0006,D lares,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,USD,Cotejo documentado en el Avance 07,PasivoTotal,1623615,1623615,True
+B30121,Soles,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,PEN,Ingresos de actividades ordinarias,PasivoTotal,1161064,1161064,True
+B30140,Soles,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,PEN,Importes en miles de la BVL,PasivoTotal,81312,81312,True
+B60001,Soles,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,PEN,Suma de ingresos sin la participación en resultados de subsidiarias,PasivoTotal,199950,199950,True
+CI0003,Soles,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,PEN,Ingresos de actividades ordinarias,PasivoTotal,2759257,2759257,True
+CI0011,Soles,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,PEN,Cotejo documentado en el Avance 08,PasivoTotal,217057,217057,True
+B20027,D lares,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,USD,Ventas de productos,TotalIngreso,5247623,5247623,True
+CM0006,D lares,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,USD,Cotejo documentado en el Avance 07,TotalIngreso,4728340,4728340,True
+B30121,Soles,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,PEN,Ingresos de actividades ordinarias,TotalIngreso,618370,618370,True
+B30140,Soles,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,PEN,Importes en miles de la BVL,TotalIngreso,151958,151957,False
+B60001,Soles,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,PEN,Suma de ingresos sin la participación en resultados de subsidiarias,TotalIngreso,54173,54173,True
+CI0003,Soles,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,PEN,Ingresos de actividades ordinarias,TotalIngreso,4750922,4750922,True
+CI0011,Soles,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,PEN,Cotejo documentado en el Avance 08,TotalIngreso,791608,791608,True
+B20027,D lares,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,USD,Ventas de productos,UtilidadNeta,2029245,2029245,True
+CM0006,D lares,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,USD,Cotejo documentado en el Avance 07,UtilidadNeta,1367129,1367129,True
+B30121,Soles,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,PEN,Ingresos de actividades ordinarias,UtilidadNeta,407545,407545,True
+B30140,Soles,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,PEN,Importes en miles de la BVL,UtilidadNeta,7536,7536,True
+B60001,Soles,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,PEN,Suma de ingresos sin la participación en resultados de subsidiarias,UtilidadNeta,480503,480503,True
+CI0003,Soles,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,PEN,Ingresos de actividades ordinarias,UtilidadNeta,295928,295928,True
+CI0011,Soles,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,PEN,Cotejo documentado en el Avance 08,UtilidadNeta,30213,30213,True

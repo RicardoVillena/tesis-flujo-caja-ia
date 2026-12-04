@@ -1,0 +1,9 @@
+panel,indicador,filas_panel,con_dato,conciliados,pendientes_con_dato,pct_sobre_panel,pct_sobre_datos_presentes
+original,FCO conciliado con SMV,4221,4131,4130,1,97.8441127694859,99.97579278625031
+original,CAPEX conciliado con SMV,4221,3974,3974,0,94.1483060886046,100.0
+original,CAPEX cero corroborado en SMV,4221,583,583,0,13.811892916370528,100.0
+original,FCL con ambas partidas conciliadas y fórmula consistente,4221,3898,3897,1,92.32409381663113,99.97434581836839
+derivado,FCO conciliado con SMV,4221,4220,4219,1,99.95261786306563,99.97630331753554
+derivado,CAPEX conciliado con SMV,4221,4009,4009,0,94.97749348495617,100.0
+derivado,CAPEX cero corroborado en SMV,4221,588,588,0,13.930348258706468,100.0
+derivado,FCL con ambas partidas conciliadas y fórmula consistente,4221,3987,3986,1,94.43259891021086,99.9749184850765

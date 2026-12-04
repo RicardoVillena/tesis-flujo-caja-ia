@@ -1,0 +1,4 @@
+RPJ,Ejercicio,Moneda,NombreEmpresa,FCO,FCO_monto1_smv,FCO_estado_smv,CAPEX_reportado,CAPEX_reportado_monto1_smv,CAPEX_reportado_estado_smv,ActivoTotal,activo_valor_comparativo_ano_siguiente,alerta_retrospectiva_escala_activo
+CD0009,2015,Soles,TRANSACCIONES FINANCIERAS S.A.,-401.0,-401,COINCIDE_SMV,0.0,0,COINCIDE_SMV,60862,60752732.0,True
+CD0009,2016,Soles,TRANSACCIONES FINANCIERAS S.A.,-409369.0,-409369,COINCIDE_SMV,0.0,0,COINCIDE_SMV,67619923,67620.0,True
+J40989,2025,D lares,EXPERTIA TRAVEL S.A.,-613.0,453,IMPORTE_DIFIERE,0.0,0,COINCIDE_SMV,69138,,False

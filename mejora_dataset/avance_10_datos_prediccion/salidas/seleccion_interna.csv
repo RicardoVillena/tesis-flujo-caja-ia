@@ -1,0 +1,21 @@
+Moneda,anio_objetivo,candidato,n_entrenamiento,primer_pronostico,segundo_pronostico,peso_primero,rmse_interno
+D lares,2017,ensamble_original,234,media,correccion,0.5,265394.36298132525
+D lares,2017,ensamble_documental,234,media,correccion,0.25,263820.7730104713
+D lares,2018,ensamble_original,255,persistencia,relativo,0.25,257758.91902102964
+D lares,2018,ensamble_documental,255,correccion,relativo,0.5,264536.10366242897
+D lares,2019,ensamble_original,280,relativo,relativo,1.0,160528.53158239074
+D lares,2019,ensamble_documental,280,media,relativo,0.25,173154.45556420265
+D lares,2020,ensamble_original,306,correccion,relativo,0.25,148965.1278322036
+D lares,2020,ensamble_documental,306,persistencia,directo,0.25,161522.31358296695
+D lares,2021,ensamble_original,330,correccion,directo,0.5,111931.71385111299
+D lares,2021,ensamble_documental,330,mediana_empresa,relativo,0.25,112872.69207843005
+Soles,2017,ensamble_original,1366,mediana_empresa,mediana_empresa,1.0,330430.7265119608
+Soles,2017,ensamble_documental,1366,mediana_empresa,mediana_empresa,1.0,331683.6778212017
+Soles,2018,ensamble_original,1486,mediana_empresa,mediana_empresa,1.0,314550.02249562694
+Soles,2018,ensamble_documental,1486,mediana_empresa,mediana_empresa,1.0,314550.02249562694
+Soles,2019,ensamble_original,1599,mediana_empresa,mediana_empresa,1.0,148088.3675413263
+Soles,2019,ensamble_documental,1599,mediana_empresa,relativo,0.75,147949.66781646
+Soles,2020,ensamble_original,1705,persistencia,directo,0.5,149286.1537874076
+Soles,2020,ensamble_documental,1705,mediana_empresa,relativo,0.5,149869.070295368
+Soles,2021,ensamble_original,1811,persistencia,directo,0.5,175442.4768168449
+Soles,2021,ensamble_documental,1811,persistencia,directo,0.5,176101.0941901117

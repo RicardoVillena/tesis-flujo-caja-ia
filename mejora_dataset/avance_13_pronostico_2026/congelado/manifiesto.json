@@ -1,0 +1,22 @@
+{
+  "fecha_registro_local": "2026-12-02",
+  "fecha_corte_insumos": "2026-04-30",
+  "anio_objetivo": 2026,
+  "fecha_limite_resultados": "2027-04-30",
+  "entorno": {
+    "python": "3.12.3",
+    "pandas": "3.0.5",
+    "numpy": "2.5.2",
+    "scikit-learn": "1.9.0"
+  },
+  "archivos_sha256": {
+    "pronosticos.csv": "4e5b2535d7fdc381d1ab40e6f42a94d32bd490a76751951cf99a596e0c209f62",
+    "ajustes.csv": "526e134cc8c70a959964f412796cc535ea90686555b9a313111838b4fdaad7f0",
+    "insumos_usados.csv": "79b42ceab609c7d5ce869f21acf8468a183a968ad2e11887b80b65a977e49441",
+    "evidencia_flujos_y_rezagos.csv": "19c95db51d9043b0257b37f84bfdc89d06fd8cebeef87d1e3d6735418058f59d",
+    "cotejo_partidas_2025.csv": "f59d80dad22bfe45c6c74615d16b717ccaeac4939a1cd73cb62e07d369e63cd2",
+    "cotejo_macro_2025.csv": "8caa3a2458c407f184775d89752001a30c536fb3b9ef2a384a7fef8b1dab446e",
+    "plantilla_resultados_2026.csv": "58d6ca903b3eb3508d191637ecb9250dc249d686c8dcd6fc83c237e84a8cfe8b",
+    "PROTOCOLO.md": "7154bfc829477e792d96b5dc7b5e405058fdd29332d72444e2b9238a85274128"
+  }
+}

@@ -1,0 +1,127 @@
+RPJ,Moneda,Ejercicio,variable,valor,fecha,fuente,tipo_evidencia
+B20027,D lares,2022,CAPEX_reportado,-334609,2025-05-31,https://www.aai.com.pe/wp-content/uploads/2025/05/SCC-1224.pdf#page=9,FUENTE_COMPLEMENTARIA
+B20027,D lares,2022,FCL_preliminar,1064396,2025-05-31,https://www.aai.com.pe/wp-content/uploads/2025/05/SCC-1224.pdf#page=9,FUENTE_COMPLEMENTARIA
+B20027,D lares,2022,FCO,1399005,2025-05-31,https://www.aai.com.pe/wp-content/uploads/2025/05/SCC-1224.pdf#page=9,FUENTE_COMPLEMENTARIA
+B20027,D lares,2023,CAPEX_reportado,-309801,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,ESTADO_AUDITADO
+B20027,D lares,2023,FCL_preliminar,1535882,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,ESTADO_AUDITADO
+B20027,D lares,2023,FCO,1845683,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,ESTADO_AUDITADO
+B20027,D lares,2024,ActivoTotal,8063541,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B20027,D lares,2024,CAPEX_reportado,-261563,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2024,FCL_preliminar,1787893,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2024,FCO,2049456,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2024,TotalIngreso,4604625,2025-03-27,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20Aud%20A%C3%B1o%202024.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+B20027,D lares,2025,ActivoTotal,8770128,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B20027,D lares,2025,CAPEX_reportado,-488891,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2025,FCL_preliminar,1838206,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2025,FCO,2327097,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=10,INVENTARIO_AVANCE_13
+B20027,D lares,2025,PasivoTotal,1765070,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B20027,D lares,2025,TotalIngreso,5247623,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B20027,D lares,2025,UtilidadNeta,2029245,2026-03-26,https://www.smv.gob.pe/ConsultasP8/temp/SPCC%20EEFF%20AUD%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2022,CAPEX_reportado,0,2023-03-03,https://grupounacem.com/inversionistas/wp-content/uploads/2023/06/3-EEFF-Separados-Auditados-UNACEM-Corp-2022-1.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2022,FCL_preliminar,249163,2023-03-03,https://grupounacem.com/inversionistas/wp-content/uploads/2023/06/3-EEFF-Separados-Auditados-UNACEM-Corp-2022-1.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2022,FCO,249163,2023-03-03,https://grupounacem.com/inversionistas/wp-content/uploads/2023/06/3-EEFF-Separados-Auditados-UNACEM-Corp-2022-1.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2023,CAPEX_reportado,-130,2024-03-01,https://grupounacem.com/inversionistas/wp-content/uploads/2024/03/3-EEFF-Sep-auditados-UNACEM-Corp-2023.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2023,FCL_preliminar,447280,2024-03-01,https://grupounacem.com/inversionistas/wp-content/uploads/2024/03/3-EEFF-Sep-auditados-UNACEM-Corp-2023.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2023,FCO,447410,2024-03-01,https://grupounacem.com/inversionistas/wp-content/uploads/2024/03/3-EEFF-Sep-auditados-UNACEM-Corp-2023.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2024,ActivoTotal,6486682,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2024,CAPEX_reportado,-86,2025-03-07,https://www.smv.gob.pe/ConsultasP8/temp/4%20EEFF%20Sep%20UNACEM%20Corp%202024.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2024,FCL_preliminar,279888,2025-03-07,https://www.smv.gob.pe/ConsultasP8/temp/4%20EEFF%20Sep%20UNACEM%20Corp%202024.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2024,FCO,279974,2025-03-07,https://www.smv.gob.pe/ConsultasP8/temp/4%20EEFF%20Sep%20UNACEM%20Corp%202024.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2024,TotalIngreso,507142,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2025,ActivoTotal,6712804,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2025,CAPEX_reportado,-115,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2025,FCL_preliminar,359101,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2025,FCO,359216,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf,INVENTARIO_AVANCE_13
+B30121,Soles,2025,PasivoTotal,1161064,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2025,TotalIngreso,618370,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30121,Soles,2025,UtilidadNeta,407545,2026-03-03,https://www.smv.gob.pe/ConsultasP8/temp/3%20EEFF%20Auditado%20Separado%20Unacem%20Corp%202025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2022,CAPEX_reportado,-1818.875,2023-03-23,https://financialfilings.com/filings/hidrostal-sa/annual-report/2023/49287826/,INVENTARIO_AVANCE_13
+B30140,Soles,2022,FCL_preliminar,-215.011,2023-03-23,https://financialfilings.com/filings/hidrostal-sa/annual-report/2023/49287826/,INVENTARIO_AVANCE_13
+B30140,Soles,2022,FCO,1603.864,2023-03-23,https://financialfilings.com/filings/hidrostal-sa/annual-report/2023/49287826/,INVENTARIO_AVANCE_13
+B30140,Soles,2023,CAPEX_reportado,-4668.613,2024-03-16,https://financialfilings.com/filings/hidrostal-sa/annual-report/2024/49251514/,INVENTARIO_AVANCE_13
+B30140,Soles,2023,FCL_preliminar,12266.952,2024-03-16,https://financialfilings.com/filings/hidrostal-sa/annual-report/2024/49251514/,INVENTARIO_AVANCE_13
+B30140,Soles,2023,FCO,16935.565,2024-03-16,https://financialfilings.com/filings/hidrostal-sa/annual-report/2024/49251514/,INVENTARIO_AVANCE_13
+B30140,Soles,2024,ActivoTotal,373692,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2024,CAPEX_reportado,-4004.83,2025-03-14,https://www.smv.gob.pe/ConsultasP8/temp/Hidrostal%20EEFF%20Auditado%202024.pdf,INVENTARIO_AVANCE_13
+B30140,Soles,2024,FCL_preliminar,-3610.272,2025-03-14,https://www.smv.gob.pe/ConsultasP8/temp/Hidrostal%20EEFF%20Auditado%202024.pdf,INVENTARIO_AVANCE_13
+B30140,Soles,2024,FCO,394.558,2025-03-14,https://www.smv.gob.pe/ConsultasP8/temp/Hidrostal%20EEFF%20Auditado%202024.pdf,INVENTARIO_AVANCE_13
+B30140,Soles,2024,TotalIngreso,141647,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2025,ActivoTotal,365032,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2025,CAPEX_reportado,-6547.194,2026-03-17,https://es.marketscreener.com/noticias/hidrostal-s-a-convocatoria-a-juntas-de-accionistas-junta-de-acreedores-o-asamblea-de-obligacionis-ce7e5edbdb8af724,INVENTARIO_AVANCE_13
+B30140,Soles,2025,FCL_preliminar,6738.04,2026-03-17,https://es.marketscreener.com/noticias/hidrostal-s-a-convocatoria-a-juntas-de-accionistas-junta-de-acreedores-o-asamblea-de-obligacionis-ce7e5edbdb8af724,INVENTARIO_AVANCE_13
+B30140,Soles,2025,FCO,13285.234,2026-03-17,https://es.marketscreener.com/noticias/hidrostal-s-a-convocatoria-a-juntas-de-accionistas-junta-de-acreedores-o-asamblea-de-obligacionis-ce7e5edbdb8af724,INVENTARIO_AVANCE_13
+B30140,Soles,2025,PasivoTotal,81312,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2025,TotalIngreso,151958,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B30140,Soles,2025,UtilidadNeta,7536,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2022,CAPEX_reportado,-3280,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,ESTADO_AUDITADO
+B60001,Soles,2022,FCL_preliminar,240341,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,ESTADO_AUDITADO
+B60001,Soles,2022,FCO,243621,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,ESTADO_AUDITADO
+B60001,Soles,2023,CAPEX_reportado,-901,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,INVENTARIO_AVANCE_13
+B60001,Soles,2023,FCL_preliminar,315794,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,INVENTARIO_AVANCE_13
+B60001,Soles,2023,FCO,316695,2024-02-28,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2023.pdf#page=13,INVENTARIO_AVANCE_13
+B60001,Soles,2024,ActivoTotal,2954315,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2024,CAPEX_reportado,-1352,2025-03-24,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2024.pdf#page=12,INVENTARIO_AVANCE_13
+B60001,Soles,2024,FCL_preliminar,269774,2025-03-24,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2024.pdf#page=12,INVENTARIO_AVANCE_13
+B60001,Soles,2024,FCO,271126,2025-03-24,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2024.pdf#page=12,INVENTARIO_AVANCE_13
+B60001,Soles,2024,TotalIngreso,69323,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2025,ActivoTotal,3096176,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2025,CAPEX_reportado,-3622,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=3,INVENTARIO_AVANCE_13
+B60001,Soles,2025,FCL_preliminar,372702,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=3,INVENTARIO_AVANCE_13
+B60001,Soles,2025,FCO,376324,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=3,INVENTARIO_AVANCE_13
+B60001,Soles,2025,PasivoTotal,199950,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2025,TotalIngreso,54173,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+B60001,Soles,2025,UtilidadNeta,480503,2026-02-25,https://www.smv.gob.pe/ConsultasP8/temp/InformeFerreycorpSeparado2025.pdf#page=7,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2022,CAPEX_reportado,-351982,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202022.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2022,FCL_preliminar,-154059,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202022.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2022,FCO,197923,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202022.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2023,CAPEX_reportado,-449755,2024-02-29,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202023.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2023,FCL_preliminar,728788,2024-02-29,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202023.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2023,FCO,1178543,2024-02-29,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202023.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2024,ActivoTotal,5813133,2026-03-17,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2024,CAPEX_reportado,-342530,2025-02-28,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202024.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2024,FCL_preliminar,33720,2025-02-28,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202024.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2024,FCO,376250,2025-02-28,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202024.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2024,TotalIngreso,4369096,2026-03-17,https://archivos.bvl.com.pe/pubdif/eeffcom/EF202512-27.htm,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2025,ActivoTotal,5771493,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2025,CAPEX_reportado,-170236,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2025,FCL_preliminar,638461,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2025,FCO,808697,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=12,INVENTARIO_AVANCE_13
+CI0003,Soles,2025,PasivoTotal,2759257,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2025,TotalIngreso,4750922,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0003,Soles,2025,UtilidadNeta,295928,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Separados%20CAASA%202025.pdf#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2022,CAPEX_reportado,-8791,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2022-21.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2022,FCL_preliminar,44754,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2022-21.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2022,FCO,53545,2023-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2022-21.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2023,CAPEX_reportado,-15756,2024-02-22,https://documents.bvl.com.pe/hhii/CI0011/20240222184901/LAIVE3231321232234522.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2023,FCL_preliminar,9007,2024-02-22,https://documents.bvl.com.pe/hhii/CI0011/20240222184901/LAIVE3231321232234522.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2023,FCO,24763,2024-02-22,https://documents.bvl.com.pe/hhii/CI0011/20240222184901/LAIVE3231321232234522.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2024,ActivoTotal,574771,2025-02-27,https://documents.bvl.com.pe/hhii/CI0011/20250227191501/LAIVE3231321232244523.PDF#page=8,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2024,CAPEX_reportado,-20192,2025-02-27,https://documents.bvl.com.pe/hhii/CI0011/20250227191501/LAIVE3231321232244523.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2024,FCL_preliminar,23261,2025-02-27,https://documents.bvl.com.pe/hhii/CI0011/20250227191501/LAIVE3231321232244523.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2024,FCO,43453,2025-02-27,https://documents.bvl.com.pe/hhii/CI0011/20250227191501/LAIVE3231321232244523.PDF,INVENTARIO_AVANCE_13
+CI0011,Soles,2024,TotalIngreso,771434,2025-02-27,https://documents.bvl.com.pe/hhii/CI0011/20250227191501/LAIVE3231321232244523.PDF#page=9,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2025,ActivoTotal,498518,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2025,CAPEX_reportado,-34330,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2025,FCL_preliminar,36273,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2025,FCO,70603,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,INVENTARIO_AVANCE_13
+CI0011,Soles,2025,PasivoTotal,217057,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2025,TotalIngreso,791608,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,ESTADO_O_REGISTRO_OFICIAL
+CI0011,Soles,2025,UtilidadNeta,30213,2026-02-26,https://www.smv.gob.pe/ConsultasP8/temp/INFORM%20LAIVE.pdf,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2022,CAPEX_reportado,-206354,2023-02-17,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%2031%2012%2022%2021.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2022,FCL_preliminar,660707,2023-02-17,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%2031%2012%2022%2021.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2022,FCO,867061,2023-02-17,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%2031%2012%2022%2021.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2023,CAPEX_reportado,-312206,2024-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202023.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2023,FCL_preliminar,1055052,2024-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202023.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2023,FCO,1367258,2024-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202023.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2024,ActivoTotal,8034461,2025-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202024.pdf#page=9,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2024,CAPEX_reportado,-345802,2025-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202024.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2024,FCL_preliminar,1352796,2025-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202024.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2024,FCO,1698598,2025-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202024.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2024,TotalIngreso,4238322,2025-02-21,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202024.pdf#page=10,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2025,ActivoTotal,9224620,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2025,CAPEX_reportado,-388382,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2025,FCL_preliminar,1351541,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2025,FCO,1739923,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,INVENTARIO_AVANCE_13
+CM0006,D lares,2025,PasivoTotal,1623615,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2025,TotalIngreso,4728340,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,ESTADO_O_REGISTRO_OFICIAL
+CM0006,D lares,2025,UtilidadNeta,1367129,2026-02-23,https://www.smv.gob.pe/ConsultasP8/temp/Estados%20Financieros%202025.pdf,ESTADO_O_REGISTRO_OFICIAL

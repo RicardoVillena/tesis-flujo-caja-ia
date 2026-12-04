@@ -1,0 +1,5 @@
+variable,valor_publicado,decimales,fecha_evidencia,fuente,definicion_comparable,valor_usado,coincide_a_precision_publicada
+inflacion_lima_dic_dic_pct,1.51,2,2026-01-08,https://www.bcrp.gob.pe/docs/Publicaciones/Presentaciones-Discursos/2026/presentacion-01-2026.pdf#page=12,True,1.5087997391866725,True
+crecimiento_pbi_real_pct,3.4,1,2026-02-20,https://www.bcrp.gob.pe/docs/Publicaciones/Notas-Estudios/2026/nota-de-estudios-14-2026.pdf#page=1,True,3.44437227184204,True
+tasa_referencia_promedio_pct,4.5,2,2026-01-08,https://www.bcrp.gob.pe/docs/Publicaciones/Presentaciones-Discursos/2026/presentacion-01-2026.pdf#page=2,True,4.5,True
+tipo_cambio_promedio_soles_usd,3.568,3,2026-03-05,https://www.bcrp.gob.pe/docs/Estadisticas/Cuadros-Estadisticos/2026/cuadros-estadisticos-09-2026.pdf#page=40,False,3.568932059314955,False

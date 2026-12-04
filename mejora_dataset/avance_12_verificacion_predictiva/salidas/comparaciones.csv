@@ -1,0 +1,21 @@
+Moneda,n,candidato,referencia,metrica,antes,despues,variacion_pct
+D lares,5,combinacion_original,referencia_E1,RMSE,451900.1813209005,444009.8836637634,-1.7460266632497958
+D lares,5,combinacion_original,referencia_E1,MAE,308277.3576951886,310961.6613996629,0.8707430622032319
+D lares,5,combinacion_documental,referencia_E1,RMSE,451900.1813209005,431807.0681933803,-4.446360935016266
+D lares,5,combinacion_documental,referencia_E1,MAE,308277.3576951886,306253.294897632,-0.6565719950013122
+D lares,5,combinacion_documental,combinacion_original,RMSE,444009.8836637634,431807.0681933803,-2.7483206836954004
+D lares,5,combinacion_documental,combinacion_original,MAE,310961.6613996629,306253.294897632,-1.5141308677211844
+D lares,5,combinacion_documental,persistencia_documentada,RMSE,450624.2586093208,431807.0681933803,-4.1758050207977115
+D lares,5,combinacion_documental,persistencia_documentada,MAE,324073.2,306253.294897632,-5.498728405301036
+D lares,5,referencia_E1,persistencia_documentada,RMSE,450624.2586093208,451900.1813209005,0.28314558908065846
+D lares,5,referencia_E1,persistencia_documentada,MAE,324073.2,308277.3576951886,-4.874158771787178
+Soles,17,combinacion_original,referencia_E1,RMSE,311097.0082768467,253268.70483722046,-18.58851158998115
+Soles,17,combinacion_original,referencia_E1,MAE,180056.80455784625,145947.63114794524,-18.94356255719448
+Soles,17,combinacion_documental,referencia_E1,RMSE,311097.0082768467,255004.01381977287,-18.030708417213848
+Soles,17,combinacion_documental,referencia_E1,MAE,180056.80455784625,146330.9003471487,-18.73070239889908
+Soles,17,combinacion_documental,combinacion_original,RMSE,253268.70483722046,255004.01381977287,0.685165182041625
+Soles,17,combinacion_documental,combinacion_original,MAE,145947.63114794524,146330.9003471487,0.26260734496947874
+Soles,17,combinacion_documental,persistencia_documentada,RMSE,366196.79523029947,255004.01381977287,-30.36421477708399
+Soles,17,combinacion_documental,persistencia_documentada,MAE,214629.22882352938,146330.9003471487,-31.821541199561565
+Soles,17,referencia_E1,persistencia_documentada,RMSE,366196.79523029947,311097.0082768467,-15.046496220372639
+Soles,17,referencia_E1,persistencia_documentada,MAE,214629.22882352938,180056.80455784625,-16.107975812608906
