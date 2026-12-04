@@ -1,0 +1,121 @@
+moneda,modelo_central,metodo,nivel,anio_objetivo,n,cobertura,amplitud_media,puntuacion_media
+D lares,m4_anclado,residuo_absoluto,0.8,2017,21,0.714285714286,152799.858659,857230.483667
+D lares,m4_anclado,residuo_absoluto,0.8,2018,25,0.88,198055.408574,752525.036573
+D lares,m4_anclado,residuo_absoluto,0.8,2019,26,0.769230769231,186851.282781,460157.197839
+D lares,m4_anclado,residuo_absoluto,0.8,2020,24,0.916666666667,213430.068152,344280.181583
+D lares,m4_anclado,residuo_absoluto,0.8,2021,23,0.782608695652,186851.282781,1122223.45668
+D lares,m4_anclado,residuo_absoluto,0.95,2017,21,0.952380952381,819306.570073,1836239.24388
+D lares,m4_anclado,residuo_absoluto,0.95,2018,25,0.96,1094481.72918,1963932.56656
+D lares,m4_anclado,residuo_absoluto,0.95,2019,26,1,1887085.87757,1887085.87757
+D lares,m4_anclado,residuo_absoluto,0.95,2020,24,1,891516.70053,891516.70053
+D lares,m4_anclado,residuo_absoluto,0.95,2021,23,0.869565217391,792598.66644,2633999.60618
+D lares,m4_anclado,residuo_escalado_activo,0.8,2017,21,0.666666666667,147746.114323,698056.959566
+D lares,m4_anclado,residuo_escalado_activo,0.8,2018,25,0.8,171337.606107,626124.601466
+D lares,m4_anclado,residuo_escalado_activo,0.8,2019,26,0.769230769231,199936.607028,373914.320412
+D lares,m4_anclado,residuo_escalado_activo,0.8,2020,24,0.875,227602.184157,289096.031516
+D lares,m4_anclado,residuo_escalado_activo,0.8,2021,23,0.782608695652,200519.246005,908791.595
+D lares,m4_anclado,residuo_escalado_activo,0.95,2017,21,0.904761904762,336302.36678,1277577.30338
+D lares,m4_anclado,residuo_escalado_activo,0.95,2018,25,0.96,504879.091592,1135700.32722
+D lares,m4_anclado,residuo_escalado_activo,0.95,2019,26,1,688798.748065,688798.748065
+D lares,m4_anclado,residuo_escalado_activo,0.95,2020,24,1,567858.160626,567858.160626
+D lares,m4_anclado,residuo_escalado_activo,0.95,2021,23,0.869565217391,408879.628626,1604815.95609
+D lares,persistencia,residuo_absoluto,0.8,2017,21,0.666666666667,161478,863221.809524
+D lares,persistencia,residuo_absoluto,0.8,2018,25,0.8,188424,743782.4
+D lares,persistencia,residuo_absoluto,0.8,2019,26,0.807692307692,191162,498796.615385
+D lares,persistencia,residuo_absoluto,0.8,2020,24,0.958333333333,228302,350626.583333
+D lares,persistencia,residuo_absoluto,0.8,2021,23,0.695652173913,154534,1129750.08696
+D lares,persistencia,residuo_absoluto,0.95,2017,21,0.952380952381,809144,1824359.2381
+D lares,persistencia,residuo_absoluto,0.95,2018,25,0.96,1136328,1720944
+D lares,persistencia,residuo_absoluto,0.95,2019,26,1,1867098,1867098
+D lares,persistencia,residuo_absoluto,0.95,2020,24,1,984236,984236
+D lares,persistencia,residuo_absoluto,0.95,2021,23,0.869565217391,815460,2575945.21739
+D lares,persistencia,residuo_escalado_activo,0.8,2017,21,0.714285714286,165970.65228,676961.702044
+D lares,persistencia,residuo_escalado_activo,0.8,2018,25,0.8,177451.703274,568638.651979
+D lares,persistencia,residuo_escalado_activo,0.8,2019,26,0.769230769231,219974.617273,407506.150805
+D lares,persistencia,residuo_escalado_activo,0.8,2020,24,0.875,215235.959457,301576.049016
+D lares,persistencia,residuo_escalado_activo,0.8,2021,23,0.782608695652,161664.946696,934358.183476
+D lares,persistencia,residuo_escalado_activo,0.95,2017,21,0.904761904762,334222.067812,1271871.63892
+D lares,persistencia,residuo_escalado_activo,0.95,2018,25,0.96,524182.572533,861045.237901
+D lares,persistencia,residuo_escalado_activo,0.95,2019,26,1,679044.809268,679044.809268
+D lares,persistencia,residuo_escalado_activo,0.95,2020,24,0.958333333333,607426.849037,624334.395898
+D lares,persistencia,residuo_escalado_activo,0.95,2021,23,0.95652173913,592833.819193,946757.41845
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2017,21,0.666666666667,152799.858659,858766.472321
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2018,25,0.84,196964.831203,722706.845639
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2019,26,0.807692307692,196964.831203,472168.299809
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2020,24,0.958333333333,210694.162617,329791.317511
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2021,23,0.695652173913,145871.419308,1126407.41296
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2017,21,0.952380952381,819306.570073,1823479.92481
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2018,25,0.96,1094481.72918,1696401.31148
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2019,26,1,1846881.20705,1846881.20705
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2020,24,1,928959.177509,928959.177509
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2021,23,0.869565217391,782360.506108,2627841.68294
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2017,21,0.666666666667,147746.114323,700727.061563
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2018,25,0.8,173984.312179,553541.223585
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2019,26,0.769230769231,198053.468745,394702.468726
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2020,24,0.875,220740.458848,291271.979385
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2021,23,0.782608695652,185479.335179,911116.991794
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2017,21,0.904761904762,336302.36678,1274759.9145
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2018,25,0.96,504879.091592,868169.072144
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2019,26,1,671692.164516,671692.164516
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2020,24,0.958333333333,560578.931892,568795.443686
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2021,23,0.95652173913,547111.392391,1012666.04108
+Soles,m4_anclado,residuo_absoluto,0.8,2017,120,0.858333333333,125651.892456,269616.428529
+Soles,m4_anclado,residuo_absoluto,0.8,2018,113,0.796460176991,115745.787561,412053.363303
+Soles,m4_anclado,residuo_absoluto,0.8,2019,106,0.764150943396,111932.956394,620602.193728
+Soles,m4_anclado,residuo_absoluto,0.8,2020,106,0.745283018868,111684.164945,536698.793988
+Soles,m4_anclado,residuo_absoluto,0.8,2021,102,0.735294117647,145707.543985,1212533.67026
+Soles,m4_anclado,residuo_absoluto,0.95,2017,120,0.983333333333,522851.552307,685919.617579
+Soles,m4_anclado,residuo_absoluto,0.95,2018,113,0.946902654867,444818.264162,973103.804568
+Soles,m4_anclado,residuo_absoluto,0.95,2019,106,0.952830188679,473732.757165,1742868.11706
+Soles,m4_anclado,residuo_absoluto,0.95,2020,106,0.924528301887,371313.914198,1329909.95022
+Soles,m4_anclado,residuo_absoluto,0.95,2021,102,0.921568627451,526393.883947,3631690.25696
+Soles,m4_anclado,residuo_escalado_activo,0.8,2017,120,0.883333333333,143403.438259,216868.887622
+Soles,m4_anclado,residuo_escalado_activo,0.8,2018,113,0.823008849558,128505.210388,313362.584782
+Soles,m4_anclado,residuo_escalado_activo,0.8,2019,106,0.792452830189,126291.516681,518571.940289
+Soles,m4_anclado,residuo_escalado_activo,0.8,2020,106,0.735849056604,117045.583859,439896.514031
+Soles,m4_anclado,residuo_escalado_activo,0.8,2021,102,0.754901960784,138591.660358,1083299.72831
+Soles,m4_anclado,residuo_escalado_activo,0.95,2017,120,0.983333333333,375004.797534,387669.395568
+Soles,m4_anclado,residuo_escalado_activo,0.95,2018,113,0.964601769912,317931.097059,563541.324469
+Soles,m4_anclado,residuo_escalado_activo,0.95,2019,106,0.971698113208,279413.119594,1355884.81778
+Soles,m4_anclado,residuo_escalado_activo,0.95,2020,106,0.924528301887,247160.560725,850613.033217
+Soles,m4_anclado,residuo_escalado_activo,0.95,2021,102,0.882352941176,280610.976418,3254733.37566
+Soles,persistencia,residuo_absoluto,0.8,2017,120,0.816666666667,131876,311935.333333
+Soles,persistencia,residuo_absoluto,0.8,2018,113,0.83185840708,131632,361966.513274
+Soles,persistencia,residuo_absoluto,0.8,2019,106,0.745283018868,120288,652426.797952
+Soles,persistencia,residuo_absoluto,0.8,2020,106,0.72641509434,123870,547309.339623
+Soles,persistencia,residuo_absoluto,0.8,2021,102,0.735294117647,161200,1285076.07843
+Soles,persistencia,residuo_absoluto,0.95,2017,120,0.975,550010,761117.333333
+Soles,persistencia,residuo_absoluto,0.95,2018,113,0.964601769912,487240,845895.575221
+Soles,persistencia,residuo_absoluto,0.95,2019,106,0.943396226415,445866,1822446.75472
+Soles,persistencia,residuo_absoluto,0.95,2020,106,0.924528301887,360758,1310689.32075
+Soles,persistencia,residuo_absoluto,0.95,2021,102,0.93137254902,492208,3900180.54902
+Soles,persistencia,residuo_escalado_activo,0.8,2017,120,0.841666666667,141469.858779,230308.445178
+Soles,persistencia,residuo_escalado_activo,0.8,2018,113,0.849557522124,130351.362788,284500.640002
+Soles,persistencia,residuo_escalado_activo,0.8,2019,106,0.764150943396,131328.285005,553400.970616
+Soles,persistencia,residuo_escalado_activo,0.8,2020,106,0.707547169811,131368.439425,444227.620682
+Soles,persistencia,residuo_escalado_activo,0.8,2021,102,0.71568627451,147778.825871,1151501.41251
+Soles,persistencia,residuo_escalado_activo,0.95,2017,120,0.975,351139.399715,383270.23097
+Soles,persistencia,residuo_escalado_activo,0.95,2018,113,0.964601769912,300645.871833,515912.923638
+Soles,persistencia,residuo_escalado_activo,0.95,2019,106,0.962264150943,293781.369159,1484813.37028
+Soles,persistencia,residuo_escalado_activo,0.95,2020,106,0.915094339623,253585.886697,892250.941282
+Soles,persistencia,residuo_escalado_activo,0.95,2021,102,0.911764705882,312267.675015,3403470.74669
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2017,120,0.841666666667,125651.892456,293578.524218
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2018,113,0.796460176991,117390.732294,390999.657424
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2019,106,0.754716981132,115123.32308,631765.896767
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2020,106,0.754716981132,125987.93807,525424.170185
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,2021,102,0.745098039216,152297.781167,1242275.78173
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2017,120,0.975,522851.552307,752530.301807
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2018,113,0.964601769912,444818.264162,892937.006973
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2019,106,0.952830188679,418434.936221,1788816.80691
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2020,106,0.924528301887,363074.533945,1299147.99225
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,2021,102,0.901960784314,434868.495888,3783795.57245
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2017,120,0.883333333333,143403.438259,227031.006485
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2018,113,0.83185840708,128806.20591,295941.830417
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2019,106,0.801886792453,126418.191004,536400.452477
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2020,106,0.735849056604,120463.864336,430288.918213
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,2021,102,0.754901960784,134750.8544,1112233.83559
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2017,120,0.975,375004.797534,399215.961519
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2018,113,0.964601769912,317931.097059,551170.990222
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2019,106,0.971698113208,275413.350377,1443571.42156
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2020,106,0.924528301887,249632.768661,872972.153468
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,2021,102,0.911764705882,306984.077473,3267305.16618

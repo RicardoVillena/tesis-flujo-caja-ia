@@ -1,0 +1,3 @@
+moneda,delta_RMSE_interno_pct,delta_MAE_interno_pct,anios_bajan_ambos,preserva_otra_moneda,cumple_regla_B2
+D lares,0.187219824998,-0.18434661062,1,False,False
+Soles,-0.516513842184,-2.70531562368,2,False,False

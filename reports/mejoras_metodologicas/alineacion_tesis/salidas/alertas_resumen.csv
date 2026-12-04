@@ -1,0 +1,13 @@
+moneda,nivel,alerta,n,negativos_observados
+D lares,0.8,alerta_de_fcl_negativo,6,3
+D lares,0.8,rango_positivo,29,1
+D lares,0.8,signo_incierto,84,28
+D lares,0.95,alerta_de_fcl_negativo,1,0
+D lares,0.95,rango_positivo,7,0
+D lares,0.95,signo_incierto,111,32
+Soles,0.8,alerta_de_fcl_negativo,18,14
+Soles,0.8,rango_positivo,135,15
+Soles,0.8,signo_incierto,394,140
+Soles,0.95,alerta_de_fcl_negativo,5,2
+Soles,0.95,rango_positivo,46,2
+Soles,0.95,signo_incierto,496,165

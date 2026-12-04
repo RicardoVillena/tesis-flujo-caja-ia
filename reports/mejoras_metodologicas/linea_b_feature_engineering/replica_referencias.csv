@@ -1,0 +1,7 @@
+procedimiento,moneda,size,max
+persistencia,D lares,119,0
+persistencia,Soles,547,1.81898940355e-11
+persistencia|boosting_abs:E1,D lares,119,3.72529029846e-09
+persistencia|boosting_abs:E1,Soles,547,3.72529029846e-09
+persistencia|ridge:E1,D lares,119,4.19095158577e-09
+persistencia|ridge:E1,Soles,547,4.09781932831e-08

@@ -1,0 +1,25 @@
+moneda,modelo_central,metodo,nivel,n,cobertura,amplitud_media,puntuacion_media
+D lares,m4_anclado,residuo_absoluto,0.8,119,0.81512605042,188556.443177,696243.000645
+D lares,m4_anclado,residuo_absoluto,0.95,119,0.957983193277,1119814.15259,1837831.62065
+D lares,m4_anclado,residuo_escalado_activo,0.8,119,0.781512605042,190410.549698,570374.74756
+D lares,m4_anclado,residuo_escalado_activo,0.95,119,0.949579831933,509461.527355,1039241.69619
+D lares,persistencia,residuo_absoluto,0.8,119,0.789915966387,185759.495798,706640.504202
+D lares,persistencia,residuo_absoluto,0.95,119,0.957983193277,1145563.15966,1787799.12605
+D lares,persistencia,residuo_escalado_activo,0.8,119,0.789915966387,189285.488486,569372.986216
+D lares,persistencia,residuo_escalado_activo,0.95,119,0.957983193277,554553.067199,862605.43304
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.8,119,0.798319327731,182064.756051,690760.545993
+D lares,persistencia|boosting_abs:E1,residuo_absoluto,0.95,119,0.957983193277,1116602.5587,1776952.95428
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,119,0.781512605042,186264.387513,561027.574671
+D lares,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,119,0.957983193277,530972.938319,864542.780494
+Soles,m4_anclado,residuo_absoluto,0.8,547,0.782449725777,121980.046504,594640.476309
+Soles,m4_anclado,residuo_absoluto,0.95,547,0.946983546618,468507.812531,1624164.47051
+Soles,m4_anclado,residuo_escalado_activo,0.8,547,0.800731261426,131004.722813,500052.042121
+Soles,m4_anclado,residuo_escalado_activo,0.95,547,0.946983546618,302314.295028,1235963.57158
+Soles,persistencia,residuo_absoluto,0.8,547,0.773308957952,133496.680073,615327.690279
+Soles,persistencia,residuo_absoluto,0.95,547,0.948811700183,469408.921389,1676144.64351
+Soles,persistencia,residuo_escalado_activo,0.8,547,0.778793418647,136426.65462,517344.35191
+Soles,persistencia,residuo_escalado_activo,0.95,547,0.946983546618,303440.481637,1285947.7537
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.8,547,0.780621572212,126938.843153,601072.50645
+Soles,persistencia|boosting_abs:E1,residuo_absoluto,0.95,547,0.945155393053,439128.410504,1653522.73328
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.8,547,0.804387568556,131037.657904,505671.064239
+Soles,persistencia|boosting_abs:E1,residuo_escalado_activo,0.95,547,0.950639853748,306936.113696,1259610.57254

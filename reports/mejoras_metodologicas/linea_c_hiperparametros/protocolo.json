@@ -1,0 +1,133 @@
+{
+  "fecha": "2026-12-03",
+  "plan": "https://github.com/RicardoVillena/tesis-flujo-caja-ia/blob/plan-de-mejoras/reports/plan_de_mejoras.md#63-optimización-de-hiperparámetros-línea-c",
+  "blob_plan": "d66c2def345eda589a63c7f822eebcbd314ff2d6",
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+    "reports/sprint_08/especificacion_e2.json": "3fa9e0a227e0e3beedaa9816234da7d26f4e632449d88727b6bcb6e33c799b26"
+  },
+  "anios_externos": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "poblacion": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "predictores": "E1 del Sprint 09, 23 atributos. Misma cohorte y paquete de atributos. Resultados exploratorios basados en años ya examinados. 2022–2026 fuera del experimento.",
+  "validacion": "Por moneda y año externo, ventana expansiva. Tres últimos años internos con historia mínima del Sprint 09. El ajuste externo usa el pasado disponible y la configuración elegida solo con predicciones internas.",
+  "C1": {
+    "optuna": "4.9.0",
+    "semillas": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "intentos_por_metodo_semilla_pliegue": 60,
+    "inicio_aleatorio_TPE": 15,
+    "metodos": [
+      "random",
+      "tpe"
+    ],
+    "ejecucion": "Una CPU por ajuste, intentos secuenciales dentro de cada estudio, procesos independientes para estudios distintos. NopPruner y sin parada temprana.",
+    "objetivo_busqueda": "RMSE monetario medio de los tres años internos, pérdida de entrenamiento absolute_error, corrección de persistencia, random_state=0.",
+    "espacio": {
+      "learning_rate": [
+        0.01,
+        0.15
+      ],
+      "max_iter": [
+        50,
+        500
+      ],
+      "max_depth": [
+        2,
+        5
+      ],
+      "max_leaf_nodes": [
+        4,
+        31
+      ],
+      "min_samples_leaf": [
+        10,
+        80
+      ],
+      "l2_regularization": [
+        0.01,
+        100.0
+      ],
+      "l2_cero": [
+        false,
+        true
+      ],
+      "max_bins": [
+        63,
+        127,
+        255
+      ]
+    },
+    "logaritmicos": [
+      "learning_rate",
+      "l2_regularization"
+    ],
+    "l2": "Sorteo equiprobable de cero exacto o valor positivo log-uniforme.",
+    "contrastes": "Primera pareja de semillas (11) como procedimiento individual fijado de antemano. Las otras cuatro parejas se evalúan para estabilidad. Por método se evalúa también el procedimiento predefinido con selección interna conjunta de las cinco semillas. Conservar todas las inferencias por semilla."
+  },
+  "C2": {
+    "criterios": [
+      "rmse",
+      "mae",
+      "compuesto"
+    ],
+    "normalizacion": "Promedio simple de 0,5×(RMSE/modelo de persistencia RMSE) + 0,5×(MAE/modelo de persistencia MAE) calculado primero por año interno con el mismo respaldo de entrenamiento.",
+    "contraste": "Mismas pruebas de C1, sin búsquedas por separado. Elegir por cada criterio en cada estudio y también sobre las cinco semillas agrupadas. Desempatar por el orden de semilla declarada e intento."
+  },
+  "C3": {
+    "elastic_net_alpha": [
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000,
+      10000
+    ],
+    "elastic_net_l1_ratio": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "huber_epsilon": [
+      1.1,
+      1.35,
+      1.5,
+      1.75,
+      2,
+      2.5
+    ],
+    "huber_alpha": [
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000,
+      10000,
+      100000
+    ],
+    "eleccion": "RMSE interno medio. Comparar ElasticNet ampliado con la rejilla hasta 1 y con Ridge E1. Huber frente a Ridge E1. Preparación por pliegue con mediana y escalado estándar de predictores y del objetivo residual. Excluir convergencia fallida en cualquiera de sus tres ajustes internos y probar el siguiente candidato si falla el ajuste externo. Desempate por mayor regularización y, después, mayor epsilon para Huber."
+  },
+  "regla": "Sustitución solo si el mismo procedimiento (semilla fija o búsqueda conjunta de cinco semillas) frente a persistencia y boosting E1 tiene al menos 1 % de reducción de RMSE anual medio, menor RMSE en al menos cuatro de cinco años y MAE anual medio no mayor por moneda. Ensayar sensibilidad excluyendo el mayor SSE de persistencia por moneda para contextualizar.",
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1",
+    "persistencia|ridge:E1"
+  ]
+}

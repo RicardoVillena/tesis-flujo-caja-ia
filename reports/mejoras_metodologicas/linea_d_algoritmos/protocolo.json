@@ -1,0 +1,146 @@
+{
+  "fecha": "2026-12-03",
+  "plan": "https://github.com/RicardoVillena/tesis-flujo-caja-ia/blob/plan-de-mejoras/reports/plan_de_mejoras.md#64-algoritmos-o-arquitecturas-alternativas-línea-d--condicional",
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_08/especificacion_e2.json": "3fa9e0a227e0e3beedaa9816234da7d26f4e632449d88727b6bcb6e33c799b26",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+    "reports/sprint_09/experimento_final/configuraciones_seleccionadas.csv": "007665693c122293f00dd6dddec1dff3da2317408030b0ab386c345f267604e7",
+    "reports/mejoras_metodologicas/linea_c_hiperparametros/selecciones.csv": "c9e90961c39fd3ed176a759ef398e43ba00c6cedb1767c624e99ba84631e8e61",
+    "reports/mejoras_metodologicas/m3_sector_moneda/salidas/predicciones.csv": "23a9a96f2258bd516c6d3ba8a9458835d56cad5b6aee2137c2ca9d2856e6aa79"
+  },
+  "anios": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "casos_por_moneda": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1",
+    "persistencia|ridge:E1"
+  ],
+  "validacion": "Cohorte histórica no financiera, E1 con 23 atributos. Solo 2017–2021 en evaluación. Separar moneda y usar los tres últimos cortes internos de ventana expansiva del Sprint 09. No usar años objetivo posteriores a 2021. Análisis retrospectivo exploratorio.",
+  "objetivo": "Corrección de persistencia por residual monetario. Para D1 y D2 dividir el residual entre percentil 75 de su valor absoluto en entrenamiento, con respaldo 1 si es cero. Recuperar escala original antes de puntuar.",
+  "ajuste_comun": {
+    "learning_rate": [
+      0.04,
+      0.08
+    ],
+    "n_estimators": [
+      80,
+      180
+    ],
+    "max_depth": [
+      2,
+      3
+    ]
+  },
+  "D1": {
+    "libreria": "lightgbm",
+    "version": "4.6.0",
+    "perdidas": [
+      "regression_l1",
+      "huber"
+    ],
+    "perfiles": [
+      {
+        "min_child_samples": 18,
+        "reg_alpha": 0.05,
+        "reg_lambda": 0.5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "min_child_samples": 36,
+        "reg_alpha": 0.25,
+        "reg_lambda": 3.0,
+        "subsample": 0.75,
+        "colsample_bytree": 0.75
+      }
+    ],
+    "fijos": {
+      "alpha": 0.9,
+      "subsample_freq": 1,
+      "force_col_wise": true,
+      "deterministic": true
+    }
+  },
+  "D2": {
+    "libreria": "xgboost-cpu",
+    "version": "3.1.3",
+    "perdidas": [
+      "reg:absoluteerror",
+      "reg:pseudohubererror"
+    ],
+    "perfiles": [
+      {
+        "min_child_weight": 3,
+        "gamma": 0.0,
+        "reg_alpha": 0.05,
+        "reg_lambda": 0.5,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85
+      },
+      {
+        "min_child_weight": 12,
+        "gamma": 0.5,
+        "reg_alpha": 0.25,
+        "reg_lambda": 3.0,
+        "subsample": 0.75,
+        "colsample_bytree": 0.75
+      }
+    ],
+    "fijos": {
+      "tree_method": "hist",
+      "device": "cpu",
+      "max_bin": 127
+    },
+    "huber_slope": 1.0
+  },
+  "criterios_arbol": [
+    "rmse",
+    "compuesto"
+  ],
+  "compuesto": "Promediar en los tres años internos el 50 % de RMSE relativo a persistencia más el 50 % de MAE relativo a persistencia.",
+  "D3": {
+    "pasos_por_unidad": 20,
+    "penalizacion": 0.001,
+    "base_lineal": "Huber E1 elegido en C3 para la misma moneda y pliegue mediante sus cortes internos. Se reajusta sobre el entrenamiento disponible en cada corte.",
+    "variantes": {
+      "D3_E1_huber": "Mezcla de persistencia, boosting E1 y Huber. Minimizar criterio compuesto más penalización a la suma de los pesos de los modelos.",
+      "D3_alternativo_huber": "Misma regla con el boosting de D1 o D2 elegido por compuesto interno.",
+      "D3_E1_huber_protegido": "Mismos componentes de D3_E1_huber, con RMSE y MAE internos anuales medios como máximo el menor de E1 y persistencia. Si ninguna combinación satisface los límites, usar E1."
+    },
+    "desempate": "En caso de igualdad en la rejilla convexa, mayor peso de persistencia y, después, menor peso de Huber.",
+    "extension_exploratoria": {
+      "motivacion": "La primera ejecución de D3 otorgó a Huber un peso medio de 61 % en soles y elevó el RMSE frente a E1. El contraste adicional se fija antes de calcularlo; se conservan los resultados de la primera ronda.",
+      "winsor_ratios": [
+        0.01,
+        0.99
+      ],
+      "cap_residual_cuantil": 0.9,
+      "peso_huber_maximo": 0.25,
+      "peso_e1_minimo": 0.5,
+      "variantes": {
+        "D3_E1_huber_acotado": "Mezcla protegida entre E1, Huber acotado y persistencia. Limita corrección de Huber y ajusta límites solo en entrenamiento.",
+        "D3_E1_otro_arbol": "Mezcla protegida entre E1, el árbol alternativo elegido por compuesto interno y persistencia. Usa el mismo límite de 25 % para el árbol alternativo."
+      }
+    }
+  },
+  "regla": "Frente a E1 y persistencia simultáneamente en una moneda: reducir RMSE anual medio al menos 1 %, reducirlo en cuatro o más de cinco años y mantener o reducir el MAE anual medio. Sensibilidad descriptiva: excluir el emisor dominante por SSE de persistencia en cada moneda usando las predicciones fijas.",
+  "documentacion": [
+    "https://lightgbm.readthedocs.io/en/v4.6.0/Parameters.html",
+    "https://xgboost.readthedocs.io/en/release_3.1.0/parameter.html"
+  ],
+  "candidato_por_moneda": {
+    "D lares": "Corrección pool_moneda de M3, ajustada con residuos fuera de muestra de objetivos anteriores al año evaluado. Verificar contra E1 y persistencia originales.",
+    "Soles": "Boosting E1.",
+    "alcance": "Comparador adicional construido al conocer la evidencia retrospectiva de M3. Se mide en la misma muestra de 2017–2021. Mantener la distinción con D1–D3. Candidato para confirmación independiente."
+  }
+}

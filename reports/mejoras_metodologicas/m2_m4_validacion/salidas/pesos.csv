@@ -1,0 +1,129 @@
+moneda,anio_objetivo,ensamble,modelo_base,peso,n_ajuste,anios_ajuste
+D lares,2014,m4_convexo,persistencia,0,0,
+D lares,2014,m4_convexo,persistencia|ridge:E1,0,0,
+D lares,2014,m4_convexo,persistencia|boosting_abs:E1,1,0,
+D lares,2014,m4_convexo,relativa|boosting_abs:E1,0,0,
+D lares,2014,m4_anclado,persistencia,0,0,
+D lares,2014,m4_anclado,persistencia|ridge:E1,0,0,
+D lares,2014,m4_anclado,persistencia|boosting_abs:E1,1,0,
+D lares,2014,m4_anclado,relativa|boosting_abs:E1,0,0,
+D lares,2015,m4_convexo,persistencia,0,26,2014
+D lares,2015,m4_convexo,persistencia|ridge:E1,0,26,2014
+D lares,2015,m4_convexo,persistencia|boosting_abs:E1,1,26,2014
+D lares,2015,m4_convexo,relativa|boosting_abs:E1,0,26,2014
+D lares,2015,m4_anclado,persistencia,0,26,2014
+D lares,2015,m4_anclado,persistencia|ridge:E1,0,26,2014
+D lares,2015,m4_anclado,persistencia|boosting_abs:E1,1,26,2014
+D lares,2015,m4_anclado,relativa|boosting_abs:E1,0,26,2014
+D lares,2016,m4_convexo,persistencia,0,54,"2014,2015"
+D lares,2016,m4_convexo,persistencia|ridge:E1,0,54,"2014,2015"
+D lares,2016,m4_convexo,persistencia|boosting_abs:E1,1,54,"2014,2015"
+D lares,2016,m4_convexo,relativa|boosting_abs:E1,0,54,"2014,2015"
+D lares,2016,m4_anclado,persistencia,0,54,"2014,2015"
+D lares,2016,m4_anclado,persistencia|ridge:E1,0,54,"2014,2015"
+D lares,2016,m4_anclado,persistencia|boosting_abs:E1,1,54,"2014,2015"
+D lares,2016,m4_anclado,relativa|boosting_abs:E1,0,54,"2014,2015"
+D lares,2017,m4_convexo,persistencia,8.9785492409e-19,80,"2014,2015,2016"
+D lares,2017,m4_convexo,persistencia|ridge:E1,0,80,"2014,2015,2016"
+D lares,2017,m4_convexo,persistencia|boosting_abs:E1,0.925398626321,80,"2014,2015,2016"
+D lares,2017,m4_convexo,relativa|boosting_abs:E1,0.074601373679,80,"2014,2015,2016"
+D lares,2017,m4_anclado,persistencia,8.9785492409e-19,80,"2014,2015,2016"
+D lares,2017,m4_anclado,persistencia|ridge:E1,0,80,"2014,2015,2016"
+D lares,2017,m4_anclado,persistencia|boosting_abs:E1,0.925398626321,80,"2014,2015,2016"
+D lares,2017,m4_anclado,relativa|boosting_abs:E1,0.074601373679,80,"2014,2015,2016"
+D lares,2018,m4_convexo,persistencia,0,101,"2014,2015,2016,2017"
+D lares,2018,m4_convexo,persistencia|ridge:E1,0.630403506931,101,"2014,2015,2016,2017"
+D lares,2018,m4_convexo,persistencia|boosting_abs:E1,0.278092226018,101,"2014,2015,2016,2017"
+D lares,2018,m4_convexo,relativa|boosting_abs:E1,0.0915042670511,101,"2014,2015,2016,2017"
+D lares,2018,m4_anclado,persistencia,3.26301139297e-22,101,"2014,2015,2016,2017"
+D lares,2018,m4_anclado,persistencia|ridge:E1,0.25,101,"2014,2015,2016,2017"
+D lares,2018,m4_anclado,persistencia|boosting_abs:E1,0.75,101,"2014,2015,2016,2017"
+D lares,2018,m4_anclado,relativa|boosting_abs:E1,1.04083408559e-17,101,"2014,2015,2016,2017"
+D lares,2019,m4_convexo,persistencia,4.48758055455e-18,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_convexo,persistencia|ridge:E1,0.469958035572,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_convexo,persistencia|boosting_abs:E1,1.06573685424e-17,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_convexo,relativa|boosting_abs:E1,0.530041964428,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_anclado,persistencia,0,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_anclado,persistencia|ridge:E1,0.116405669833,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_anclado,persistencia|boosting_abs:E1,0.75,126,"2014,2015,2016,2017,2018"
+D lares,2019,m4_anclado,relativa|boosting_abs:E1,0.133594330167,126,"2014,2015,2016,2017,2018"
+D lares,2020,m4_convexo,persistencia,1.09563711727e-18,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_convexo,persistencia|ridge:E1,0.468325195031,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_convexo,persistencia|boosting_abs:E1,0.0244301150939,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_convexo,relativa|boosting_abs:E1,0.507244689875,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_anclado,persistencia,8.65134041337e-17,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_anclado,persistencia|ridge:E1,0.0856153906875,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_anclado,persistencia|boosting_abs:E1,0.75,152,"2014,2015,2016,2017,2018,2019"
+D lares,2020,m4_anclado,relativa|boosting_abs:E1,0.164384609312,152,"2014,2015,2016,2017,2018,2019"
+D lares,2021,m4_convexo,persistencia,0,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_convexo,persistencia|ridge:E1,0.453395523666,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_convexo,persistencia|boosting_abs:E1,0.146093988926,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_convexo,relativa|boosting_abs:E1,0.400510487408,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_anclado,persistencia,4.18535919897e-17,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_anclado,persistencia|ridge:E1,0.115436580564,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_anclado,persistencia|boosting_abs:E1,0.75,176,"2014,2015,2016,2017,2018,2019,2020"
+D lares,2021,m4_anclado,relativa|boosting_abs:E1,0.134563419436,176,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2014,m4_convexo,persistencia,0,0,
+Soles,2014,m4_convexo,persistencia|ridge:E1,0,0,
+Soles,2014,m4_convexo,persistencia|boosting_abs:E1,1,0,
+Soles,2014,m4_convexo,relativa|boosting_abs:E1,0,0,
+Soles,2014,m4_anclado,persistencia,0,0,
+Soles,2014,m4_anclado,persistencia|ridge:E1,0,0,
+Soles,2014,m4_anclado,persistencia|boosting_abs:E1,1,0,
+Soles,2014,m4_anclado,relativa|boosting_abs:E1,0,0,
+Soles,2015,m4_convexo,persistencia,0,127,2014
+Soles,2015,m4_convexo,persistencia|ridge:E1,0,127,2014
+Soles,2015,m4_convexo,persistencia|boosting_abs:E1,1,127,2014
+Soles,2015,m4_convexo,relativa|boosting_abs:E1,0,127,2014
+Soles,2015,m4_anclado,persistencia,0,127,2014
+Soles,2015,m4_anclado,persistencia|ridge:E1,0,127,2014
+Soles,2015,m4_anclado,persistencia|boosting_abs:E1,1,127,2014
+Soles,2015,m4_anclado,relativa|boosting_abs:E1,0,127,2014
+Soles,2016,m4_convexo,persistencia,0,252,"2014,2015"
+Soles,2016,m4_convexo,persistencia|ridge:E1,0,252,"2014,2015"
+Soles,2016,m4_convexo,persistencia|boosting_abs:E1,1,252,"2014,2015"
+Soles,2016,m4_convexo,relativa|boosting_abs:E1,0,252,"2014,2015"
+Soles,2016,m4_anclado,persistencia,0,252,"2014,2015"
+Soles,2016,m4_anclado,persistencia|ridge:E1,0,252,"2014,2015"
+Soles,2016,m4_anclado,persistencia|boosting_abs:E1,1,252,"2014,2015"
+Soles,2016,m4_anclado,relativa|boosting_abs:E1,0,252,"2014,2015"
+Soles,2017,m4_convexo,persistencia,4.68375338514e-17,372,"2014,2015,2016"
+Soles,2017,m4_convexo,persistencia|ridge:E1,0.0954161976305,372,"2014,2015,2016"
+Soles,2017,m4_convexo,persistencia|boosting_abs:E1,0,372,"2014,2015,2016"
+Soles,2017,m4_convexo,relativa|boosting_abs:E1,0.904583802369,372,"2014,2015,2016"
+Soles,2017,m4_anclado,persistencia,1.38777878078e-16,372,"2014,2015,2016"
+Soles,2017,m4_anclado,persistencia|ridge:E1,0,372,"2014,2015,2016"
+Soles,2017,m4_anclado,persistencia|boosting_abs:E1,0.75,372,"2014,2015,2016"
+Soles,2017,m4_anclado,relativa|boosting_abs:E1,0.25,372,"2014,2015,2016"
+Soles,2018,m4_convexo,persistencia,0.108381261449,492,"2014,2015,2016,2017"
+Soles,2018,m4_convexo,persistencia|ridge:E1,4.75863109767e-17,492,"2014,2015,2016,2017"
+Soles,2018,m4_convexo,persistencia|boosting_abs:E1,0,492,"2014,2015,2016,2017"
+Soles,2018,m4_convexo,relativa|boosting_abs:E1,0.891618738551,492,"2014,2015,2016,2017"
+Soles,2018,m4_anclado,persistencia,1.47451495458e-16,492,"2014,2015,2016,2017"
+Soles,2018,m4_anclado,persistencia|ridge:E1,6.93889390391e-18,492,"2014,2015,2016,2017"
+Soles,2018,m4_anclado,persistencia|boosting_abs:E1,0.75,492,"2014,2015,2016,2017"
+Soles,2018,m4_anclado,relativa|boosting_abs:E1,0.25,492,"2014,2015,2016,2017"
+Soles,2019,m4_convexo,persistencia,0.137409727267,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_convexo,persistencia|ridge:E1,0,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_convexo,persistencia|boosting_abs:E1,0,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_convexo,relativa|boosting_abs:E1,0.862590272733,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_anclado,persistencia,1.49186218934e-16,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_anclado,persistencia|ridge:E1,0,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_anclado,persistencia|boosting_abs:E1,0.75,605,"2014,2015,2016,2017,2018"
+Soles,2019,m4_anclado,relativa|boosting_abs:E1,0.25,605,"2014,2015,2016,2017,2018"
+Soles,2020,m4_convexo,persistencia,0.126631664436,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_convexo,persistencia|ridge:E1,9.97529526158e-18,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_convexo,persistencia|boosting_abs:E1,0,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_convexo,relativa|boosting_abs:E1,0.873368335564,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_anclado,persistencia,0,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_anclado,persistencia|ridge:E1,4.85722573274e-17,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_anclado,persistencia|boosting_abs:E1,0.75,711,"2014,2015,2016,2017,2018,2019"
+Soles,2020,m4_anclado,relativa|boosting_abs:E1,0.25,711,"2014,2015,2016,2017,2018,2019"
+Soles,2021,m4_convexo,persistencia,0.144586703409,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_convexo,persistencia|ridge:E1,0,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_convexo,persistencia|boosting_abs:E1,0,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_convexo,relativa|boosting_abs:E1,0.855413296591,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_anclado,persistencia,0,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_anclado,persistencia|ridge:E1,0,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_anclado,persistencia|boosting_abs:E1,0.75,817,"2014,2015,2016,2017,2018,2019,2020"
+Soles,2021,m4_anclado,relativa|boosting_abs:E1,0.25,817,"2014,2015,2016,2017,2018,2019,2020"

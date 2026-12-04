@@ -1,0 +1,41 @@
+{
+  "fecha": "2026-12-03",
+  "alcance": "Prioridad 3, piloto documental de definiciones de flujo y uso del pronóstico. Dos emisoras peruanas no financieras, estados separados 2021, en miles de soles. Sin estimación de valor ni nuevo entrenamiento.",
+  "fuentes_sha256": {
+    "data/processed/panel_fcl_preliminar.csv": "5e27fa02d209b571c4e4e5da26137d6f12a3d7b8c2c1125f6de2d982a6ac8008",
+    "reports/mejoras_metodologicas/m2_m4_validacion/salidas/intervalos.csv": "bca84624e5874b32d6c225a5a2d7a4b891f66e078774c5705a1ccd33aab5572f",
+    "reports/mejoras_metodologicas/alineacion_tesis/partidas_2021.csv": "7872a26c0d00d924e8dcdaa19490861ed35886a7b1ef9f248d1e842c3d84a181"
+  },
+  "ejercicio": 2021,
+  "emisoras": [
+    "CI0003",
+    "CI0011"
+  ],
+  "tasa_nominal": 0.295,
+  "fuente_tasa": "https://orientacion.sunat.gob.pe/03-tasas-para-la-determinacion-del-impuesto-la-renta-anual",
+  "fuente_metodo": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/definitions.html",
+  "capital_trabajo": "Inventarios más cuentas por cobrar comerciales menos cuentas por pagar comerciales, usando rubros principales de balance. Se excluyen los saldos separados de vinculadas y el resto del circulante. Variación 2021 menos 2020.",
+  "fcff_operativo_piloto": "EBIT contable después de tasa nominal más depreciación de PPE, depreciación de activos por derecho de uso y amortización de intangibles, menos compras de PPE e intangibles en efectivo y menos variación de capital operativo comercial.",
+  "fcff_puente_caja": "FCO publicado más los intereses clasificados en operación después de aplicar tasa nominal, menos compras de PPE e intangibles. No se reincorporan los intereses que ya figuran en financiamiento.",
+  "sensibilidad": "Para Aceros Arequipa, calcular además el efecto específico de retirar de EBIT el ingreso por Contugas. La expresión base utiliza EBIT publicado.",
+  "alerta_fcl": {
+    "metodo": "residuo_escalado_activo",
+    "centro": "persistencia|boosting_abs:E1",
+    "niveles": [
+      0.8,
+      0.95
+    ],
+    "anios": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "casos_por_moneda": {
+      "D lares": 119,
+      "Soles": 547
+    },
+    "regla": "Superior < 0, alerta de flujo negativo. Inferior <= 0 <= superior, revisión prioritaria por incertidumbre del signo. Inferior > 0, rango positivo. Los dos primeros grupos forman la lista de revisión. Contrastar con el signo observado sin ajustar umbrales."
+  }
+}

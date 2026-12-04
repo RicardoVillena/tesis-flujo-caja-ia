@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-03",
+  "alcance": "M3 exploratorio. Misma población no financiera, objetivo FCL preliminar y moneda del Sprint 09. 2022–2025 y el pronóstico 2026 quedan fuera.",
+  "fuentes_sha256": {
+    "reports/mejoras_metodologicas/m2_m4_validacion/salidas/predicciones.csv": "a17116d9ef05da20e4a7efc87daa1944544fcb7dfe8d7e22902d2bf2a4fedd39",
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c"
+  },
+  "evaluacion": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "historia_inicial": [
+    2014,
+    2015,
+    2016
+  ],
+  "casos_por_moneda": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "referencia": "persistencia|boosting_abs:E1",
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1"
+  ],
+  "sector": "TipoSector de la SMV del mismo registro empresa–ejercicio. La disponibilidad histórica de la clasificación no está acreditada para todo el panel.",
+  "estimacion": "Residuos fuera de muestra de E1 de años anteriores, divididos por raíz del ActivoTotal de origen. Ventana expansiva por moneda. Media en moneda contraída hacia cero con 30 observaciones equivalentes. Media de moneda–sector contraída hacia la media de moneda con 20 observaciones equivalentes; para un sector sin filas previas se usa solo la estimación de moneda. La corrección se lleva a la escala original multiplicando por raíz del activo de cada fila.",
+  "n_previo_moneda": 30,
+  "n_previo_sector": 20,
+  "cuantiles_robustos": [
+    0.1,
+    0.9
+  ],
+  "modelos": {
+    "pool_moneda": "Contracción de residuos promedio por moneda",
+    "pool_sector_moneda": "Contracción jerárquica moneda → sector",
+    "pool_sector_robusto": "Misma jerarquía con residuos acotados a cuantiles 10 y 90 de historia para cada moneda"
+  },
+  "regla": "Regla del Sprint 09. RMSE anual medio al menos 1 % menor, menor RMSE en cuatro de cinco años y MAE anual medio igual o menor."
+}

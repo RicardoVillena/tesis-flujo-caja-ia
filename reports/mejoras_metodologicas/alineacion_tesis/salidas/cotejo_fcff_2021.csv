@@ -1,0 +1,3 @@
+RPJ,Ejercicio,Moneda,FCO_panel,FCO_estado,CAPEX_PPE_panel_con_signo,CAPEX_PPE_estado_con_signo,FCL_panel,FCL_estado,CAPEX_intangibles,EBIT,depreciacion_y_amortizacion,capital_trabajo_comercial_2020,capital_trabajo_comercial_2021,delta_capital_trabajo_comercial,intereses_pagados,intereses_en_FCO,FCFF_por_EBIT_piloto,FCFF_por_caja_piloto,brecha_EBIT_menos_caja,FCFF_por_EBIT_sin_ingreso_Contugas
+CI0003,2021,Soles,-600640,-600640,-303632,-303632,-904272,-904272,1192,966265,110097,296185,1805350,1509165,22036,0,-1022675.175,-905464,-117211.175,-1087880.625
+CI0011,2021,Soles,68023,68023,-13647,-13647,54376,54376,2422,27896,26827,72651,43325,-29326,4510,4510,59750.68,55133.55,4617.13,

@@ -1,0 +1,11 @@
+moneda,anio_externo,n_entrenamiento,n_evaluacion,ultimo_anio_entrenamiento
+D lares,2017,234,21,2016
+D lares,2018,255,25,2017
+D lares,2019,280,26,2018
+D lares,2020,306,24,2019
+D lares,2021,330,23,2020
+Soles,2017,1366,120,2016
+Soles,2018,1486,113,2017
+Soles,2019,1599,106,2018
+Soles,2020,1705,106,2019
+Soles,2021,1811,102,2020

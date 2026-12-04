@@ -1,0 +1,25 @@
+candidato,moneda,cumple_ambas_referencias
+D1_compuesto,D lares,False
+D1_compuesto,Soles,False
+D1_rmse,D lares,False
+D1_rmse,Soles,False
+D2_compuesto,D lares,False
+D2_compuesto,Soles,False
+D2_rmse,D lares,False
+D2_rmse,Soles,False
+D3_E1_huber,D lares,False
+D3_E1_huber,Soles,False
+D3_E1_huber_acotado,D lares,False
+D3_E1_huber_acotado,Soles,False
+D3_E1_huber_protegido,D lares,False
+D3_E1_huber_protegido,Soles,False
+D3_E1_otro_arbol,D lares,False
+D3_E1_otro_arbol,Soles,False
+D3_alternativo_huber,D lares,False
+D3_alternativo_huber,Soles,False
+E1_calibrado_por_moneda,D lares,True
+E1_calibrado_por_moneda,Soles,False
+Huber_C3,D lares,False
+Huber_C3,Soles,False
+Huber_acotado,D lares,False
+Huber_acotado,Soles,False

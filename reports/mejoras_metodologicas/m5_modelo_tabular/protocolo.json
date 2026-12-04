@@ -1,0 +1,42 @@
+{
+  "fecha": "2026-12-03",
+  "alcance": "M5, alternativa abierta al TabPFN prevista en el plan. Evaluación retrospectiva exploratoria de 666 filas no financieras en 2017–2021. No se usa evaluación 2022–2025 ni 2026.",
+  "referencia": "persistencia|boosting_abs:E1",
+  "anios": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "casos_por_moneda": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "fuentes_sha256": {
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c"
+  },
+  "checkpoint": {
+    "repositorio": "jingang/TabICL",
+    "archivo": "tabicl-regressor-v2-20260212.ckpt",
+    "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a"
+  },
+  "paquete_tabicl": "2.2.0",
+  "ajustes": {
+    "n_estimators": 2,
+    "random_state": 0,
+    "device": "cpu",
+    "n_jobs": 2,
+    "use_amp": false,
+    "use_fa3": false,
+    "allow_auto_download": false
+  },
+  "modelos": {
+    "tabicl_residual": "Corrección de persistencia",
+    "tabicl_relativo": "FCL relativo al activo",
+    "e1_tabicl_75_25": "75 % E1 más 25 % TabICL relativo, pesos fijos"
+  },
+  "preparacion": "Predictores E1. Por moneda y año, contexto exclusivo de años objetivo anteriores e imputación mediana sobre ese contexto. Sin ajuste posterior de hiperparámetros de TabICL. La mezcla usa la referencia publicada del mismo año.",
+  "regla": "RMSE anual medio al menos 1 % menor, mejora en cuatro de cinco ejercicios y MAE anual medio igual o menor. Comparar las mismas filas frente a E1 y a persistencia."
+}

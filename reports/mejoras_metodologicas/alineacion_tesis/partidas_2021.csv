@@ -1,0 +1,32 @@
+RPJ,Ejercicio,Moneda,partida,valor_miles,fuente,localizador
+CI0003,2021,Soles,ebit,966265,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=6,Utilidad operativa
+CI0003,2021,Soles,depreciacion_ppe,97658,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf,"Nota 12(e), depreciación de inmuebles, maquinaria y equipo"
+CI0003,2021,Soles,depreciacion_derecho_uso,3838,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf,"Nota 13(b), depreciación de activos por derecho de uso"
+CI0003,2021,Soles,amortizacion_intangibles,8601,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf,"Nota 15(d), amortización del ejercicio"
+CI0003,2021,Soles,fco,-600640,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=8,Efectivo neto utilizado en actividades de operación
+CI0003,2021,Soles,capex_ppe,303632,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=8,"Compra de inmuebles, maquinaria y equipo"
+CI0003,2021,Soles,capex_intangible,1192,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=8,Compra de intangibles
+CI0003,2021,Soles,intereses_pagados,22036,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=8,Pago de intereses en actividades de financiamiento
+CI0003,2021,Soles,intereses_en_fco,0,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=8,El pago de intereses figura en financiamiento
+CI0003,2021,Soles,cxc_2020,371723,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,"Cuentas por cobrar comerciales, neto"
+CI0003,2021,Soles,cxc_2021,582509,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,"Cuentas por cobrar comerciales, neto"
+CI0003,2021,Soles,inventarios_2020,657385,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,"Inventarios, neto"
+CI0003,2021,Soles,inventarios_2021,1763921,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,"Inventarios, neto"
+CI0003,2021,Soles,cxp_2020,732923,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,Cuentas por pagar comerciales
+CI0003,2021,Soles,cxp_2021,541080,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf#page=5,Cuentas por pagar comerciales
+CI0003,2021,Soles,ingreso_extraordinario_identificado,92490,https://www.smv.gob.pe/ConsultasP8/temp/EEFF%20Auditados%20Separados%20CAASA%202021.pdf,"Nota 27(a), ingreso por Contugas"
+CI0011,2021,Soles,ebit,27896,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Estado de resultados integrales, utilidad operativa"
+CI0011,2021,Soles,depreciacion_ppe,13450,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Nota 8(g), gasto por depreciación de propiedades, planta y equipo"
+CI0011,2021,Soles,depreciacion_derecho_uso,11148,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf#page=41,"Nota 10(b), depreciación por derecho de uso"
+CI0011,2021,Soles,amortizacion_intangibles,2229,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Nota 9(b), amortización del ejercicio"
+CI0011,2021,Soles,fco,68023,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,Efectivo neto proveniente de actividades de operación
+CI0011,2021,Soles,capex_ppe,13647,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Estado de flujo, compra de propiedades y equipo"
+CI0011,2021,Soles,capex_intangible,2422,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Estado de flujo, compra de activos intangibles"
+CI0011,2021,Soles,intereses_pagados,4510,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Estado de flujo, pago de intereses en actividades de operación"
+CI0011,2021,Soles,intereses_en_fco,4510,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,El pago de intereses figura en operación
+CI0011,2021,Soles,cxc_2020,55237,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Cuentas por cobrar comerciales, neto"
+CI0011,2021,Soles,cxc_2021,55280,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Cuentas por cobrar comerciales, neto"
+CI0011,2021,Soles,inventarios_2020,112016,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Inventarios, neto"
+CI0011,2021,Soles,inventarios_2021,100817,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,"Inventarios, neto"
+CI0011,2021,Soles,cxp_2020,94602,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,Cuentas por pagar comerciales
+CI0011,2021,Soles,cxp_2021,112772,https://www.smv.gob.pe/ConsultasP8/temp/Laive%2031%2012%2021-20.pdf,Cuentas por pagar comerciales

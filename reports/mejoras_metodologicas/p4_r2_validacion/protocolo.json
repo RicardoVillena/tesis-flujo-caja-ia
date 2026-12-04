@@ -1,0 +1,50 @@
+{
+  "punto_del_plan": "P4",
+  "fecha_especificacion": "2026-12-03",
+  "anios_objetivo": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "referencia": "persistencia",
+  "metodo_sprint_09_priorizado": "persistencia|boosting_abs:E1",
+  "clave": [
+    "moneda",
+    "anio_objetivo",
+    "id_fila",
+    "RPJ",
+    "Ejercicio"
+  ],
+  "metricas": {
+    "R2_anual": "1 − suma de errores al cuadrado / suma de cuadrados respecto a la media observada de la moneda y el año",
+    "R2_anual_medio": "media simple de los cinco R² anuales; vacío si alguno no se puede calcular",
+    "R2_concatenado": "R² de todas las predicciones de la moneda usando una única media observada",
+    "R2_indefinido": "vacío para objetivo constante o menos de dos observaciones",
+    "delta_R2": "diferencia absoluta del R² del procedimiento menos el R² de persistencia"
+  },
+  "decision": "Métrica descriptiva añadida a validación ya examinada. Conservar la regla original de selección por RMSE y MAE.",
+  "experimentos": [
+    {
+      "nombre": "sprint_08",
+      "archivo": "reports/sprint_08/comparacion_modelos/predicciones_externas.csv",
+      "sha256": "6ebea665d9b479915f14279eddab24af907de436e64495832493e0adf137f56f",
+      "procedimientos_por_moneda": 5,
+      "filas_por_moneda": {
+        "D lares": 119,
+        "Soles": 829
+      }
+    },
+    {
+      "nombre": "sprint_09_final",
+      "archivo": "reports/sprint_09/experimento_final/predicciones.csv",
+      "sha256": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+      "procedimientos_por_moneda": 38,
+      "filas_por_moneda": {
+        "D lares": 119,
+        "Soles": 547
+      }
+    }
+  ]
+}

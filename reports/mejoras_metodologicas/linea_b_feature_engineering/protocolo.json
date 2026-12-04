@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-03",
+  "plan": "https://github.com/RicardoVillena/tesis-flujo-caja-ia/blob/plan-de-mejoras/reports/plan_de_mejoras.md#62-mejoras-de-feature-engineering-línea-b",
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+    "reports/sprint_09/experimento_final/configuraciones_seleccionadas.csv": "007665693c122293f00dd6dddec1dff3da2317408030b0ab386c345f267604e7"
+  },
+  "evaluacion": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "casos_por_moneda": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "poblacion": "No financiera SMV del Sprint 09. Evaluación retrospectiva exploratoria. Sin usar 2022–2025 ni el pronóstico 2026.",
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1",
+    "persistencia|ridge:E1"
+  ],
+  "ajuste": "Por moneda y año, solo objetivos anteriores. Reutilizar los hiperparámetros E1 de corrección de persistencia del Sprint 09 seleccionados internamente para cada modelo y pliegue. No optimizar de nuevo. Verificar que las referencias reproducen las predicciones publicadas.",
+  "B1": {
+    "modelo": "HistGradientBoosting absoluto E1 con dos objetivos de cambio FCO y CAPEX en unidades monetarias.",
+    "entrenamiento": "Una misma cohorte para ambos componentes. FCO y CAPEX de origen y destino observados, CAPEX no positivo. Destino por año exacto siguiente y misma moneda.",
+    "evaluacion": "Sumar los dos niveles predichos. Truncar únicamente CAPEX predicho positivo a cero. Cuando falta algún componente en origen, usar E1 en esa fila y conservarla en la comparación."
+  },
+  "B2": {
+    "atributos": [
+      "devengos_activo",
+      "CAPEX_lag1",
+      "CAPEX_lag2",
+      "cambio_CAPEX_activo_previo",
+      "brecha_FCO_media3",
+      "brecha_FCL_media3",
+      "historial_previo_contiguo",
+      "falta_estructural_lag1",
+      "falta_estructural_lag2",
+      "falta_estructural_lag3"
+    ],
+    "regla": "RMSE y MAE internos medios menores frente a E1, ambos errores externos menores en al menos 4 de 5 años en una moneda y ausencia de deterioro en los errores externos anuales medios de la otra moneda.",
+    "validacion_interna": "Tres últimos años internos de cada año externo, ventana expansiva del Sprint 09, sin duplicar un año interno al resumir. Configuración sencilla fija e idéntica para E1 y B2, primera de la rejilla Sprint 09. Comparación externa emplea el boosting absoluto E1 publicado."
+  },
+  "B3": {
+    "modelos": [
+      "boosting_abs",
+      "ridge"
+    ],
+    "contrastes": {
+      "asinh": [
+        null,
+        true
+      ],
+      "p01_p99": [
+        0.01,
+        false
+      ],
+      "p02_p98": [
+        0.02,
+        false
+      ],
+      "p01_p99_asinh": [
+        0.01,
+        true
+      ],
+      "p02_p98_asinh": [
+        0.02,
+        true
+      ]
+    },
+    "ratio": "Recortar solo los ratios, crecimientos y variaciones relativos de E1. Cuantiles ajustados por moneda y año solo con entrenamiento.",
+    "asinh": "Transformar seis niveles monetarios rezagados y dos dispersiones. Escala mediana de magnitudes en entrenamiento; si es cero usar 1. Mantener el objetivo en su unidad."
+  },
+  "B4": {
+    "bolsa": "Comparar E1 con E2 en la misma configuración de boosting absoluto elegida para E1 y con datos pareados. E1 omite el bloque bursátil.",
+    "compacto": "Reemplazar los seis rezagos FCO/FCL por FCO_lag1, FCO_lag2, CAPEX_lag1 y brecha_FCO_media3. Contrastar en boosting absoluto y Ridge.",
+    "ortogonal": "Ridge con PCA de cuatro componentes sobre los seis rezagos originales, imputados y escalados dentro del pliegue. Otros predictores E1 conservados."
+  },
+  "regla_general": "Sprint 09: mínimo 1 % de reducción del RMSE anual medio, menor RMSE en 4 de 5 años y MAE anual medio igual o menor. Informar R² anual y concatenado. B2 tiene además el criterio específico del plan."
+}

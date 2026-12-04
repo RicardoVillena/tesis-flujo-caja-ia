@@ -1,0 +1,67 @@
+{
+  "fecha": "2026-12-03",
+  "referencia_github": "https://github.com/RicardoVillena/tesis-flujo-caja-ia/blob/feature/consolidacion-cientifica-github/docs/PLAN_MEJORAS_IA.md",
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434"
+  },
+  "alcance": "Evaluación retrospectiva exploratoria. Población no financiera del Sprint 09. FCL preliminar t+1 en cada moneda. Evaluación 2022–2025 y pronóstico congelado 2026 quedan fuera del experimento.",
+  "calentamiento": [
+    2014,
+    2015,
+    2016
+  ],
+  "anios_evaluacion": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "casos_por_moneda": {
+    "D lares": 119,
+    "Soles": 547
+  },
+  "modelos_base": [
+    "persistencia",
+    "persistencia|ridge:E1",
+    "persistencia|boosting_abs:E1",
+    "relativa|boosting_abs:E1"
+  ],
+  "referencia": "persistencia|boosting_abs:E1",
+  "base_en_calentamiento": "Predicciones fuera de muestra por moneda. Ajuste con objetivos anteriores al año predicho. Para cada modelo se usa la primera configuración de simplicidad de su rejilla Sprint 09, fijada de antemano.",
+  "base_en_evaluacion": "Se reutilizan las predicciones externas anidadas ya publicadas del Sprint 09. Las claves y los objetivos deben coincidir exactamente.",
+  "m4": {
+    "ventana_pesos": "Expansiva por moneda. Solo predicciones fuera de muestra de años anteriores.",
+    "objetivo_pesos": "Minimizar la media simple de los RMSE anuales. Pesos no negativos con suma uno. Usar 1e-6 de penalización cuadrática hacia E1 después de normalizar el RMSE por el RMSE anual medio previo de E1.",
+    "min_anios_previos": 2,
+    "min_peso_E1": {
+      "m4_convexo": 0.0,
+      "m4_anclado": 0.75
+    },
+    "referencia_adicional": "Mezcla fija 75 % corrección E1 y 25 % boosting absoluto relativo E1, sin elegir pesos con los años evaluados aquí.",
+    "regla_sprint_09": "Al menos 1 % menos de RMSE anual medio, mejora en al menos 4 de 5 años y MAE anual medio no mayor. Reportar siempre frente a persistencia simple y E1."
+  },
+  "m2": {
+    "modelos_centrales": [
+      "persistencia",
+      "persistencia|boosting_abs:E1",
+      "m4_anclado"
+    ],
+    "niveles": [
+      0.8,
+      0.95
+    ],
+    "metodos": [
+      "residuo_absoluto",
+      "residuo_escalado_activo"
+    ],
+    "calibracion": "Tres últimos años de residuos de predicciones generadas usando solo años anteriores a cada residuo. Simétrico, con cuantil ordenado de rango ceil((n+1)*nivel); si el rango excede n la configuración no es evaluable. Para el método escalado dividir por la raíz del activo de origen antes del cuantil y volver a multiplicar por la raíz del activo de cada fila a predecir.",
+    "metricas": [
+      "cobertura",
+      "amplitud media",
+      "puntuación de intervalo"
+    ],
+    "limite": "Cobertura empírica histórica; la dependencia y la deriva temporal impiden inferir cobertura garantizada."
+  }
+}

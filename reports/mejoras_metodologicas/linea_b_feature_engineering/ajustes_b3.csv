@@ -1,0 +1,681 @@
+moneda,anio_externo,variante,atributo,escala_asinh,inferior,superior
+D lares,2017,asinh,FCO_lag1,50529,,
+D lares,2017,asinh,FCO_lag2,50529,,
+D lares,2017,asinh,FCO_lag3,51985,,
+D lares,2017,asinh,FCL_preliminar_lag1,40868,,
+D lares,2017,asinh,FCL_preliminar_lag2,40353.5,,
+D lares,2017,asinh,FCL_preliminar_lag3,41066,,
+D lares,2017,asinh,FCO_std3_previa,19457.1105149,,
+D lares,2017,asinh,FCL_preliminar_std3_previa,26383.968832,,
+D lares,2017,p01_p99,pasivo_activo,,0.00176740251183,0.953614102033
+D lares,2017,p01_p99,margen_neto,,-0.53471601861,0.98837778671
+D lares,2017,p01_p99,rentabilidad_activo_cierre,,-0.1773493092,0.564298851378
+D lares,2017,p01_p99,rotacion_activo_cierre,,0.0288140366663,3.61088781591
+D lares,2017,p01_p99,fco_activo,,-0.165507145976,0.588698510956
+D lares,2017,p01_p99,fco_ingresos,,-0.225000252095,0.961228099996
+D lares,2017,p01_p99,inversion_capex_activo,,0,0.330712128676
+D lares,2017,p01_p99,crecimiento_ActivoTotal,,-0.267203053179,0.913093040143
+D lares,2017,p01_p99,crecimiento_TotalIngreso,,-0.492696700299,1.93461791907
+D lares,2017,p01_p99,cambio_FCO_activo_previo,,-0.295503817679,0.34762947194
+D lares,2017,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.316577226849,0.398324043437
+D lares,2017,p02_p98,pasivo_activo,,0.0325710222629,0.896647727887
+D lares,2017,p02_p98,margen_neto,,-0.416284511953,0.979488514088
+D lares,2017,p02_p98,rentabilidad_activo_cierre,,-0.157523783058,0.522480975434
+D lares,2017,p02_p98,rotacion_activo_cierre,,0.0751038727152,3.46278299754
+D lares,2017,p02_p98,fco_activo,,-0.107775852816,0.575938604258
+D lares,2017,p02_p98,fco_ingresos,,-0.213656830392,0.737219306859
+D lares,2017,p02_p98,inversion_capex_activo,,-0,0.259062590715
+D lares,2017,p02_p98,crecimiento_ActivoTotal,,-0.229685991486,0.739763009054
+D lares,2017,p02_p98,crecimiento_TotalIngreso,,-0.435370550145,0.937153975832
+D lares,2017,p02_p98,cambio_FCO_activo_previo,,-0.28674826193,0.294862057318
+D lares,2017,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.296449937589,0.279191005398
+D lares,2017,p01_p99_asinh,pasivo_activo,,0.00176740251183,0.953614102033
+D lares,2017,p01_p99_asinh,margen_neto,,-0.53471601861,0.98837778671
+D lares,2017,p01_p99_asinh,rentabilidad_activo_cierre,,-0.1773493092,0.564298851378
+D lares,2017,p01_p99_asinh,rotacion_activo_cierre,,0.0288140366663,3.61088781591
+D lares,2017,p01_p99_asinh,fco_activo,,-0.165507145976,0.588698510956
+D lares,2017,p01_p99_asinh,fco_ingresos,,-0.225000252095,0.961228099996
+D lares,2017,p01_p99_asinh,inversion_capex_activo,,0,0.330712128676
+D lares,2017,p01_p99_asinh,crecimiento_ActivoTotal,,-0.267203053179,0.913093040143
+D lares,2017,p01_p99_asinh,crecimiento_TotalIngreso,,-0.492696700299,1.93461791907
+D lares,2017,p01_p99_asinh,cambio_FCO_activo_previo,,-0.295503817679,0.34762947194
+D lares,2017,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.316577226849,0.398324043437
+D lares,2017,p01_p99_asinh,FCO_lag1,50529,,
+D lares,2017,p01_p99_asinh,FCO_lag2,50529,,
+D lares,2017,p01_p99_asinh,FCO_lag3,51985,,
+D lares,2017,p01_p99_asinh,FCL_preliminar_lag1,40868,,
+D lares,2017,p01_p99_asinh,FCL_preliminar_lag2,40353.5,,
+D lares,2017,p01_p99_asinh,FCL_preliminar_lag3,41066,,
+D lares,2017,p01_p99_asinh,FCO_std3_previa,19457.1105149,,
+D lares,2017,p01_p99_asinh,FCL_preliminar_std3_previa,26383.968832,,
+D lares,2017,p02_p98_asinh,pasivo_activo,,0.0325710222629,0.896647727887
+D lares,2017,p02_p98_asinh,margen_neto,,-0.416284511953,0.979488514088
+D lares,2017,p02_p98_asinh,rentabilidad_activo_cierre,,-0.157523783058,0.522480975434
+D lares,2017,p02_p98_asinh,rotacion_activo_cierre,,0.0751038727152,3.46278299754
+D lares,2017,p02_p98_asinh,fco_activo,,-0.107775852816,0.575938604258
+D lares,2017,p02_p98_asinh,fco_ingresos,,-0.213656830392,0.737219306859
+D lares,2017,p02_p98_asinh,inversion_capex_activo,,-0,0.259062590715
+D lares,2017,p02_p98_asinh,crecimiento_ActivoTotal,,-0.229685991486,0.739763009054
+D lares,2017,p02_p98_asinh,crecimiento_TotalIngreso,,-0.435370550145,0.937153975832
+D lares,2017,p02_p98_asinh,cambio_FCO_activo_previo,,-0.28674826193,0.294862057318
+D lares,2017,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.296449937589,0.279191005398
+D lares,2017,p02_p98_asinh,FCO_lag1,50529,,
+D lares,2017,p02_p98_asinh,FCO_lag2,50529,,
+D lares,2017,p02_p98_asinh,FCO_lag3,51985,,
+D lares,2017,p02_p98_asinh,FCL_preliminar_lag1,40868,,
+D lares,2017,p02_p98_asinh,FCL_preliminar_lag2,40353.5,,
+D lares,2017,p02_p98_asinh,FCL_preliminar_lag3,41066,,
+D lares,2017,p02_p98_asinh,FCO_std3_previa,19457.1105149,,
+D lares,2017,p02_p98_asinh,FCL_preliminar_std3_previa,26383.968832,,
+D lares,2018,asinh,FCO_lag1,50264,,
+D lares,2018,asinh,FCO_lag2,50264,,
+D lares,2018,asinh,FCO_lag3,50884,,
+D lares,2018,asinh,FCL_preliminar_lag1,35705,,
+D lares,2018,asinh,FCL_preliminar_lag2,41066,,
+D lares,2018,asinh,FCL_preliminar_lag3,41250.5,,
+D lares,2018,asinh,FCO_std3_previa,19817.1865393,,
+D lares,2018,asinh,FCL_preliminar_std3_previa,27012.9897704,,
+D lares,2018,p01_p99,pasivo_activo,,0.00167137476959,0.951523024888
+D lares,2018,p01_p99,margen_neto,,-0.514900155423,0.989996409211
+D lares,2018,p01_p99,rentabilidad_activo_cierre,,-0.173996765667,0.562987996886
+D lares,2018,p01_p99,rotacion_activo_cierre,,0.037579821554,3.6103154117
+D lares,2018,p01_p99,fco_activo,,-0.155206644639,0.587651841758
+D lares,2018,p01_p99,fco_ingresos,,-0.224678197669,0.99656716615
+D lares,2018,p01_p99,inversion_capex_activo,,-0,0.325315008778
+D lares,2018,p01_p99,crecimiento_ActivoTotal,,-0.263345581304,0.892570350109
+D lares,2018,p01_p99,crecimiento_TotalIngreso,,-0.474717010017,3.34506691175
+D lares,2018,p01_p99,cambio_FCO_activo_previo,,-0.293675437476,0.343560211221
+D lares,2018,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.311871839169,0.392899129648
+D lares,2018,p02_p98,pasivo_activo,,0.00608788916049,0.896368923406
+D lares,2018,p02_p98,margen_neto,,-0.421619609116,0.983513446313
+D lares,2018,p02_p98,rentabilidad_activo_cierre,,-0.156634237686,0.51266740637
+D lares,2018,p02_p98,rotacion_activo_cierre,,0.0806149934055,3.44796381793
+D lares,2018,p02_p98,fco_activo,,-0.101993820178,0.571358618883
+D lares,2018,p02_p98,fco_ingresos,,-0.203695882527,0.905260856982
+D lares,2018,p02_p98,inversion_capex_activo,,0,0.233308800804
+D lares,2018,p02_p98,crecimiento_ActivoTotal,,-0.220257680774,0.70192924102
+D lares,2018,p02_p98,crecimiento_TotalIngreso,,-0.433425803772,1.11801477997
+D lares,2018,p02_p98,cambio_FCO_activo_previo,,-0.286204025034,0.280891445863
+D lares,2018,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.294549851312,0.286771027972
+D lares,2018,p01_p99_asinh,pasivo_activo,,0.00167137476959,0.951523024888
+D lares,2018,p01_p99_asinh,margen_neto,,-0.514900155423,0.989996409211
+D lares,2018,p01_p99_asinh,rentabilidad_activo_cierre,,-0.173996765667,0.562987996886
+D lares,2018,p01_p99_asinh,rotacion_activo_cierre,,0.037579821554,3.6103154117
+D lares,2018,p01_p99_asinh,fco_activo,,-0.155206644639,0.587651841758
+D lares,2018,p01_p99_asinh,fco_ingresos,,-0.224678197669,0.99656716615
+D lares,2018,p01_p99_asinh,inversion_capex_activo,,-0,0.325315008778
+D lares,2018,p01_p99_asinh,crecimiento_ActivoTotal,,-0.263345581304,0.892570350109
+D lares,2018,p01_p99_asinh,crecimiento_TotalIngreso,,-0.474717010017,3.34506691175
+D lares,2018,p01_p99_asinh,cambio_FCO_activo_previo,,-0.293675437476,0.343560211221
+D lares,2018,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.311871839169,0.392899129648
+D lares,2018,p01_p99_asinh,FCO_lag1,50264,,
+D lares,2018,p01_p99_asinh,FCO_lag2,50264,,
+D lares,2018,p01_p99_asinh,FCO_lag3,50884,,
+D lares,2018,p01_p99_asinh,FCL_preliminar_lag1,35705,,
+D lares,2018,p01_p99_asinh,FCL_preliminar_lag2,41066,,
+D lares,2018,p01_p99_asinh,FCL_preliminar_lag3,41250.5,,
+D lares,2018,p01_p99_asinh,FCO_std3_previa,19817.1865393,,
+D lares,2018,p01_p99_asinh,FCL_preliminar_std3_previa,27012.9897704,,
+D lares,2018,p02_p98_asinh,pasivo_activo,,0.00608788916049,0.896368923406
+D lares,2018,p02_p98_asinh,margen_neto,,-0.421619609116,0.983513446313
+D lares,2018,p02_p98_asinh,rentabilidad_activo_cierre,,-0.156634237686,0.51266740637
+D lares,2018,p02_p98_asinh,rotacion_activo_cierre,,0.0806149934055,3.44796381793
+D lares,2018,p02_p98_asinh,fco_activo,,-0.101993820178,0.571358618883
+D lares,2018,p02_p98_asinh,fco_ingresos,,-0.203695882527,0.905260856982
+D lares,2018,p02_p98_asinh,inversion_capex_activo,,0,0.233308800804
+D lares,2018,p02_p98_asinh,crecimiento_ActivoTotal,,-0.220257680774,0.70192924102
+D lares,2018,p02_p98_asinh,crecimiento_TotalIngreso,,-0.433425803772,1.11801477997
+D lares,2018,p02_p98_asinh,cambio_FCO_activo_previo,,-0.286204025034,0.280891445863
+D lares,2018,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.294549851312,0.286771027972
+D lares,2018,p02_p98_asinh,FCO_lag1,50264,,
+D lares,2018,p02_p98_asinh,FCO_lag2,50264,,
+D lares,2018,p02_p98_asinh,FCO_lag3,50884,,
+D lares,2018,p02_p98_asinh,FCL_preliminar_lag1,35705,,
+D lares,2018,p02_p98_asinh,FCL_preliminar_lag2,41066,,
+D lares,2018,p02_p98_asinh,FCL_preliminar_lag3,41250.5,,
+D lares,2018,p02_p98_asinh,FCO_std3_previa,19817.1865393,,
+D lares,2018,p02_p98_asinh,FCL_preliminar_std3_previa,27012.9897704,,
+D lares,2019,asinh,FCO_lag1,50264,,
+D lares,2019,asinh,FCO_lag2,50264,,
+D lares,2019,asinh,FCO_lag3,50794,,
+D lares,2019,asinh,FCL_preliminar_lag1,35705,,
+D lares,2019,asinh,FCL_preliminar_lag2,36982,,
+D lares,2019,asinh,FCL_preliminar_lag3,41623,,
+D lares,2019,asinh,FCO_std3_previa,22629.1251543,,
+D lares,2019,asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2019,p01_p99,pasivo_activo,,0.00167496143149,0.949033647335
+D lares,2019,p01_p99,margen_neto,,-0.493102705917,0.991672930672
+D lares,2019,p01_p99,rentabilidad_activo_cierre,,-0.170005642414,0.561427455824
+D lares,2019,p01_p99,rotacion_activo_cierre,,0.0252122012695,3.60968576708
+D lares,2019,p01_p99,fco_activo,,-0.142944143047,0.586405806998
+D lares,2019,p01_p99,fco_ingresos,,-0.224323937799,1.24330323344
+D lares,2019,p01_p99,inversion_capex_activo,,-0,0.318889866042
+D lares,2019,p01_p99,crecimiento_ActivoTotal,,-0.259788658365,0.8619038816
+D lares,2019,p01_p99,crecimiento_TotalIngreso,,-0.560915841597,3.01008527599
+D lares,2019,p01_p99,cambio_FCO_activo_previo,,-0.292318794278,0.337952029832
+D lares,2019,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.308761203192,0.379691667526
+D lares,2019,p02_p98,pasivo_activo,,0.00247499127359,0.89669352811
+D lares,2019,p02_p98,margen_neto,,-0.403564865407,0.986155335994
+D lares,2019,p02_p98,rentabilidad_activo_cierre,,-0.15156800417,0.511586131738
+D lares,2019,p02_p98,rotacion_activo_cierre,,0.0728994244391,3.44194304232
+D lares,2019,p02_p98,fco_activo,,-0.0889585840442,0.563001373841
+D lares,2019,p02_p98,fco_ingresos,,-0.193135627476,0.993572267757
+D lares,2019,p02_p98,inversion_capex_activo,,-0,0.226533076832
+D lares,2019,p02_p98,crecimiento_ActivoTotal,,-0.211132535277,0.645412551069
+D lares,2019,p02_p98,crecimiento_TotalIngreso,,-0.436273567149,1.05766650048
+D lares,2019,p02_p98,cambio_FCO_activo_previo,,-0.284161554348,0.274261716963
+D lares,2019,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.291368441735,0.281184164625
+D lares,2019,p01_p99_asinh,pasivo_activo,,0.00167496143149,0.949033647335
+D lares,2019,p01_p99_asinh,margen_neto,,-0.493102705917,0.991672930672
+D lares,2019,p01_p99_asinh,rentabilidad_activo_cierre,,-0.170005642414,0.561427455824
+D lares,2019,p01_p99_asinh,rotacion_activo_cierre,,0.0252122012695,3.60968576708
+D lares,2019,p01_p99_asinh,fco_activo,,-0.142944143047,0.586405806998
+D lares,2019,p01_p99_asinh,fco_ingresos,,-0.224323937799,1.24330323344
+D lares,2019,p01_p99_asinh,inversion_capex_activo,,-0,0.318889866042
+D lares,2019,p01_p99_asinh,crecimiento_ActivoTotal,,-0.259788658365,0.8619038816
+D lares,2019,p01_p99_asinh,crecimiento_TotalIngreso,,-0.560915841597,3.01008527599
+D lares,2019,p01_p99_asinh,cambio_FCO_activo_previo,,-0.292318794278,0.337952029832
+D lares,2019,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.308761203192,0.379691667526
+D lares,2019,p01_p99_asinh,FCO_lag1,50264,,
+D lares,2019,p01_p99_asinh,FCO_lag2,50264,,
+D lares,2019,p01_p99_asinh,FCO_lag3,50794,,
+D lares,2019,p01_p99_asinh,FCL_preliminar_lag1,35705,,
+D lares,2019,p01_p99_asinh,FCL_preliminar_lag2,36982,,
+D lares,2019,p01_p99_asinh,FCL_preliminar_lag3,41623,,
+D lares,2019,p01_p99_asinh,FCO_std3_previa,22629.1251543,,
+D lares,2019,p01_p99_asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2019,p02_p98_asinh,pasivo_activo,,0.00247499127359,0.89669352811
+D lares,2019,p02_p98_asinh,margen_neto,,-0.403564865407,0.986155335994
+D lares,2019,p02_p98_asinh,rentabilidad_activo_cierre,,-0.15156800417,0.511586131738
+D lares,2019,p02_p98_asinh,rotacion_activo_cierre,,0.0728994244391,3.44194304232
+D lares,2019,p02_p98_asinh,fco_activo,,-0.0889585840442,0.563001373841
+D lares,2019,p02_p98_asinh,fco_ingresos,,-0.193135627476,0.993572267757
+D lares,2019,p02_p98_asinh,inversion_capex_activo,,-0,0.226533076832
+D lares,2019,p02_p98_asinh,crecimiento_ActivoTotal,,-0.211132535277,0.645412551069
+D lares,2019,p02_p98_asinh,crecimiento_TotalIngreso,,-0.436273567149,1.05766650048
+D lares,2019,p02_p98_asinh,cambio_FCO_activo_previo,,-0.284161554348,0.274261716963
+D lares,2019,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.291368441735,0.281184164625
+D lares,2019,p02_p98_asinh,FCO_lag1,50264,,
+D lares,2019,p02_p98_asinh,FCO_lag2,50264,,
+D lares,2019,p02_p98_asinh,FCO_lag3,50794,,
+D lares,2019,p02_p98_asinh,FCL_preliminar_lag1,35705,,
+D lares,2019,p02_p98_asinh,FCL_preliminar_lag2,36982,,
+D lares,2019,p02_p98_asinh,FCL_preliminar_lag3,41623,,
+D lares,2019,p02_p98_asinh,FCO_std3_previa,22629.1251543,,
+D lares,2019,p02_p98_asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2020,asinh,FCO_lag1,50036,,
+D lares,2020,asinh,FCO_lag2,50264,,
+D lares,2020,asinh,FCO_lag3,50794,,
+D lares,2020,asinh,FCL_preliminar_lag1,36343.5,,
+D lares,2020,asinh,FCL_preliminar_lag2,36982,,
+D lares,2020,asinh,FCL_preliminar_lag3,40670,,
+D lares,2020,asinh,FCO_std3_previa,23123.5751997,,
+D lares,2020,asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2020,p01_p99,pasivo_activo,,0.00166434491227,0.944732482302
+D lares,2020,p01_p99,margen_neto,,-0.471305256411,0.993379450912
+D lares,2020,p01_p99,rentabilidad_activo_cierre,,-0.166204295692,0.566046657367
+D lares,2020,p01_p99,rotacion_activo_cierre,,0.0272886327626,3.60905612246
+D lares,2020,p01_p99,fco_activo,,-0.130191141391,0.585109930848
+D lares,2020,p01_p99,fco_ingresos,,-0.22396967793,1.47942506912
+D lares,2020,p01_p99,inversion_capex_activo,,0,0.313165647915
+D lares,2020,p01_p99,crecimiento_ActivoTotal,,-0.255698196985,0.826637442816
+D lares,2020,p01_p99,crecimiento_TotalIngreso,,-0.538548910024,3.9094003841
+D lares,2020,p01_p99,cambio_FCO_activo_previo,,-0.290996854894,0.330429683183
+D lares,2020,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.30603274253,0.359523927288
+D lares,2020,p02_p98,pasivo_activo,,0.00244193081158,0.896347885023
+D lares,2020,p02_p98,margen_neto,,-0.384084461169,0.987799898328
+D lares,2020,p02_p98,rentabilidad_activo_cierre,,-0.142510905264,0.512624155385
+D lares,2020,p02_p98,rotacion_activo_cierre,,0.0789616571984,3.4417967364
+D lares,2020,p02_p98,fco_activo,,-0.100649574351,0.553355814757
+D lares,2020,p02_p98,fco_ingresos,,-0.183924450263,0.998889250446
+D lares,2020,p02_p98,inversion_capex_activo,,0,0.219944170871
+D lares,2020,p02_p98,crecimiento_ActivoTotal,,-0.202740815508,0.590852000578
+D lares,2020,p02_p98,crecimiento_TotalIngreso,,-0.434631718051,1.19214385278
+D lares,2020,p02_p98,cambio_FCO_activo_previo,,-0.280868912585,0.281146921329
+D lares,2020,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.286860357724,0.286783511183
+D lares,2020,p01_p99_asinh,pasivo_activo,,0.00166434491227,0.944732482302
+D lares,2020,p01_p99_asinh,margen_neto,,-0.471305256411,0.993379450912
+D lares,2020,p01_p99_asinh,rentabilidad_activo_cierre,,-0.166204295692,0.566046657367
+D lares,2020,p01_p99_asinh,rotacion_activo_cierre,,0.0272886327626,3.60905612246
+D lares,2020,p01_p99_asinh,fco_activo,,-0.130191141391,0.585109930848
+D lares,2020,p01_p99_asinh,fco_ingresos,,-0.22396967793,1.47942506912
+D lares,2020,p01_p99_asinh,inversion_capex_activo,,0,0.313165647915
+D lares,2020,p01_p99_asinh,crecimiento_ActivoTotal,,-0.255698196985,0.826637442816
+D lares,2020,p01_p99_asinh,crecimiento_TotalIngreso,,-0.538548910024,3.9094003841
+D lares,2020,p01_p99_asinh,cambio_FCO_activo_previo,,-0.290996854894,0.330429683183
+D lares,2020,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.30603274253,0.359523927288
+D lares,2020,p01_p99_asinh,FCO_lag1,50036,,
+D lares,2020,p01_p99_asinh,FCO_lag2,50264,,
+D lares,2020,p01_p99_asinh,FCO_lag3,50794,,
+D lares,2020,p01_p99_asinh,FCL_preliminar_lag1,36343.5,,
+D lares,2020,p01_p99_asinh,FCL_preliminar_lag2,36982,,
+D lares,2020,p01_p99_asinh,FCL_preliminar_lag3,40670,,
+D lares,2020,p01_p99_asinh,FCO_std3_previa,23123.5751997,,
+D lares,2020,p01_p99_asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2020,p02_p98_asinh,pasivo_activo,,0.00244193081158,0.896347885023
+D lares,2020,p02_p98_asinh,margen_neto,,-0.384084461169,0.987799898328
+D lares,2020,p02_p98_asinh,rentabilidad_activo_cierre,,-0.142510905264,0.512624155385
+D lares,2020,p02_p98_asinh,rotacion_activo_cierre,,0.0789616571984,3.4417967364
+D lares,2020,p02_p98_asinh,fco_activo,,-0.100649574351,0.553355814757
+D lares,2020,p02_p98_asinh,fco_ingresos,,-0.183924450263,0.998889250446
+D lares,2020,p02_p98_asinh,inversion_capex_activo,,0,0.219944170871
+D lares,2020,p02_p98_asinh,crecimiento_ActivoTotal,,-0.202740815508,0.590852000578
+D lares,2020,p02_p98_asinh,crecimiento_TotalIngreso,,-0.434631718051,1.19214385278
+D lares,2020,p02_p98_asinh,cambio_FCO_activo_previo,,-0.280868912585,0.281146921329
+D lares,2020,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.286860357724,0.286783511183
+D lares,2020,p02_p98_asinh,FCO_lag1,50036,,
+D lares,2020,p02_p98_asinh,FCO_lag2,50264,,
+D lares,2020,p02_p98_asinh,FCO_lag3,50794,,
+D lares,2020,p02_p98_asinh,FCL_preliminar_lag1,36343.5,,
+D lares,2020,p02_p98_asinh,FCL_preliminar_lag2,36982,,
+D lares,2020,p02_p98_asinh,FCL_preliminar_lag3,40670,,
+D lares,2020,p02_p98_asinh,FCO_std3_previa,23123.5751997,,
+D lares,2020,p02_p98_asinh,FCL_preliminar_std3_previa,27234.3020389,,
+D lares,2021,asinh,FCO_lag1,49281,,
+D lares,2021,asinh,FCO_lag2,49281,,
+D lares,2021,asinh,FCO_lag3,50264,,
+D lares,2021,asinh,FCL_preliminar_lag1,35669.5,,
+D lares,2021,asinh,FCL_preliminar_lag2,36343.5,,
+D lares,2021,asinh,FCL_preliminar_lag3,40037,,
+D lares,2021,asinh,FCO_std3_previa,22465.0500145,,
+D lares,2021,asinh,FCL_preliminar_std3_previa,25972.5254963,,
+D lares,2021,p01_p99,pasivo_activo,,0.00166778810769,0.93412406044
+D lares,2021,p01_p99,margen_neto,,-0.457067588288,0.99613627558
+D lares,2021,p01_p99,rentabilidad_activo_cierre,,-0.165212204151,0.564548537948
+D lares,2021,p01_p99,rotacion_activo_cierre,,0.0306734342264,3.60088115885
+D lares,2021,p01_p99,fco_activo,,-0.167469146231,0.588897876518
+D lares,2021,p01_p99,fco_ingresos,,-0.223647623503,1.51552230156
+D lares,2021,p01_p99,inversion_capex_activo,,0,0.311595576417
+D lares,2021,p01_p99,crecimiento_ActivoTotal,,-0.300644419747,0.789837680606
+D lares,2021,p01_p99,crecimiento_TotalIngreso,,-0.628144391906,3.74265500304
+D lares,2021,p01_p99,cambio_FCO_activo_previo,,-0.289617439884,0.34995476378
+D lares,2021,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.303185653143,0.401423994173
+D lares,2021,p02_p98,pasivo_activo,,0.00247499127359,0.89584296382
+D lares,2021,p02_p98,margen_neto,,-0.369539734761,0.988493364386
+D lares,2021,p02_p98,rentabilidad_activo_cierre,,-0.15156800417,0.511586131738
+D lares,2021,p02_p98,rotacion_activo_cierre,,0.0834797188419,3.43226523598
+D lares,2021,p02_p98,fco_activo,,-0.102249944538,0.563001373841
+D lares,2021,p02_p98,fco_ingresos,,-0.175550652797,1.00351536933
+D lares,2021,p02_p98,inversion_capex_activo,,-0,0.215637141313
+D lares,2021,p02_p98,crecimiento_ActivoTotal,,-0.234956956038,0.573113458812
+D lares,2021,p02_p98,crecimiento_TotalIngreso,,-0.437094491698,1.08942875284
+D lares,2021,p02_p98,cambio_FCO_activo_previo,,-0.278488909698,0.290269849524
+D lares,2021,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.283022210125,0.291835568928
+D lares,2021,p01_p99_asinh,pasivo_activo,,0.00166778810769,0.93412406044
+D lares,2021,p01_p99_asinh,margen_neto,,-0.457067588288,0.99613627558
+D lares,2021,p01_p99_asinh,rentabilidad_activo_cierre,,-0.165212204151,0.564548537948
+D lares,2021,p01_p99_asinh,rotacion_activo_cierre,,0.0306734342264,3.60088115885
+D lares,2021,p01_p99_asinh,fco_activo,,-0.167469146231,0.588897876518
+D lares,2021,p01_p99_asinh,fco_ingresos,,-0.223647623503,1.51552230156
+D lares,2021,p01_p99_asinh,inversion_capex_activo,,0,0.311595576417
+D lares,2021,p01_p99_asinh,crecimiento_ActivoTotal,,-0.300644419747,0.789837680606
+D lares,2021,p01_p99_asinh,crecimiento_TotalIngreso,,-0.628144391906,3.74265500304
+D lares,2021,p01_p99_asinh,cambio_FCO_activo_previo,,-0.289617439884,0.34995476378
+D lares,2021,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.303185653143,0.401423994173
+D lares,2021,p01_p99_asinh,FCO_lag1,49281,,
+D lares,2021,p01_p99_asinh,FCO_lag2,49281,,
+D lares,2021,p01_p99_asinh,FCO_lag3,50264,,
+D lares,2021,p01_p99_asinh,FCL_preliminar_lag1,35669.5,,
+D lares,2021,p01_p99_asinh,FCL_preliminar_lag2,36343.5,,
+D lares,2021,p01_p99_asinh,FCL_preliminar_lag3,40037,,
+D lares,2021,p01_p99_asinh,FCO_std3_previa,22465.0500145,,
+D lares,2021,p01_p99_asinh,FCL_preliminar_std3_previa,25972.5254963,,
+D lares,2021,p02_p98_asinh,pasivo_activo,,0.00247499127359,0.89584296382
+D lares,2021,p02_p98_asinh,margen_neto,,-0.369539734761,0.988493364386
+D lares,2021,p02_p98_asinh,rentabilidad_activo_cierre,,-0.15156800417,0.511586131738
+D lares,2021,p02_p98_asinh,rotacion_activo_cierre,,0.0834797188419,3.43226523598
+D lares,2021,p02_p98_asinh,fco_activo,,-0.102249944538,0.563001373841
+D lares,2021,p02_p98_asinh,fco_ingresos,,-0.175550652797,1.00351536933
+D lares,2021,p02_p98_asinh,inversion_capex_activo,,-0,0.215637141313
+D lares,2021,p02_p98_asinh,crecimiento_ActivoTotal,,-0.234956956038,0.573113458812
+D lares,2021,p02_p98_asinh,crecimiento_TotalIngreso,,-0.437094491698,1.08942875284
+D lares,2021,p02_p98_asinh,cambio_FCO_activo_previo,,-0.278488909698,0.290269849524
+D lares,2021,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.283022210125,0.291835568928
+D lares,2021,p02_p98_asinh,FCO_lag1,49281,,
+D lares,2021,p02_p98_asinh,FCO_lag2,49281,,
+D lares,2021,p02_p98_asinh,FCO_lag3,50264,,
+D lares,2021,p02_p98_asinh,FCL_preliminar_lag1,35669.5,,
+D lares,2021,p02_p98_asinh,FCL_preliminar_lag2,36343.5,,
+D lares,2021,p02_p98_asinh,FCL_preliminar_lag3,40037,,
+D lares,2021,p02_p98_asinh,FCO_std3_previa,22465.0500145,,
+D lares,2021,p02_p98_asinh,FCL_preliminar_std3_previa,25972.5254963,,
+Soles,2017,asinh,FCO_lag1,17985,,
+Soles,2017,asinh,FCO_lag2,17510,,
+Soles,2017,asinh,FCO_lag3,17482,,
+Soles,2017,asinh,FCL_preliminar_lag1,13272.5,,
+Soles,2017,asinh,FCL_preliminar_lag2,12858,,
+Soles,2017,asinh,FCL_preliminar_lag3,12790.5,,
+Soles,2017,asinh,FCO_std3_previa,10609.8316983,,
+Soles,2017,asinh,FCL_preliminar_std3_previa,11378.3886967,,
+Soles,2017,p01_p99,pasivo_activo,,0.000367590284255,0.947065324149
+Soles,2017,p01_p99,margen_neto,,-1.5007391529,10.0298642025
+Soles,2017,p01_p99,rentabilidad_activo_cierre,,-0.197045060578,0.394324225578
+Soles,2017,p01_p99,rotacion_activo_cierre,,0.000763993413952,2.6647870227
+Soles,2017,p01_p99,fco_activo,,-0.257747287714,0.45073216432
+Soles,2017,p01_p99,fco_ingresos,,-4.29796344113,4.65610972317
+Soles,2017,p01_p99,inversion_capex_activo,,-0,0.229833591822
+Soles,2017,p01_p99,crecimiento_ActivoTotal,,-0.383032773373,1.82727497716
+Soles,2017,p01_p99,crecimiento_TotalIngreso,,-0.731884838243,3.45171262974
+Soles,2017,p01_p99,cambio_FCO_activo_previo,,-0.491371560469,0.457802051619
+Soles,2017,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.565376437268,0.467048373028
+Soles,2017,p02_p98,pasivo_activo,,0.0025964636016,0.881963681985
+Soles,2017,p02_p98,margen_neto,,-0.830551173055,6.22353529263
+Soles,2017,p02_p98,rentabilidad_activo_cierre,,-0.113349166455,0.307444293341
+Soles,2017,p02_p98,rotacion_activo_cierre,,0.00588327436691,2.14184045278
+Soles,2017,p02_p98,fco_activo,,-0.168838327887,0.381952876308
+Soles,2017,p02_p98,fco_ingresos,,-1.57284134884,1.75838645572
+Soles,2017,p02_p98,inversion_capex_activo,,0,0.187538884201
+Soles,2017,p02_p98,crecimiento_ActivoTotal,,-0.256896301289,1.11892570002
+Soles,2017,p02_p98,crecimiento_TotalIngreso,,-0.550779619701,1.74507786112
+Soles,2017,p02_p98,cambio_FCO_activo_previo,,-0.327905203696,0.301314690407
+Soles,2017,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.40203511762,0.33953874688
+Soles,2017,p01_p99_asinh,pasivo_activo,,0.000367590284255,0.947065324149
+Soles,2017,p01_p99_asinh,margen_neto,,-1.5007391529,10.0298642025
+Soles,2017,p01_p99_asinh,rentabilidad_activo_cierre,,-0.197045060578,0.394324225578
+Soles,2017,p01_p99_asinh,rotacion_activo_cierre,,0.000763993413952,2.6647870227
+Soles,2017,p01_p99_asinh,fco_activo,,-0.257747287714,0.45073216432
+Soles,2017,p01_p99_asinh,fco_ingresos,,-4.29796344113,4.65610972317
+Soles,2017,p01_p99_asinh,inversion_capex_activo,,-0,0.229833591822
+Soles,2017,p01_p99_asinh,crecimiento_ActivoTotal,,-0.383032773373,1.82727497716
+Soles,2017,p01_p99_asinh,crecimiento_TotalIngreso,,-0.731884838243,3.45171262974
+Soles,2017,p01_p99_asinh,cambio_FCO_activo_previo,,-0.491371560469,0.457802051619
+Soles,2017,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.565376437268,0.467048373028
+Soles,2017,p01_p99_asinh,FCO_lag1,17985,,
+Soles,2017,p01_p99_asinh,FCO_lag2,17510,,
+Soles,2017,p01_p99_asinh,FCO_lag3,17482,,
+Soles,2017,p01_p99_asinh,FCL_preliminar_lag1,13272.5,,
+Soles,2017,p01_p99_asinh,FCL_preliminar_lag2,12858,,
+Soles,2017,p01_p99_asinh,FCL_preliminar_lag3,12790.5,,
+Soles,2017,p01_p99_asinh,FCO_std3_previa,10609.8316983,,
+Soles,2017,p01_p99_asinh,FCL_preliminar_std3_previa,11378.3886967,,
+Soles,2017,p02_p98_asinh,pasivo_activo,,0.0025964636016,0.881963681985
+Soles,2017,p02_p98_asinh,margen_neto,,-0.830551173055,6.22353529263
+Soles,2017,p02_p98_asinh,rentabilidad_activo_cierre,,-0.113349166455,0.307444293341
+Soles,2017,p02_p98_asinh,rotacion_activo_cierre,,0.00588327436691,2.14184045278
+Soles,2017,p02_p98_asinh,fco_activo,,-0.168838327887,0.381952876308
+Soles,2017,p02_p98_asinh,fco_ingresos,,-1.57284134884,1.75838645572
+Soles,2017,p02_p98_asinh,inversion_capex_activo,,0,0.187538884201
+Soles,2017,p02_p98_asinh,crecimiento_ActivoTotal,,-0.256896301289,1.11892570002
+Soles,2017,p02_p98_asinh,crecimiento_TotalIngreso,,-0.550779619701,1.74507786112
+Soles,2017,p02_p98_asinh,cambio_FCO_activo_previo,,-0.327905203696,0.301314690407
+Soles,2017,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.40203511762,0.33953874688
+Soles,2017,p02_p98_asinh,FCO_lag1,17985,,
+Soles,2017,p02_p98_asinh,FCO_lag2,17510,,
+Soles,2017,p02_p98_asinh,FCO_lag3,17482,,
+Soles,2017,p02_p98_asinh,FCL_preliminar_lag1,13272.5,,
+Soles,2017,p02_p98_asinh,FCL_preliminar_lag2,12858,,
+Soles,2017,p02_p98_asinh,FCL_preliminar_lag3,12790.5,,
+Soles,2017,p02_p98_asinh,FCO_std3_previa,10609.8316983,,
+Soles,2017,p02_p98_asinh,FCL_preliminar_std3_previa,11378.3886967,,
+Soles,2018,asinh,FCO_lag1,18255,,
+Soles,2018,asinh,FCO_lag2,18202,,
+Soles,2018,asinh,FCO_lag3,18243,,
+Soles,2018,asinh,FCL_preliminar_lag1,13681,,
+Soles,2018,asinh,FCL_preliminar_lag2,13198,,
+Soles,2018,asinh,FCL_preliminar_lag3,12858,,
+Soles,2018,asinh,FCO_std3_previa,11412.2456469,,
+Soles,2018,asinh,FCL_preliminar_std3_previa,11908.2857428,,
+Soles,2018,p01_p99,pasivo_activo,,0.000501375588868,0.95706843312
+Soles,2018,p01_p99,margen_neto,,-1.68584809987,14.3041168341
+Soles,2018,p01_p99,rentabilidad_activo_cierre,,-0.198208542687,0.392398353372
+Soles,2018,p01_p99,rotacion_activo_cierre,,0.000668017766923,2.662540073
+Soles,2018,p01_p99,fco_activo,,-0.253329719399,0.45069875519
+Soles,2018,p01_p99,fco_ingresos,,-6.2473998602,4.86102652691
+Soles,2018,p01_p99,inversion_capex_activo,,-0,0.225145331534
+Soles,2018,p01_p99,crecimiento_ActivoTotal,,-0.37962519955,2.10183168168
+Soles,2018,p01_p99,crecimiento_TotalIngreso,,-0.724159664565,3.80754155967
+Soles,2018,p01_p99,cambio_FCO_activo_previo,,-0.514993024084,0.471984351303
+Soles,2018,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.564814891967,0.463023616966
+Soles,2018,p02_p98,pasivo_activo,,0.00301041939634,0.87967522849
+Soles,2018,p02_p98,margen_neto,,-0.940568871634,6.45551640039
+Soles,2018,p02_p98,rentabilidad_activo_cierre,,-0.118778769472,0.304397968512
+Soles,2018,p02_p98,rotacion_activo_cierre,,0.00543770801257,2.13163694882
+Soles,2018,p02_p98,fco_activo,,-0.167078607406,0.381031153443
+Soles,2018,p02_p98,fco_ingresos,,-1.61710718089,1.9396377075
+Soles,2018,p02_p98,inversion_capex_activo,,0,0.186859124087
+Soles,2018,p02_p98,crecimiento_ActivoTotal,,-0.250672789987,1.11841697329
+Soles,2018,p02_p98,crecimiento_TotalIngreso,,-0.546903512642,1.74492695138
+Soles,2018,p02_p98,cambio_FCO_activo_previo,,-0.3306289171,0.300114687663
+Soles,2018,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.417125319905,0.338981548275
+Soles,2018,p01_p99_asinh,pasivo_activo,,0.000501375588868,0.95706843312
+Soles,2018,p01_p99_asinh,margen_neto,,-1.68584809987,14.3041168341
+Soles,2018,p01_p99_asinh,rentabilidad_activo_cierre,,-0.198208542687,0.392398353372
+Soles,2018,p01_p99_asinh,rotacion_activo_cierre,,0.000668017766923,2.662540073
+Soles,2018,p01_p99_asinh,fco_activo,,-0.253329719399,0.45069875519
+Soles,2018,p01_p99_asinh,fco_ingresos,,-6.2473998602,4.86102652691
+Soles,2018,p01_p99_asinh,inversion_capex_activo,,-0,0.225145331534
+Soles,2018,p01_p99_asinh,crecimiento_ActivoTotal,,-0.37962519955,2.10183168168
+Soles,2018,p01_p99_asinh,crecimiento_TotalIngreso,,-0.724159664565,3.80754155967
+Soles,2018,p01_p99_asinh,cambio_FCO_activo_previo,,-0.514993024084,0.471984351303
+Soles,2018,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.564814891967,0.463023616966
+Soles,2018,p01_p99_asinh,FCO_lag1,18255,,
+Soles,2018,p01_p99_asinh,FCO_lag2,18202,,
+Soles,2018,p01_p99_asinh,FCO_lag3,18243,,
+Soles,2018,p01_p99_asinh,FCL_preliminar_lag1,13681,,
+Soles,2018,p01_p99_asinh,FCL_preliminar_lag2,13198,,
+Soles,2018,p01_p99_asinh,FCL_preliminar_lag3,12858,,
+Soles,2018,p01_p99_asinh,FCO_std3_previa,11412.2456469,,
+Soles,2018,p01_p99_asinh,FCL_preliminar_std3_previa,11908.2857428,,
+Soles,2018,p02_p98_asinh,pasivo_activo,,0.00301041939634,0.87967522849
+Soles,2018,p02_p98_asinh,margen_neto,,-0.940568871634,6.45551640039
+Soles,2018,p02_p98_asinh,rentabilidad_activo_cierre,,-0.118778769472,0.304397968512
+Soles,2018,p02_p98_asinh,rotacion_activo_cierre,,0.00543770801257,2.13163694882
+Soles,2018,p02_p98_asinh,fco_activo,,-0.167078607406,0.381031153443
+Soles,2018,p02_p98_asinh,fco_ingresos,,-1.61710718089,1.9396377075
+Soles,2018,p02_p98_asinh,inversion_capex_activo,,0,0.186859124087
+Soles,2018,p02_p98_asinh,crecimiento_ActivoTotal,,-0.250672789987,1.11841697329
+Soles,2018,p02_p98_asinh,crecimiento_TotalIngreso,,-0.546903512642,1.74492695138
+Soles,2018,p02_p98_asinh,cambio_FCO_activo_previo,,-0.3306289171,0.300114687663
+Soles,2018,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.417125319905,0.338981548275
+Soles,2018,p02_p98_asinh,FCO_lag1,18255,,
+Soles,2018,p02_p98_asinh,FCO_lag2,18202,,
+Soles,2018,p02_p98_asinh,FCO_lag3,18243,,
+Soles,2018,p02_p98_asinh,FCL_preliminar_lag1,13681,,
+Soles,2018,p02_p98_asinh,FCL_preliminar_lag2,13198,,
+Soles,2018,p02_p98_asinh,FCL_preliminar_lag3,12858,,
+Soles,2018,p02_p98_asinh,FCO_std3_previa,11412.2456469,,
+Soles,2018,p02_p98_asinh,FCL_preliminar_std3_previa,11908.2857428,,
+Soles,2019,asinh,FCO_lag1,19062.5,,
+Soles,2019,asinh,FCO_lag2,18584,,
+Soles,2019,asinh,FCO_lag3,18710.5,,
+Soles,2019,asinh,FCL_preliminar_lag1,14246.5,,
+Soles,2019,asinh,FCL_preliminar_lag2,13685,,
+Soles,2019,asinh,FCL_preliminar_lag3,13238.5,,
+Soles,2019,asinh,FCO_std3_previa,12150.2493939,,
+Soles,2019,asinh,FCL_preliminar_std3_previa,12960.7671272,,
+Soles,2019,p01_p99,pasivo_activo,,0.000617415937342,0.955604378339
+Soles,2019,p01_p99,margen_neto,,-1.75223865449,65.5654761905
+Soles,2019,p01_p99,rentabilidad_activo_cierre,,-0.205290834591,0.388775587727
+Soles,2019,p01_p99,rotacion_activo_cierre,,0.000543833472051,2.59298548566
+Soles,2019,p01_p99,fco_activo,,-0.267387307092,0.450677039255
+Soles,2019,p01_p99,fco_ingresos,,-8.43697258608,4.85128776879
+Soles,2019,p01_p99,inversion_capex_activo,,-0,0.21597396712
+Soles,2019,p01_p99,crecimiento_ActivoTotal,,-0.427461427716,2.09075915736
+Soles,2019,p01_p99,crecimiento_TotalIngreso,,-0.729780632023,3.42879261946
+Soles,2019,p01_p99,cambio_FCO_activo_previo,,-0.504918244924,0.487780892109
+Soles,2019,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.557422143149,0.475630658551
+Soles,2019,p02_p98,pasivo_activo,,0.00240885893287,0.878187733718
+Soles,2019,p02_p98,margen_neto,,-0.950022936343,6.85963503504
+Soles,2019,p02_p98,rentabilidad_activo_cierre,,-0.121028350234,0.299793064058
+Soles,2019,p02_p98,rotacion_activo_cierre,,0.00504938958254,2.11177043515
+Soles,2019,p02_p98,fco_activo,,-0.166358666921,0.379326596068
+Soles,2019,p02_p98,fco_ingresos,,-1.85331670533,1.92139569015
+Soles,2019,p02_p98,inversion_capex_activo,,-0,0.183797981377
+Soles,2019,p02_p98,crecimiento_ActivoTotal,,-0.265918800881,1.10277290933
+Soles,2019,p02_p98,crecimiento_TotalIngreso,,-0.577080917763,1.74477604164
+Soles,2019,p02_p98,cambio_FCO_activo_previo,,-0.324504589693,0.298952393932
+Soles,2019,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.372044642347,0.338771847185
+Soles,2019,p01_p99_asinh,pasivo_activo,,0.000617415937342,0.955604378339
+Soles,2019,p01_p99_asinh,margen_neto,,-1.75223865449,65.5654761905
+Soles,2019,p01_p99_asinh,rentabilidad_activo_cierre,,-0.205290834591,0.388775587727
+Soles,2019,p01_p99_asinh,rotacion_activo_cierre,,0.000543833472051,2.59298548566
+Soles,2019,p01_p99_asinh,fco_activo,,-0.267387307092,0.450677039255
+Soles,2019,p01_p99_asinh,fco_ingresos,,-8.43697258608,4.85128776879
+Soles,2019,p01_p99_asinh,inversion_capex_activo,,-0,0.21597396712
+Soles,2019,p01_p99_asinh,crecimiento_ActivoTotal,,-0.427461427716,2.09075915736
+Soles,2019,p01_p99_asinh,crecimiento_TotalIngreso,,-0.729780632023,3.42879261946
+Soles,2019,p01_p99_asinh,cambio_FCO_activo_previo,,-0.504918244924,0.487780892109
+Soles,2019,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.557422143149,0.475630658551
+Soles,2019,p01_p99_asinh,FCO_lag1,19062.5,,
+Soles,2019,p01_p99_asinh,FCO_lag2,18584,,
+Soles,2019,p01_p99_asinh,FCO_lag3,18710.5,,
+Soles,2019,p01_p99_asinh,FCL_preliminar_lag1,14246.5,,
+Soles,2019,p01_p99_asinh,FCL_preliminar_lag2,13685,,
+Soles,2019,p01_p99_asinh,FCL_preliminar_lag3,13238.5,,
+Soles,2019,p01_p99_asinh,FCO_std3_previa,12150.2493939,,
+Soles,2019,p01_p99_asinh,FCL_preliminar_std3_previa,12960.7671272,,
+Soles,2019,p02_p98_asinh,pasivo_activo,,0.00240885893287,0.878187733718
+Soles,2019,p02_p98_asinh,margen_neto,,-0.950022936343,6.85963503504
+Soles,2019,p02_p98_asinh,rentabilidad_activo_cierre,,-0.121028350234,0.299793064058
+Soles,2019,p02_p98_asinh,rotacion_activo_cierre,,0.00504938958254,2.11177043515
+Soles,2019,p02_p98_asinh,fco_activo,,-0.166358666921,0.379326596068
+Soles,2019,p02_p98_asinh,fco_ingresos,,-1.85331670533,1.92139569015
+Soles,2019,p02_p98_asinh,inversion_capex_activo,,-0,0.183797981377
+Soles,2019,p02_p98_asinh,crecimiento_ActivoTotal,,-0.265918800881,1.10277290933
+Soles,2019,p02_p98_asinh,crecimiento_TotalIngreso,,-0.577080917763,1.74477604164
+Soles,2019,p02_p98_asinh,cambio_FCO_activo_previo,,-0.324504589693,0.298952393932
+Soles,2019,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.372044642347,0.338771847185
+Soles,2019,p02_p98_asinh,FCO_lag1,19062.5,,
+Soles,2019,p02_p98_asinh,FCO_lag2,18584,,
+Soles,2019,p02_p98_asinh,FCO_lag3,18710.5,,
+Soles,2019,p02_p98_asinh,FCL_preliminar_lag1,14246.5,,
+Soles,2019,p02_p98_asinh,FCL_preliminar_lag2,13685,,
+Soles,2019,p02_p98_asinh,FCL_preliminar_lag3,13238.5,,
+Soles,2019,p02_p98_asinh,FCO_std3_previa,12150.2493939,,
+Soles,2019,p02_p98_asinh,FCL_preliminar_std3_previa,12960.7671272,,
+Soles,2020,asinh,FCO_lag1,19490,,
+Soles,2020,asinh,FCO_lag2,19307,,
+Soles,2020,asinh,FCO_lag3,19242,,
+Soles,2020,asinh,FCL_preliminar_lag1,14714,,
+Soles,2020,asinh,FCL_preliminar_lag2,14344,,
+Soles,2020,asinh,FCL_preliminar_lag3,13778.5,,
+Soles,2020,asinh,FCO_std3_previa,12751.2378615,,
+Soles,2020,asinh,FCL_preliminar_std3_previa,13490.6901842,,
+Soles,2020,p01_p99,pasivo_activo,,0.000619913869786,0.937912400417
+Soles,2020,p01_p99,margen_neto,,-1.76047375671,112.782920764
+Soles,2020,p01_p99,rentabilidad_activo_cierre,,-0.2096211451,0.388190903923
+Soles,2020,p01_p99,rotacion_activo_cierre,,0.000532961536472,2.51633578061
+Soles,2020,p01_p99,fco_activo,,-0.2491330295,0.450667016516
+Soles,2020,p01_p99,fco_ingresos,,-11.8281763018,4.85713102367
+Soles,2020,p01_p99,inversion_capex_activo,,-0,0.211302638717
+Soles,2020,p01_p99,crecimiento_ActivoTotal,,-0.429139167814,2.08049353995
+Soles,2020,p01_p99,crecimiento_TotalIngreso,,-0.724658252476,3.44789262803
+Soles,2020,p01_p99,cambio_FCO_activo_previo,,-0.48476325184,0.470987322979
+Soles,2020,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.544615574151,0.458267087076
+Soles,2020,p02_p98,pasivo_activo,,0.00228293906758,0.883222331408
+Soles,2020,p02_p98,margen_neto,,-0.95144729998,7.37900434263
+Soles,2020,p02_p98,rentabilidad_activo_cierre,,-0.123810053634,0.299555062602
+Soles,2020,p02_p98,rotacion_activo_cierre,,0.00365120950366,2.08685807502
+Soles,2020,p02_p98,fco_activo,,-0.164517678068,0.374701829873
+Soles,2020,p02_p98,fco_ingresos,,-2.52024171939,1.93383949735
+Soles,2020,p02_p98,inversion_capex_activo,,-0,0.173434488573
+Soles,2020,p02_p98,crecimiento_ActivoTotal,,-0.265912525692,1.1000558005
+Soles,2020,p02_p98,crecimiento_TotalIngreso,,-0.577437726925,1.74966026317
+Soles,2020,p02_p98,cambio_FCO_activo_previo,,-0.31918625412,0.291402517285
+Soles,2020,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.350620599739,0.332293111731
+Soles,2020,p01_p99_asinh,pasivo_activo,,0.000619913869786,0.937912400417
+Soles,2020,p01_p99_asinh,margen_neto,,-1.76047375671,112.782920764
+Soles,2020,p01_p99_asinh,rentabilidad_activo_cierre,,-0.2096211451,0.388190903923
+Soles,2020,p01_p99_asinh,rotacion_activo_cierre,,0.000532961536472,2.51633578061
+Soles,2020,p01_p99_asinh,fco_activo,,-0.2491330295,0.450667016516
+Soles,2020,p01_p99_asinh,fco_ingresos,,-11.8281763018,4.85713102367
+Soles,2020,p01_p99_asinh,inversion_capex_activo,,-0,0.211302638717
+Soles,2020,p01_p99_asinh,crecimiento_ActivoTotal,,-0.429139167814,2.08049353995
+Soles,2020,p01_p99_asinh,crecimiento_TotalIngreso,,-0.724658252476,3.44789262803
+Soles,2020,p01_p99_asinh,cambio_FCO_activo_previo,,-0.48476325184,0.470987322979
+Soles,2020,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.544615574151,0.458267087076
+Soles,2020,p01_p99_asinh,FCO_lag1,19490,,
+Soles,2020,p01_p99_asinh,FCO_lag2,19307,,
+Soles,2020,p01_p99_asinh,FCO_lag3,19242,,
+Soles,2020,p01_p99_asinh,FCL_preliminar_lag1,14714,,
+Soles,2020,p01_p99_asinh,FCL_preliminar_lag2,14344,,
+Soles,2020,p01_p99_asinh,FCL_preliminar_lag3,13778.5,,
+Soles,2020,p01_p99_asinh,FCO_std3_previa,12751.2378615,,
+Soles,2020,p01_p99_asinh,FCL_preliminar_std3_previa,13490.6901842,,
+Soles,2020,p02_p98_asinh,pasivo_activo,,0.00228293906758,0.883222331408
+Soles,2020,p02_p98_asinh,margen_neto,,-0.95144729998,7.37900434263
+Soles,2020,p02_p98_asinh,rentabilidad_activo_cierre,,-0.123810053634,0.299555062602
+Soles,2020,p02_p98_asinh,rotacion_activo_cierre,,0.00365120950366,2.08685807502
+Soles,2020,p02_p98_asinh,fco_activo,,-0.164517678068,0.374701829873
+Soles,2020,p02_p98_asinh,fco_ingresos,,-2.52024171939,1.93383949735
+Soles,2020,p02_p98_asinh,inversion_capex_activo,,-0,0.173434488573
+Soles,2020,p02_p98_asinh,crecimiento_ActivoTotal,,-0.265912525692,1.1000558005
+Soles,2020,p02_p98_asinh,crecimiento_TotalIngreso,,-0.577437726925,1.74966026317
+Soles,2020,p02_p98_asinh,cambio_FCO_activo_previo,,-0.31918625412,0.291402517285
+Soles,2020,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.350620599739,0.332293111731
+Soles,2020,p02_p98_asinh,FCO_lag1,19490,,
+Soles,2020,p02_p98_asinh,FCO_lag2,19307,,
+Soles,2020,p02_p98_asinh,FCO_lag3,19242,,
+Soles,2020,p02_p98_asinh,FCL_preliminar_lag1,14714,,
+Soles,2020,p02_p98_asinh,FCL_preliminar_lag2,14344,,
+Soles,2020,p02_p98_asinh,FCL_preliminar_lag3,13778.5,,
+Soles,2020,p02_p98_asinh,FCO_std3_previa,12751.2378615,,
+Soles,2020,p02_p98_asinh,FCL_preliminar_std3_previa,13490.6901842,,
+Soles,2021,asinh,FCO_lag1,19943,,
+Soles,2021,asinh,FCO_lag2,19919,,
+Soles,2021,asinh,FCO_lag3,19931,,
+Soles,2021,asinh,FCL_preliminar_lag1,15172,,
+Soles,2021,asinh,FCL_preliminar_lag2,14848,,
+Soles,2021,asinh,FCL_preliminar_lag3,14459,,
+Soles,2021,asinh,FCO_std3_previa,12992.8908689,,
+Soles,2021,asinh,FCL_preliminar_std3_previa,13809.1258846,,
+Soles,2021,p01_p99,pasivo_activo,,0.000620428046894,0.937754411059
+Soles,2021,p01_p99,margen_neto,,-2.03635672307,119.944655069
+Soles,2021,p01_p99,rentabilidad_activo_cierre,,-0.216114210484,0.375224501027
+Soles,2021,p01_p99,rotacion_activo_cierre,,0.000469306798408,2.4510658973
+Soles,2021,p01_p99,fco_activo,,-0.247807759005,0.450656993777
+Soles,2021,p01_p99,fco_ingresos,,-16.1399730869,4.86297427854
+Soles,2021,p01_p99,inversion_capex_activo,,-0,0.206976736341
+Soles,2021,p01_p99,crecimiento_ActivoTotal,,-0.452922473737,1.75401124013
+Soles,2021,p01_p99,crecimiento_TotalIngreso,,-0.770699268267,3.46317263488
+Soles,2021,p01_p99,cambio_FCO_activo_previo,,-0.445412667946,0.456148516535
+Soles,2021,p01_p99,cambio_FCL_preliminar_activo_previo,,-0.52691276843,0.441816169948
+Soles,2021,p02_p98,pasivo_activo,,0.0023001099583,0.882535795359
+Soles,2021,p02_p98,margen_neto,,-1.02369213072,7.7054111028
+Soles,2021,p02_p98,rentabilidad_activo_cierre,,-0.142689468052,0.289644962144
+Soles,2021,p02_p98,rotacion_activo_cierre,,0.00360188252039,2.07332540626
+Soles,2021,p02_p98,fco_activo,,-0.165854211008,0.374616342414
+Soles,2021,p02_p98,fco_ingresos,,-2.9856495035,2.04905260466
+Soles,2021,p02_p98,inversion_capex_activo,,-0,0.168842310306
+Soles,2021,p02_p98,crecimiento_ActivoTotal,,-0.279462076555,1.02924247339
+Soles,2021,p02_p98,crecimiento_TotalIngreso,,-0.598465609241,1.74522877086
+Soles,2021,p02_p98,cambio_FCO_activo_previo,,-0.305587077088,0.27822411663
+Soles,2021,p02_p98,cambio_FCL_preliminar_activo_previo,,-0.332128388729,0.303674493573
+Soles,2021,p01_p99_asinh,pasivo_activo,,0.000620428046894,0.937754411059
+Soles,2021,p01_p99_asinh,margen_neto,,-2.03635672307,119.944655069
+Soles,2021,p01_p99_asinh,rentabilidad_activo_cierre,,-0.216114210484,0.375224501027
+Soles,2021,p01_p99_asinh,rotacion_activo_cierre,,0.000469306798408,2.4510658973
+Soles,2021,p01_p99_asinh,fco_activo,,-0.247807759005,0.450656993777
+Soles,2021,p01_p99_asinh,fco_ingresos,,-16.1399730869,4.86297427854
+Soles,2021,p01_p99_asinh,inversion_capex_activo,,-0,0.206976736341
+Soles,2021,p01_p99_asinh,crecimiento_ActivoTotal,,-0.452922473737,1.75401124013
+Soles,2021,p01_p99_asinh,crecimiento_TotalIngreso,,-0.770699268267,3.46317263488
+Soles,2021,p01_p99_asinh,cambio_FCO_activo_previo,,-0.445412667946,0.456148516535
+Soles,2021,p01_p99_asinh,cambio_FCL_preliminar_activo_previo,,-0.52691276843,0.441816169948
+Soles,2021,p01_p99_asinh,FCO_lag1,19943,,
+Soles,2021,p01_p99_asinh,FCO_lag2,19919,,
+Soles,2021,p01_p99_asinh,FCO_lag3,19931,,
+Soles,2021,p01_p99_asinh,FCL_preliminar_lag1,15172,,
+Soles,2021,p01_p99_asinh,FCL_preliminar_lag2,14848,,
+Soles,2021,p01_p99_asinh,FCL_preliminar_lag3,14459,,
+Soles,2021,p01_p99_asinh,FCO_std3_previa,12992.8908689,,
+Soles,2021,p01_p99_asinh,FCL_preliminar_std3_previa,13809.1258846,,
+Soles,2021,p02_p98_asinh,pasivo_activo,,0.0023001099583,0.882535795359
+Soles,2021,p02_p98_asinh,margen_neto,,-1.02369213072,7.7054111028
+Soles,2021,p02_p98_asinh,rentabilidad_activo_cierre,,-0.142689468052,0.289644962144
+Soles,2021,p02_p98_asinh,rotacion_activo_cierre,,0.00360188252039,2.07332540626
+Soles,2021,p02_p98_asinh,fco_activo,,-0.165854211008,0.374616342414
+Soles,2021,p02_p98_asinh,fco_ingresos,,-2.9856495035,2.04905260466
+Soles,2021,p02_p98_asinh,inversion_capex_activo,,-0,0.168842310306
+Soles,2021,p02_p98_asinh,crecimiento_ActivoTotal,,-0.279462076555,1.02924247339
+Soles,2021,p02_p98_asinh,crecimiento_TotalIngreso,,-0.598465609241,1.74522877086
+Soles,2021,p02_p98_asinh,cambio_FCO_activo_previo,,-0.305587077088,0.27822411663
+Soles,2021,p02_p98_asinh,cambio_FCL_preliminar_activo_previo,,-0.332128388729,0.303674493573
+Soles,2021,p02_p98_asinh,FCO_lag1,19943,,
+Soles,2021,p02_p98_asinh,FCO_lag2,19919,,
+Soles,2021,p02_p98_asinh,FCO_lag3,19931,,
+Soles,2021,p02_p98_asinh,FCL_preliminar_lag1,15172,,
+Soles,2021,p02_p98_asinh,FCL_preliminar_lag2,14848,,
+Soles,2021,p02_p98_asinh,FCL_preliminar_lag3,14459,,
+Soles,2021,p02_p98_asinh,FCO_std3_previa,12992.8908689,,
+Soles,2021,p02_p98_asinh,FCL_preliminar_std3_previa,13809.1258846,,

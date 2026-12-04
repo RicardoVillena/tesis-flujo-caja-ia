@@ -1,0 +1,5 @@
+moneda,nivel,n,en_revision,negativos_observados,negativos_en_revision,proporcion_en_revision,proporcion_negativos_en_revision
+D lares,0.8,119,90,32,31,0.756302521008,0.96875
+D lares,0.95,119,112,32,32,0.941176470588,1
+Soles,0.8,547,412,169,154,0.753199268739,0.91124260355
+Soles,0.95,547,501,169,167,0.915904936015,0.988165680473
