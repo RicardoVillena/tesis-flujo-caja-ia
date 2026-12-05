@@ -1,0 +1,62 @@
+{
+  "version": "M7 preregistrado 2026-12-05",
+  "caracter": "exploratorio",
+  "anios_objetivo": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "longitud_secuencia": 4,
+  "monetarias": [
+    "FCO",
+    "CAPEX_valido",
+    "FCL_valido",
+    "ActivoTotal",
+    "TotalIngreso",
+    "UtilidadNeta"
+  ],
+  "ratios": [
+    "pasivo_activo"
+  ],
+  "macro": [
+    "inflacion_lima_dic_dic_pct",
+    "tipo_cambio_promedio_soles_usd",
+    "tasa_referencia_promedio_pct",
+    "crecimiento_pbi_real_pct"
+  ],
+  "arquitecturas": [
+    "LSTM",
+    "GRU"
+  ],
+  "capas": 1,
+  "ocultas": 16,
+  "perdida": "L1",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "epocas": 150,
+  "lote": 64,
+  "semillas": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cuantil_escala_objetivo": 0.75,
+  "mezcla_E1": 0.75,
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1"
+  ],
+  "regla": {
+    "reduccion_rmse_min_pct": 1.0,
+    "anios_mejora_min": 4,
+    "mae_no_mayor": true
+  },
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434"
+  }
+}
