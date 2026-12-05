@@ -1,0 +1,11 @@
+moneda,anio_externo,n_entrenamiento,n_entrenamiento_mineras,n_evaluacion,n_evaluacion_mineras
+D lares,2017,234,107,21,7
+D lares,2018,255,114,25,9
+D lares,2019,280,123,26,11
+D lares,2020,306,134,24,11
+D lares,2021,330,145,23,11
+Soles,2017,1366,90,120,7
+Soles,2018,1486,97,113,6
+Soles,2019,1599,103,106,6
+Soles,2020,1705,109,106,6
+Soles,2021,1811,115,102,6
