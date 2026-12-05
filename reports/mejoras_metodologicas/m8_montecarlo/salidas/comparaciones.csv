@@ -1,0 +1,7 @@
+moneda,candidato,referencia,medida,media_anual_candidato,media_anual_referencia,delta_pct,anios_mejora,cumple
+D lares,bootstrap_escalado|persistencia|boosting_abs:E1,bootstrap_escalado|persistencia,CRPS,70208.0784972739,71235.8986376018,-1.44284014097545,4,True
+Soles,bootstrap_escalado|persistencia|boosting_abs:E1,bootstrap_escalado|persistencia,CRPS,63596.1203019039,65455.5349908584,-2.84072949554866,4,True
+D lares,bootstrap_escalado|persistencia|boosting_abs:E1,normal_escalada|persistencia|boosting_abs:E1,CRPS,70208.0784972739,70373.8633494636,-0.2355773071126,3,False
+Soles,bootstrap_escalado|persistencia|boosting_abs:E1,normal_escalada|persistencia|boosting_abs:E1,CRPS,63596.1203019039,409650.75510558,-84.4755271388397,4,True
+D lares,bootstrap_escalado|persistencia|boosting_abs:E1,frecuencia_historica,Brier,0.175092207006038,0.196049949338772,-10.6900014018976,3,False
+Soles,bootstrap_escalado|persistencia|boosting_abs:E1,frecuencia_historica,Brier,0.177654105932212,0.214065601379002,-17.0095032607894,5,True
