@@ -1,0 +1,51 @@
+{
+  "version": "M8 preregistrado 2026-12-05",
+  "caracter": "exploratorio",
+  "anios_objetivo": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "anios_calibracion": 3,
+  "escenarios": 10000,
+  "semilla": 20261205,
+  "centros": [
+    "persistencia|boosting_abs:E1",
+    "persistencia"
+  ],
+  "metodos": [
+    "bootstrap_escalado",
+    "normal_escalada"
+  ],
+  "niveles": [
+    0.8,
+    0.9,
+    0.95
+  ],
+  "comparaciones": [
+    [
+      "bootstrap_escalado|persistencia|boosting_abs:E1",
+      "bootstrap_escalado|persistencia",
+      "CRPS"
+    ],
+    [
+      "bootstrap_escalado|persistencia|boosting_abs:E1",
+      "normal_escalada|persistencia|boosting_abs:E1",
+      "CRPS"
+    ],
+    [
+      "bootstrap_escalado|persistencia|boosting_abs:E1",
+      "frecuencia_historica",
+      "Brier"
+    ]
+  ],
+  "criterio": {
+    "anios_mejora_min": 4,
+    "media_menor": true
+  },
+  "fuentes_sha256": {
+    "reports/mejoras_metodologicas/m2_m4_validacion/salidas/predicciones.csv": "a17116d9ef05da20e4a7efc87daa1944544fcb7dfe8d7e22902d2bf2a4fedd39"
+  }
+}
