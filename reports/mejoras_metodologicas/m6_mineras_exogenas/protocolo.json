@@ -1,0 +1,50 @@
+{
+  "version": "M6 preregistrado 2026-12-05",
+  "caracter": "exploratorio",
+  "anios_objetivo": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021
+  ],
+  "referencias": [
+    "persistencia",
+    "persistencia|boosting_abs:E1"
+  ],
+  "algoritmos": {
+    "boosting": "persistencia|boosting_abs:E1 con configuraciones del Sprint 09",
+    "ridge": "persistencia|ridge:E1 con configuraciones del Sprint 09"
+  },
+  "procedimientos": [
+    "G0",
+    "G1",
+    "S0",
+    "S1",
+    "G1_oraculo",
+    "S1_oraculo"
+  ],
+  "exogenas_t": [
+    "var_precio_t",
+    "exposicion_precio_t"
+  ],
+  "exogenas_oraculo": [
+    "var_precio_t1",
+    "exposicion_precio_t1"
+  ],
+  "hoja_precios": "Annual Prices (Nominal)",
+  "sector_minero": "MINERAS",
+  "minimo_filas_subgrupo": 30,
+  "regla": {
+    "reduccion_rmse_min_pct": 1.0,
+    "anios_mejora_min": 4,
+    "mae_no_mayor": true
+  },
+  "fuentes_sha256": {
+    "data/processed/panel_financiero_macro_bursatil.csv": "c0a116958c422ffc93daa218b5cc1f47e85831a7137e029f312fee5b6d0b4b2c",
+    "reports/sprint_09/experimento_final/predicciones.csv": "b8012b6f77b161605602f877821caffc2dbe4ee18e159994d5b56d319d036434",
+    "reports/sprint_09/experimento_final/configuraciones_seleccionadas.csv": "007665693c122293f00dd6dddec1dff3da2317408030b0ab386c345f267604e7",
+    "reports/mejoras_metodologicas/m6_mineras_exogenas/mapeo_materias_primas.csv": "b70583b864e04eeb67b3a1ff9ad24f7081be5bdfea58ed4d5e0c8dc8318a7232",
+    "reports/mejoras_metodologicas/m6_mineras_exogenas/fuente/CMO-Historical-Data-Annual.xlsx": "5798244121c5dac2bb6254cab7a3b3f7fce13c26c96ad0f9b3f8b835c98e46bc"
+  }
+}

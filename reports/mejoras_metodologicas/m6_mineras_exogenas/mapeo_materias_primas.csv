@@ -1,0 +1,33 @@
+RPJ,NombreEmpresa,TipoSector,materia_prima,certeza,nota
+CM0006,SOCIEDAD MINERA CERRO VERDE S.A.A.,MINERAS,Copper,alta,Productor de cobre (Arequipa)
+B20027,"SOUTHERN PERU COPPER CORPORATION, SUCURSAL DEL PERU",MINERAS,Copper,alta,Productor de cobre (Toquepala y Cuajone)
+B20040,COMPAÑIA MINERA CONDESTABLE S.A.,MINERAS,Copper,alta,Productor de concentrado de cobre
+B20026,SOCIEDAD MINERA EL BROCAL S.A.A.,MINERAS,Copper,media,Polimetálica; cobre de Marcapunta como producto principal reciente
+B20003,COMPAÑIA DE MINAS BUENAVENTURA S.A.A.,MINERAS,Gold,alta,Productor de oro y plata
+B20041,COMPAÑIA MINERA PODEROSA S.A.A.,MINERAS,Gold,alta,Productor de oro
+CM0008,GOLD FIELDS LA CIMA S.A.,MINERAS,Gold,media,Oro y cobre (Cerro Corona)
+002728,MINERA BARRICK MISQUICHILCA SA,MINERAS,Gold,alta,Productor de oro
+OE1804,MINERA YANACOCHA S.R.L.,MINERAS,Gold,alta,Productor de oro
+OE3161,MINERA IRL LIMITED,MINERAS,Gold,alta,Productor de oro (Corihuarmi)
+B20001,CASTROVIRREYNA COMPAÑIA MINERA S.A. EN LIQUIDACION,MINERAS,Silver,media,Plata y polimetálicos
+CM0009,COMPAÑIA MINERA ARGENTUM S.A.,MINERAS,Silver,media,Plata y polimetálicos
+B20012,COMPAÑIA MINERA RAURA S.A.,MINERAS,Zinc,media,Zinc y plomo
+B20013,COMPAÑIA MINERA SAN IGNACIO DE MOROCOCHA S.A.A.,MINERAS,Zinc,media,Zinc y plomo
+B20016,COMPAÑIA MINERA SANTA LUISA S.A.,MINERAS,Zinc,media,Zinc y plomo
+CM0007,NEXA RESOURCES ATACOCHA S.A.A.,MINERAS,Zinc,alta,Zinc
+B20010,NEXA RESOURCES PERU S.A.A.,MINERAS,Zinc,alta,Zinc (Cerro Lindo)
+CM0001,VOLCAN COMPAÑIA MINERA S.A.A.,MINERAS,Zinc,alta,Zinc
+002597,SOCIEDAD MINERA CORONA S.A.,MINERAS,Zinc,media,Polimetálica (Yauricocha)
+CM0002,MINERA ANDINA DE EXPLORACIONES S.A.A.,MINERAS,Zinc,baja,Polimetálica; producto principal por verificar
+B20023,PERUBAR S.A.,MINERAS,Zinc,baja,Concentrados de zinc y plomo; por verificar
+OE0220,ZINC INDUSTRIAS NACIONALES S A,MINERAS,Zinc,media,Transformación de zinc
+A20032,MINSUR S.A.,MINERAS,Tin,alta,Productor de estaño (San Rafael)
+CM0004,SHOUGANG HIERRO PERU S.A.A.,MINERAS,"Iron ore, cfr spot",alta,Productor de mineral de hierro (Marcona)
+OE4159,FOSFATOS DEL PACIFICO S.A.,MINERAS,Phosphate rock,media,Proyecto de roca fosfórica
+B20030,MARMOLES Y GRANITOS S.A.,MINERAS,,alta,Minería no metálica; sin precio internacional
+J40570,CORPORACION DE GESTION MINERA S.A.,MINERAS,,baja,Actividad no identificada
+J00171,PETROLEOS DEL PERU - PETROPERU S.A.,INDUSTRIALES,"Crude oil, average",media,Refinación; el margen depende del crudo
+002766,REFINERIA LA PAMPILLA S.A.A.,INDUSTRIALES,"Crude oil, average",media,Refinación; el margen depende del crudo
+OE2008,PLUSPETROL CAMISEA S.A.,DIVERSOS,"Crude oil, average",media,Hidrocarburos
+OE2009,PLUSPETROL LOTE 56 S.A.,DIVERSOS,"Crude oil, average",media,Hidrocarburos
+CI0008,PLUSPETROL NORTE S.A.,INDUSTRIALES,"Crude oil, average",alta,Producción de crudo
