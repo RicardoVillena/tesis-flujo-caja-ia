@@ -1,0 +1,16 @@
+Fecha: 2026-12-10
+Comando: python -m src.ultimo_sprint
+Entorno: Python 3.12.3, scikit-learn 1.9.1, pandas 3.0.6, numpy 2.5.4
+Control: diferencia máxima con las predicciones publicadas de E1 = 3.73e-09; persistencia = 1.82e-11 (666 casos)
+Control: la variante sin macroeconómicas reproduce el resultado del Sprint 09
+Ablación: 60 ajustes en 5.1 s. Curva: 600 ajustes en 3.7 s
+Resultado: 4 tablas escritas
+
+Fecha: 2026-12-10
+Comando: python -m src.ultimo_sprint --check
+Entorno: Python 3.12.3, scikit-learn 1.9.1, pandas 3.0.6, numpy 2.5.4
+Control: diferencia máxima con las predicciones publicadas de E1 = 3.73e-09; persistencia = 1.82e-11 (666 casos)
+Control: la variante sin macroeconómicas reproduce el resultado del Sprint 09
+Ablación: 60 ajustes en 5.3 s. Curva: 600 ajustes en 3.9 s
+Resultado: 4 tablas verificadas sin diferencias
+

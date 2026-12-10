@@ -46,3 +46,7 @@ C1, C2 y C3 quedaron ejecutados en las mismas 666 observaciones de 2017–2021. 
 ## Seguimiento de la Línea D del plan original
 
 Se evaluaron LightGBM, XGBoost y ensambles con regresión robusta sobre 666 observaciones históricas de 2017–2021. Las alternativas D1–D3 quedaron por debajo del criterio de sustitución frente a E1 y persistencia. Como candidato por moneda, se verificó y aplicó la calibración M3 en dólares, con una reducción del RMSE anual medio del 1,004 % y del MAE del 0,20 % frente a E1. Se conserva E1 para soles. El candidato queda pendiente de confirmación independiente. [Informe y notebook](../reports/mejoras_metodologicas/linea_d_algoritmos/INFORME.md) · [Predicciones del candidato](../reports/mejoras_metodologicas/linea_d_algoritmos/candidato_por_moneda.csv)
+
+## Último sprint
+
+Se ejecutaron la ablación de E1 por grupos de variables y la curva de tamaño del entrenamiento, con protocolo previo. Ningún grupo resultó prescindible y el beneficio marginal de más emisoras no alcanzó el 1 %. Se mantiene E1. [Experimentos](../reports/ultimo_sprint/EXPERIMENTOS_ULTIMO_SPRINT.md) · [Plan de despliegue mínimo](../reports/ultimo_sprint/PLAN_DESPLIEGUE.md)

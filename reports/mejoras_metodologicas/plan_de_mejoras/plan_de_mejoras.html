@@ -7807,7 +7807,7 @@ a.anchor-link {
 <li><strong>Periodo 2017–2021.</strong> Se evaluaron 300 experimentos distintos: 147 en dólares y 153 en soles. <strong>Uno cumplió las tres condiciones de mejora</strong>: la calibración por moneda en dólares, que redujo el RMSE en 1,004 %. Su intervalo de confianza incluye el cero, por lo que la reducción no es concluyente.</li>
 <li><strong>Periodo 2022–2025.</strong> De 84 experimentos, 14 cumplieron las condiciones, todos modelos Ridge en soles. El mismo tipo de modelo tuvo un RMSE 24 % mayor que el de E1 en 2017–2021.</li>
 <li><strong>Conclusión.</strong> Ningún procedimiento evaluado en los dos periodos cumplió las condiciones en ambos. Con los datos disponibles <strong>no se obtuvo una mejora consistente</strong>, y se mantiene E1 como modelo principal.</li>
-<li><strong>Siguiente medida.</strong> Se propone ampliar la base con emisoras de otra bolsa de valores, lo que requiere un trabajo prolongado de recolección y homologación (sección 8.3).</li>
+<li><strong>Siguiente medida.</strong> Se propone ampliar la base con emisoras de otra bolsa de valores, lo que requiere un trabajo prolongado de recolección y homologación (sección 8.3). El último sprint muestra que conviene comenzar con un piloto.</li>
 </ul>
 </div>
 </div>
@@ -10853,6 +10853,7 @@ Experimentos con intervalo completo por encima de cero (peores que E1): 103 de 3
 </tbody>
 </table>
 <p>Por su extensión, esta medida <strong>excede el plazo de la etapa actual</strong> y se plantea como trabajo futuro.</p>
+<p><strong>Evidencia del último sprint.</strong> Se entrenó E1 con 25 %, 50 %, 75 % y 100 % de las emisoras. Pasar de 75 % a 100 % redujo el RMSE 0,81 % en dólares y 0,95 % en soles, por debajo del 1 % fijado como relevante. Más empresas de la misma SMV ayudan poco, y la curva no mide el efecto de empresas de otro país. La ablación por grupos, además, no encontró variables prescindibles en E1. <a href="../../ultimo_sprint/EXPERIMENTOS_ULTIMO_SPRINT.md">Experimentos del último sprint</a></p>
 <p><strong>Alcance de la propuesta.</strong> La reducción del error no está garantizada. Al ampliar el entrenamiento con importes recuperados de la misma SMV (avance 05), el error aumentó 5,5 % en dólares y 1,1 % en soles. Además, las empresas de otro país pueden comportarse de manera distinta. Por ello se recomienda empezar con un piloto de un solo país y un grupo reducido de emisoras antes de la extracción completa.</p>
 <h1 id="Anexos">Anexos<a class="anchor-link" href="#Anexos">¶</a></h1><h2 id="Anexo-A.-Errores-de-todos-los-experimentos,-2017%E2%80%932021">Anexo A. Errores de todos los experimentos, 2017–2021<a class="anchor-link" href="#Anexo-A.-Errores-de-todos-los-experimentos,-2017%E2%80%932021">¶</a></h2><p>Cada tabla contiene la totalidad de los experimentos de la mejora, con los códigos usados en los archivos del proyecto. E1 tiene un RMSE de 188.714 y un MAE de 85.588 en dólares, y de 233.621 y 75.331 en soles. La columna <em>Nota</em> identifica las referencias simples, los experimentos idénticos a E1 y los repetidos. En los códigos, E0, E1, E2 y E3 designan <strong>conjuntos de variables</strong>: financieras, más macroeconómicas, todas, y financieras con bursátiles.</p>
 </div>
