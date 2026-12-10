@@ -1,0 +1,405 @@
+etapa,moneda,procedimiento,RMSE,RMSE_E1,MAE,MAE_E1,anios_mejor,anios,d_RMSE,d_MAE,n,cumple,tipo
+Selección de variables (S08),Dólares,E2_alpha_1,408560.2763,188714.0339,204176.4799,85587.74901,0,5,116.4970287,138.5580673,119,False,experimento
+Selección de variables (S08),Dólares,completo_alpha_interno,247884.6044,188714.0339,128570.1454,85587.74901,1,5,31.35462116,50.22026734,119,False,experimento
+Selección de variables (S08),Dólares,media_historica,288695.5003,188714.0339,151261.3669,85587.74901,1,5,52.98040863,76.73249812,119,False,referencia
+Selección de variables (S08),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Selección de variables (S08),Dólares,reducido,241099.3976,188714.0339,126760.5364,85587.74901,1,5,27.75912454,48.10593552,119,False,experimento
+Selección de variables (S08),Soles,E2_alpha_1,1248991.796,233620.7583,206214.504,75331.16471,1,5,434.6236376,173.7439476,547,False,experimento
+Selección de variables (S08),Soles,completo_alpha_interno,279850.8234,233620.7583,107824.7849,75331.16471,1,5,19.78850913,43.13436591,547,False,experimento
+Selección de variables (S08),Soles,media_historica,293363.5015,233620.7583,114596.1951,75331.16471,1,5,25.57253202,52.12322217,547,False,referencia
+Selección de variables (S08),Soles,persistencia,236108.173,233620.7583,77854.06781,75331.16471,1,5,1.064723315,3.349082826,547,False,referencia
+Selección de variables (S08),Soles,reducido,279886.27,233620.7583,108088.9215,75331.16471,1,5,19.80368186,43.48499972,547,False,experimento
+Modelos base (S08),Dólares,boosting,234080.6985,188714.0339,122406.1979,85587.74901,1,5,24.03989973,43.01836338,119,False,experimento
+Modelos base (S08),Dólares,elastic_net,259556.3485,188714.0339,137865.9239,85587.74901,1,5,37.53950518,61.08137615,119,False,experimento
+Modelos base (S08),Dólares,media_historica,288695.5003,188714.0339,151261.3669,85587.74901,1,5,52.98040863,76.73249812,119,False,referencia
+Modelos base (S08),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Modelos base (S08),Dólares,ridge,247884.6044,188714.0339,128570.1454,85587.74901,1,5,31.35462116,50.22026734,119,False,repetido
+Modelos base (S08),Soles,boosting,257699.0565,233620.7583,83970.23283,75331.16471,2,5,10.30657483,11.46811967,547,False,experimento
+Modelos base (S08),Soles,elastic_net,271614.9687,233620.7583,116538.0883,75331.16471,1,5,16.26319968,54.7010308,547,False,experimento
+Modelos base (S08),Soles,media_historica,293363.5015,233620.7583,114596.1951,75331.16471,1,5,25.57253202,52.12322217,547,False,referencia
+Modelos base (S08),Soles,persistencia,236108.173,233620.7583,77854.06781,75331.16471,1,5,1.064723315,3.349082826,547,False,referencia
+Modelos base (S08),Soles,ridge,281786.5548,233620.7583,111685.1812,75331.16471,1,5,20.61708767,48.25893318,547,False,experimento
+Variables externas (S09),Dólares,boosting:E0,230788.0167,188714.0339,119510.3334,85587.74901,1,5,22.29510009,39.63485994,119,False,experimento
+Variables externas (S09),Dólares,boosting:E1,232885.0311,188714.0339,123439.0808,85587.74901,1,5,23.40631282,44.22517508,119,False,experimento
+Variables externas (S09),Dólares,boosting:E1_rezago,234295.17,188714.0339,120989.9598,85587.74901,1,5,24.15354866,41.3636428,119,False,experimento
+Variables externas (S09),Dólares,boosting:E2,234080.6985,188714.0339,122406.1979,85587.74901,1,5,24.03989973,43.01836338,119,False,repetido
+Variables externas (S09),Dólares,boosting:E2_rezago,234295.17,188714.0339,120989.9598,85587.74901,1,5,24.15354866,41.3636428,119,False,repetido
+Variables externas (S09),Dólares,boosting:E3,234769.9848,188714.0339,123546.6353,85587.74901,1,5,24.40515413,44.35084084,119,False,experimento
+Variables externas (S09),Dólares,boosting:E3_rezago,231229.7728,188714.0339,119939.0828,85587.74901,1,5,22.52918768,40.1358071,119,False,experimento
+Variables externas (S09),Dólares,boosting:E4,231302.0856,188714.0339,125837.3344,85587.74901,1,5,22.56750637,47.02727417,119,False,experimento
+Variables externas (S09),Dólares,media_historica,288695.5003,188714.0339,151261.3669,85587.74901,1,5,52.98040863,76.73249812,119,False,referencia
+Variables externas (S09),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Variables externas (S09),Dólares,ridge:E0,246747.8957,188714.0339,129252.5696,85587.74901,1,5,30.75227663,51.01760603,119,False,experimento
+Variables externas (S09),Dólares,ridge:E1,248767.7304,188714.0339,130536.1601,85587.74901,1,5,31.82259168,52.51734225,119,False,experimento
+Variables externas (S09),Dólares,ridge:E1_rezago,247330.2982,188714.0339,131184.967,85587.74901,1,5,31.06089306,53.27540279,119,False,experimento
+Variables externas (S09),Dólares,ridge:E2,247884.6044,188714.0339,128570.1454,85587.74901,1,5,31.35462116,50.22026734,119,False,repetido
+Variables externas (S09),Dólares,ridge:E2_rezago,247658.5147,188714.0339,130783.7428,85587.74901,1,5,31.23481574,52.80661583,119,False,experimento
+Variables externas (S09),Dólares,ridge:E3,246334.9567,188714.0339,127894.1694,85587.74901,1,5,30.53345929,49.43046271,119,False,experimento
+Variables externas (S09),Dólares,ridge:E3_rezago,247184.7346,188714.0339,128904.6244,85587.74901,1,5,30.98375856,50.61106981,119,False,experimento
+Variables externas (S09),Dólares,ridge:E4,267495.544,188714.0339,139768.4212,85587.74901,1,5,41.74650309,63.3042378,119,False,experimento
+Variables externas (S09),Soles,boosting:E0,262233.5052,233620.7583,84107.12905,75331.16471,1,5,12.24751907,11.64984555,547,False,experimento
+Variables externas (S09),Soles,boosting:E1,256137.3591,233620.7583,87082.96925,75331.16471,2,5,9.638099365,15.60018962,547,False,experimento
+Variables externas (S09),Soles,boosting:E1_rezago,256887.8392,233620.7583,85327.21998,75331.16471,2,5,9.959337986,13.2694819,547,False,experimento
+Variables externas (S09),Soles,boosting:E2,257699.0565,233620.7583,83970.23283,75331.16471,2,5,10.30657483,11.46811967,547,False,repetido
+Variables externas (S09),Soles,boosting:E2_rezago,255413.9807,233620.7583,90297.32332,75331.16471,2,5,9.328461488,19.86715414,547,False,experimento
+Variables externas (S09),Soles,boosting:E3,262639.4816,233620.7583,85017.0037,75331.16471,1,5,12.42129491,12.85767853,547,False,experimento
+Variables externas (S09),Soles,boosting:E3_rezago,256248.5855,233620.7583,89602.01335,75331.16471,2,5,9.685709199,18.94414974,547,False,experimento
+Variables externas (S09),Soles,boosting:E4,259650.7692,233620.7583,85216.04745,75331.16471,2,5,11.14199403,13.1219035,547,False,experimento
+Variables externas (S09),Soles,media_historica,293363.5015,233620.7583,114596.1951,75331.16471,1,5,25.57253202,52.12322217,547,False,referencia
+Variables externas (S09),Soles,persistencia,236108.173,233620.7583,77854.06781,75331.16471,1,5,1.064723315,3.349082826,547,False,referencia
+Variables externas (S09),Soles,ridge:E0,274080.2084,233620.7583,103990.3274,75331.16471,1,5,17.31843112,38.04423155,547,False,experimento
+Variables externas (S09),Soles,ridge:E1,281735.275,233620.7583,112131.3878,75331.16471,1,5,20.59513763,48.8512599,547,False,experimento
+Variables externas (S09),Soles,ridge:E1_rezago,282121.7889,233620.7583,108973.1778,75331.16471,1,5,20.76058264,44.65882511,547,False,experimento
+Variables externas (S09),Soles,ridge:E2,281786.5548,233620.7583,111685.1812,75331.16471,1,5,20.61708767,48.25893318,547,False,repetido
+Variables externas (S09),Soles,ridge:E2_rezago,273056.152,233620.7583,109970.8294,75331.16471,1,5,16.88008979,45.98317952,547,False,experimento
+Variables externas (S09),Soles,ridge:E3,274182.3742,233620.7583,104000.5765,75331.16471,1,5,17.3621626,38.05783684,547,False,experimento
+Variables externas (S09),Soles,ridge:E3_rezago,282484.7926,233620.7583,107132.4306,75331.16471,1,5,20.91596428,42.21528505,547,False,experimento
+Variables externas (S09),Soles,ridge:E4,281786.5548,233620.7583,111685.1812,75331.16471,1,5,20.61708767,48.25893318,547,False,repetido
+Población de ajuste (S09),Dólares,conservadora|boosting:E0,235103.622,188714.0339,123821.281,85587.74901,1,5,24.58194925,44.6717345,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|boosting:E1,232897.1483,188714.0339,122609.8729,85587.74901,1,5,23.41273379,43.2563356,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|boosting:E2,233766.9244,188714.0339,122354.7335,85587.74901,1,5,23.87363011,42.95823287,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|boosting:E3,235129.0782,188714.0339,124126.6077,85587.74901,1,5,24.59543856,45.02847565,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|media_historica,288683.1882,188714.0339,151370.9003,85587.74901,1,5,52.97388444,76.86047597,119,False,referencia
+Población de ajuste (S09),Dólares,conservadora|persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Población de ajuste (S09),Dólares,conservadora|ridge:E0,246789.5477,188714.0339,129346.4402,85587.74901,1,5,30.77434814,51.12728362,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|ridge:E1,248811.9807,188714.0339,130593.0522,85587.74901,1,5,31.84604002,52.58381455,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|ridge:E2,247932.4411,188714.0339,128649.5402,85587.74901,1,5,31.37996994,50.31303162,119,False,experimento
+Población de ajuste (S09),Dólares,conservadora|ridge:E3,246376.0255,188714.0339,127975.6995,85587.74901,1,5,30.55522176,49.5257218,119,False,experimento
+Población de ajuste (S09),Dólares,no_financiera|boosting:E0,230788.0167,188714.0339,119510.3334,85587.74901,1,5,22.29510009,39.63485994,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|boosting:E0T,236362.9863,188714.0339,114075.1625,85587.74901,1,5,25.24928927,33.28445236,119,False,experimento
+Población de ajuste (S09),Dólares,no_financiera|boosting:E1,232885.0311,188714.0339,123439.0808,85587.74901,1,5,23.40631282,44.22517508,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|boosting:E2,234080.6985,188714.0339,122406.1979,85587.74901,1,5,24.03989973,43.01836338,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|boosting:E2T,234419.4906,188714.0339,112967.1747,85587.74901,1,5,24.21942643,31.9898888,119,False,experimento
+Población de ajuste (S09),Dólares,no_financiera|boosting:E3,234769.9848,188714.0339,123546.6353,85587.74901,1,5,24.40515413,44.35084084,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|media_historica,288695.5003,188714.0339,151261.3669,85587.74901,1,5,52.98040863,76.73249812,119,False,referencia
+Población de ajuste (S09),Dólares,no_financiera|persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Población de ajuste (S09),Dólares,no_financiera|ridge:E0,246747.8957,188714.0339,129252.5696,85587.74901,1,5,30.75227663,51.01760603,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|ridge:E0T,246320.044,188714.0339,126770.627,85587.74901,1,5,30.52555701,48.11772537,119,False,experimento
+Población de ajuste (S09),Dólares,no_financiera|ridge:E1,248767.7304,188714.0339,130536.1601,85587.74901,1,5,31.82259168,52.51734225,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|ridge:E2,247884.6044,188714.0339,128570.1454,85587.74901,1,5,31.35462116,50.22026734,119,False,repetido
+Población de ajuste (S09),Dólares,no_financiera|ridge:E2T,247506.9621,188714.0339,126785.9663,85587.74901,1,5,31.15450769,48.13564763,119,False,experimento
+Población de ajuste (S09),Dólares,no_financiera|ridge:E3,246334.9567,188714.0339,127894.1694,85587.74901,1,5,30.53345929,49.43046271,119,False,repetido
+Población de ajuste (S09),Soles,conservadora|boosting:E0,266813.8212,242175.4401,88841.32966,76047.62712,1,5,10.17377363,16.82327645,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|boosting:E1,266701.404,242175.4401,88557.00535,76047.62712,1,5,10.12735389,16.44939981,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|boosting:E2,266742.2902,242175.4401,88246.57536,76047.62712,1,5,10.1442368,16.04119512,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|boosting:E3,266745.8738,242175.4401,88339.34292,76047.62712,1,5,10.14571653,16.16318124,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|media_historica,304179.0971,242175.4401,107671.7262,76047.62712,1,5,25.60278487,41.5845968,501,False,referencia
+Población de ajuste (S09),Soles,conservadora|persistencia,244183.3804,242175.4401,78298.49511,76047.62712,1,5,0.8291263128,2.959813582,501,False,referencia
+Población de ajuste (S09),Soles,conservadora|ridge:E0,295797.8812,242175.4401,101369.2066,76047.62712,1,5,22.14198145,33.29700139,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|ridge:E1,295673.8829,242175.4401,101541.1025,76047.62712,1,5,22.09077963,33.52303864,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|ridge:E2,295667.8588,242175.4401,101499.4824,76047.62712,1,5,22.08829215,33.46830962,501,False,experimento
+Población de ajuste (S09),Soles,conservadora|ridge:E3,295803.0272,242175.4401,101295.9713,76047.62712,1,5,22.14410638,33.20069959,501,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E0,262279.3467,233620.7583,88645.20471,75331.16471,1,5,12.26714124,17.67401321,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E0T,265950.9171,233620.7583,90191.93475,75331.16471,1,5,13.83873552,19.72725378,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E1,262544.1679,233620.7583,88674.32799,75331.16471,1,5,12.38049641,17.71267354,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E2,262519.7146,233620.7583,88394.2651,75331.16471,1,5,12.37002933,17.34089794,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E2T,265569.1019,233620.7583,90333.64521,75331.16471,1,5,13.67530174,19.91537042,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|boosting:E3,262106.9137,233620.7583,88349.03285,75331.16471,1,5,12.19333232,17.2808534,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|media_historica,295516.0187,233620.7583,108587.3006,75331.16471,1,5,26.49390442,44.14658403,547,False,referencia
+Población de ajuste (S09),Soles,no_financiera|persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Población de ajuste (S09),Soles,no_financiera|ridge:E0,290739.6992,233620.7583,105612.995,75331.16471,1,5,24.44942879,40.19827701,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|ridge:E0T,291239.4965,233620.7583,103303.2315,75331.16471,1,5,24.66336409,37.13213101,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|ridge:E1,290695.4646,233620.7583,105674.4407,75331.16471,1,5,24.43049442,40.27984449,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|ridge:E2,290704.6006,233620.7583,105648.4321,75331.16471,1,5,24.43440505,40.24531876,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|ridge:E2T,291201.6812,233620.7583,103361.0823,75331.16471,1,5,24.64717746,37.20892637,547,False,experimento
+Población de ajuste (S09),Soles,no_financiera|ridge:E3,290748.928,233620.7583,105586.5688,75331.16471,1,5,24.45337911,40.16319695,547,False,experimento
+Formulación del objetivo (S09),Dólares,directa|boosting:E0,230788.0167,188714.0339,119510.3334,85587.74901,1,5,22.29510009,39.63485994,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|boosting:E1,232885.0311,188714.0339,123439.0808,85587.74901,1,5,23.40631282,44.22517508,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|boosting:E2,234080.6985,188714.0339,122406.1979,85587.74901,1,5,24.03989973,43.01836338,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|boosting:E3,234769.9848,188714.0339,123546.6353,85587.74901,1,5,24.40515413,44.35084084,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|boosting_abs:E0,226940.2902,188714.0339,104824.1729,85587.74901,1,5,20.25618101,22.47567452,119,False,experimento
+Formulación del objetivo (S09),Dólares,directa|boosting_abs:E1,226865.2289,188714.0339,106242.9857,85587.74901,1,5,20.21640581,24.1334034,119,False,experimento
+Formulación del objetivo (S09),Dólares,directa|boosting_abs:E2,225766.8961,188714.0339,105404.5539,85587.74901,1,5,19.63439677,23.15378678,119,False,experimento
+Formulación del objetivo (S09),Dólares,directa|boosting_abs:E3,225805.8258,188714.0339,104251.273,85587.74901,1,5,19.65502568,21.80630311,119,False,experimento
+Formulación del objetivo (S09),Dólares,directa|ridge:E0,246747.8957,188714.0339,129252.5696,85587.74901,1,5,30.75227663,51.01760603,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|ridge:E1,248767.7304,188714.0339,130536.1601,85587.74901,1,5,31.82259168,52.51734225,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|ridge:E2,247884.6044,188714.0339,128570.1454,85587.74901,1,5,31.35462116,50.22026734,119,False,repetido
+Formulación del objetivo (S09),Dólares,directa|ridge:E3,246334.9567,188714.0339,127894.1694,85587.74901,1,5,30.53345929,49.43046271,119,False,repetido
+Formulación del objetivo (S09),Dólares,media_historica,288695.5003,188714.0339,151261.3669,85587.74901,1,5,52.98040863,76.73249812,119,False,referencia
+Formulación del objetivo (S09),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Formulación del objetivo (S09),Dólares,persistencia|boosting:E0,203216.9737,188714.0339,108661.1011,85587.74901,2,5,7.685141106,26.95870885,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting:E1,204754.9578,188714.0339,108198.465,85587.74901,2,5,8.500122385,26.41816882,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting:E2,203801.218,188714.0339,109652.5849,85587.74901,2,5,7.994733476,28.1171501,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting:E3,202596.5682,188714.0339,109738.4792,85587.74901,2,5,7.356386788,28.21750828,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting_abs:E0,191344.2226,188714.0339,87995.99807,85587.74901,1,5,1.393743037,2.813777786,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting_abs:E1,188714.0339,188714.0339,85587.74901,85587.74901,0,5,0,0,119,False,igual a E1
+Formulación del objetivo (S09),Dólares,persistencia|boosting_abs:E2,189669.3877,188714.0339,86386.07026,85587.74901,2,5,0.5062441581,0.9327517842,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|boosting_abs:E3,190037.7479,188714.0339,87490.4723,85587.74901,0,5,0.7014390467,2.223125754,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|ridge:E0,201061.2911,188714.0339,96074.18898,85587.74901,2,5,6.542839907,12.25226752,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|ridge:E1,201244.4725,188714.0339,97750.66865,85587.74901,2,5,6.639908188,14.21105215,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|ridge:E2,201569.0275,188714.0339,98342.40638,85587.74901,2,5,6.811890598,14.9024335,119,False,experimento
+Formulación del objetivo (S09),Dólares,persistencia|ridge:E3,201445.6323,188714.0339,96049.39303,85587.74901,2,5,6.746503206,12.22329614,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting:E0,200486.2109,188714.0339,93350.85027,85587.74901,1,5,6.238103604,9.070341667,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting:E1,171286.3339,188714.0339,87015.21974,85587.74901,2,5,-9.234978273,1.667844694,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting:E2,172785.7149,188714.0339,87155.16601,85587.74901,2,5,-8.440452862,1.831356728,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting:E3,194614.3502,188714.0339,90926.17728,85587.74901,2,5,3.126591118,6.237374312,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting_abs:E0,185287.9945,188714.0339,91347.98245,85587.74901,2,5,-1.81546615,6.730207901,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting_abs:E1,181372.931,188714.0339,89670.03491,85587.74901,1,5,-3.890067309,4.769708222,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting_abs:E2,184280.8225,188714.0339,89181.09496,85587.74901,1,5,-2.349168947,4.198434934,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|boosting_abs:E3,190529.5016,188714.0339,93141.07802,85587.74901,1,5,0.9620204757,8.825245555,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|ridge:E0,262067.5775,188714.0339,115591.5538,85587.74901,0,5,38.87021123,35.05619107,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|ridge:E1,259267.1728,188714.0339,120048.5563,85587.74901,0,5,37.38627031,40.26371492,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|ridge:E2,253377.9511,188714.0339,117998.6559,85587.74901,0,5,34.26555821,37.86862873,119,False,experimento
+Formulación del objetivo (S09),Dólares,relativa|ridge:E3,244307.3354,188714.0339,109407.8923,85587.74901,0,5,29.45901813,27.83125338,119,False,experimento
+Formulación del objetivo (S09),Soles,directa|boosting:E0,262279.3467,233620.7583,88645.20471,75331.16471,1,5,12.26714124,17.67401321,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|boosting:E1,262544.1679,233620.7583,88674.32799,75331.16471,1,5,12.38049641,17.71267354,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|boosting:E2,262519.7146,233620.7583,88394.2651,75331.16471,1,5,12.37002933,17.34089794,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|boosting:E3,262106.9137,233620.7583,88349.03285,75331.16471,1,5,12.19333232,17.2808534,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|boosting_abs:E0,253860.5188,233620.7583,78763.91431,75331.16471,1,5,8.663511169,4.556878434,547,False,experimento
+Formulación del objetivo (S09),Soles,directa|boosting_abs:E1,255665.5625,233620.7583,79769.20005,75331.16471,1,5,9.436149589,5.891366951,547,False,experimento
+Formulación del objetivo (S09),Soles,directa|boosting_abs:E2,253277.4181,233620.7583,78830.17567,75331.16471,1,5,8.413918325,4.644838523,547,False,experimento
+Formulación del objetivo (S09),Soles,directa|boosting_abs:E3,257371.4961,233620.7583,79941.20354,75331.16471,1,5,10.16636451,6.119696737,547,False,experimento
+Formulación del objetivo (S09),Soles,directa|ridge:E0,290739.6992,233620.7583,105612.995,75331.16471,1,5,24.44942879,40.19827701,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|ridge:E1,290695.4646,233620.7583,105674.4407,75331.16471,1,5,24.43049442,40.27984449,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|ridge:E2,290704.6006,233620.7583,105648.4321,75331.16471,1,5,24.43440505,40.24531876,547,False,repetido
+Formulación del objetivo (S09),Soles,directa|ridge:E3,290748.928,233620.7583,105586.5688,75331.16471,1,5,24.45337911,40.16319695,547,False,repetido
+Formulación del objetivo (S09),Soles,media_historica,295516.0187,233620.7583,108587.3006,75331.16471,1,5,26.49390442,44.14658403,547,False,referencia
+Formulación del objetivo (S09),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Formulación del objetivo (S09),Soles,persistencia|boosting:E0,249268.9921,233620.7583,87698.71876,75331.16471,0,5,6.698135027,16.41757976,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|boosting:E1,249268.9921,233620.7583,87698.71876,75331.16471,0,5,6.698135027,16.41757976,547,False,repetido
+Formulación del objetivo (S09),Soles,persistencia|boosting:E2,249372.3402,233620.7583,87730.8846,75331.16471,0,5,6.742372577,16.460279,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|boosting:E3,249372.3402,233620.7583,87730.8846,75331.16471,0,5,6.742372577,16.460279,547,False,repetido
+Formulación del objetivo (S09),Soles,persistencia|boosting_abs:E0,235340.1796,233620.7583,75841.40455,75331.16471,1,5,0.735988256,0.6773290197,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|boosting_abs:E1,233620.7583,233620.7583,75331.16471,75331.16471,0,5,0,0,547,False,igual a E1
+Formulación del objetivo (S09),Soles,persistencia|boosting_abs:E2,234267.0458,233620.7583,75829.1222,75331.16471,1,5,0.276639583,0.6610245445,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|boosting_abs:E3,234934.1105,233620.7583,75741.17081,75331.16471,1,5,0.5621727579,0.5442715476,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|ridge:E0,442820.6297,233620.7583,100175.9569,75331.16471,0,5,89.54678214,32.98076206,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|ridge:E1,441640.3962,233620.7583,100112.41,75331.16471,0,5,89.04159008,32.89640529,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|ridge:E2,441105.7655,233620.7583,100134.5178,75331.16471,0,5,88.81274452,32.92575284,547,False,experimento
+Formulación del objetivo (S09),Soles,persistencia|ridge:E3,441939.4507,233620.7583,100148.8966,75331.16471,0,5,89.16959862,32.9448403,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting:E0,1981233.268,233620.7583,363935.1091,75331.16471,0,5,748.0553194,383.1136097,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting:E1,5985989.986,233620.7583,1905180.112,75331.16471,0,5,2462.268024,2429.072953,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting:E2,6005188.883,233620.7583,1906689.7,75331.16471,0,5,2470.485999,2431.076889,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting:E3,2152931.084,233620.7583,368105.4917,75331.16471,0,5,821.5495658,388.6496753,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting_abs:E0,247383.2476,233620.7583,77837.31467,75331.16471,1,5,5.890953106,3.3268435,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting_abs:E1,238167.6875,233620.7583,76560.30148,75331.16471,3,5,1.946286481,1.631644457,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting_abs:E2,244877.5546,233620.7583,78408.69505,75331.16471,2,5,4.818405862,4.085334871,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|boosting_abs:E3,246143.1197,233620.7583,76998.37781,75331.16471,1,5,5.360123594,2.213178446,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|ridge:E0,5559852.448,233620.7583,754066.8143,75331.16471,0,5,2279.862341,901.0024632,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|ridge:E1,5459514.294,233620.7583,746037.2793,75331.16471,0,5,2236.913181,890.3434815,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|ridge:E2,5405854.842,233620.7583,741181.8607,75331.16471,0,5,2213.944566,883.8980501,547,False,experimento
+Formulación del objetivo (S09),Soles,relativa|ridge:E3,5495351.628,233620.7583,748276.3592,75331.16471,0,5,2252.253143,893.3157971,547,False,experimento
+Ingeniería de variables (B),Dólares,B1_componentes,191499.6232,188714.0339,87200.402,85587.74901,2,5,1.47609013,1.884210085,119,False,experimento
+Ingeniería de variables (B),Dólares,B2_contables,189291.6994,188714.0339,86810.13771,85587.74901,2,5,0.3061062488,1.428228595,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_boosting_abs_asinh,188714.0339,188714.0339,85587.74901,85587.74901,0,5,1.252553616e-10,9.727774142e-11,119,False,igual a E1
+Ingeniería de variables (B),Dólares,B3_boosting_abs_p01_p99,189234.9418,188714.0339,85799.87587,85587.74901,0,5,0.2760302615,0.2478472304,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_boosting_abs_p01_p99_asinh,189234.9418,188714.0339,85799.87587,85587.74901,0,5,0.2760302615,0.2478472304,119,False,repetido
+Ingeniería de variables (B),Dólares,B3_boosting_abs_p02_p98,189690.4101,188714.0339,86103.13564,85587.74901,1,5,0.5173839611,0.6021733756,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_boosting_abs_p02_p98_asinh,189690.4101,188714.0339,86103.13564,85587.74901,1,5,0.5173839611,0.6021733756,119,False,repetido
+Ingeniería de variables (B),Dólares,B3_ridge_asinh,179971.686,188714.0339,96327.15664,85587.74901,3,5,-4.632590241,12.5478328,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_ridge_p01_p99,201571.1896,188714.0339,97649.21227,85587.74901,2,5,6.813036317,14.09251137,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_ridge_p01_p99_asinh,179700.4186,188714.0339,96174.4897,85587.74901,3,5,-4.77633545,12.36945803,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_ridge_p02_p98,201605.7752,188714.0339,97793.11635,85587.74901,2,5,6.83136329,14.26064768,119,False,experimento
+Ingeniería de variables (B),Dólares,B3_ridge_p02_p98_asinh,180148.6184,188714.0339,96757.58535,85587.74901,3,5,-4.538833393,13.05074204,119,False,experimento
+Ingeniería de variables (B),Dólares,B4_E2,189765.8209,188714.0339,86180.45993,85587.74901,2,5,0.5573443001,0.6925184168,119,False,experimento
+Ingeniería de variables (B),Dólares,B4_boosting_abs_compacto,188539.3541,188714.0339,86384.71485,85587.74901,3,5,-0.09256324589,0.9311681335,119,False,experimento
+Ingeniería de variables (B),Dólares,B4_ridge_PCA,204509.4306,188714.0339,99232.13203,85587.74901,2,5,8.370016993,15.94198139,119,False,experimento
+Ingeniería de variables (B),Dólares,B4_ridge_compacto,173610.3752,188714.0339,86454.81364,85587.74901,2,5,-8.003463472,1.013070965,119,False,experimento
+Ingeniería de variables (B),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Ingeniería de variables (B),Dólares,persistencia|boosting_abs:E1,188714.0339,188714.0339,85587.74901,85587.74901,0,5,1.252553616e-10,9.727774142e-11,119,False,igual a E1
+Ingeniería de variables (B),Dólares,persistencia|ridge:E1,201244.4725,188714.0339,97750.66865,85587.74901,2,5,6.639908187,14.21105215,119,False,repetido
+Ingeniería de variables (B),Soles,B1_componentes,233811.7755,233620.7583,75863.46115,75331.16471,2,5,0.08176378609,0.7066085399,547,False,experimento
+Ingeniería de variables (B),Soles,B2_contables,235759.4193,233620.7583,74890.00088,75331.16471,2,5,0.9154413562,-0.585632565,547,False,experimento
+Ingeniería de variables (B),Soles,B3_boosting_abs_asinh,233620.7583,233620.7583,75331.16471,75331.16471,0,5,-2.428057755e-11,-1.17461596e-11,547,False,igual a E1
+Ingeniería de variables (B),Soles,B3_boosting_abs_p01_p99,233578.9817,233620.7583,75339.53368,75331.16471,2,5,-0.01788223286,0.0111095762,547,False,experimento
+Ingeniería de variables (B),Soles,B3_boosting_abs_p01_p99_asinh,233578.9817,233620.7583,75339.53368,75331.16471,2,5,-0.01788223286,0.0111095762,547,False,repetido
+Ingeniería de variables (B),Soles,B3_boosting_abs_p02_p98,232917.1645,233620.7583,75182.63546,75331.16471,4,5,-0.3011691814,-0.1971683977,547,False,experimento
+Ingeniería de variables (B),Soles,B3_boosting_abs_p02_p98_asinh,232917.1645,233620.7583,75182.63546,75331.16471,4,5,-0.3011691814,-0.1971683977,547,False,repetido
+Ingeniería de variables (B),Soles,B3_ridge_asinh,441444.2578,233620.7583,100269.8,75331.16471,0,5,88.95763417,33.10533612,547,False,experimento
+Ingeniería de variables (B),Soles,B3_ridge_p01_p99,236182.1514,233620.7583,78773.65814,75331.16471,1,5,1.096389364,4.569813094,547,False,experimento
+Ingeniería de variables (B),Soles,B3_ridge_p01_p99_asinh,236232.0934,233620.7583,78872.02474,75331.16471,1,5,1.117766733,4.700391986,547,False,experimento
+Ingeniería de variables (B),Soles,B3_ridge_p02_p98,236110.9507,233620.7583,78454.07815,75331.16471,1,5,1.065912301,4.145579655,547,False,experimento
+Ingeniería de variables (B),Soles,B3_ridge_p02_p98_asinh,236154.772,233620.7583,78545.2938,75331.16471,1,5,1.084669759,4.266665857,547,False,experimento
+Ingeniería de variables (B),Soles,B4_E2,233508.9239,233620.7583,75508.11787,75331.16471,3,5,-0.0478700624,0.2349003421,547,False,experimento
+Ingeniería de variables (B),Soles,B4_boosting_abs_compacto,236620.2087,233620.7583,75610.89807,75331.16471,2,5,1.283897202,0.3713381534,547,False,experimento
+Ingeniería de variables (B),Soles,B4_ridge_PCA,439886.8124,233620.7583,99846.82849,75331.16471,0,5,88.29097878,32.54385336,547,False,experimento
+Ingeniería de variables (B),Soles,B4_ridge_compacto,423491.3062,233620.7583,98233.95245,75331.16471,0,5,81.27297821,30.40280584,547,False,experimento
+Ingeniería de variables (B),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Ingeniería de variables (B),Soles,persistencia|boosting_abs:E1,233620.7583,233620.7583,75331.16471,75331.16471,0,5,-2.428057755e-11,-1.17461596e-11,547,False,igual a E1
+Ingeniería de variables (B),Soles,persistencia|ridge:E1,441640.3962,233620.7583,100112.41,75331.16471,0,5,89.04159008,32.89640529,547,False,repetido
+Hiperparámetros (C),Dólares,elastic_net_ampliado,188829.8189,188714.0339,88940.36681,85587.74901,2,5,0.06135471264,3.917170205,119,False,experimento
+Hiperparámetros (C),Dólares,elastic_net_original,188829.8189,188714.0339,88940.36681,85587.74901,2,5,0.06135471264,3.917170205,119,False,repetido
+Hiperparámetros (C),Dólares,huber,211012.0584,188714.0339,103188.6277,85587.74901,2,5,11.81577436,20.56471733,119,False,experimento
+Hiperparámetros (C),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Hiperparámetros (C),Dólares,persistencia|boosting_abs:E1,188714.0339,188714.0339,85587.74901,85587.74901,0,5,1.252553616e-10,9.727774142e-11,119,False,igual a E1
+Hiperparámetros (C),Dólares,persistencia|ridge:E1,201244.4725,188714.0339,97750.66865,85587.74901,2,5,6.639908187,14.21105215,119,False,repetido
+Hiperparámetros (C),Dólares,random_compuesto_5semillas,191253.3157,188714.0339,86870.70594,85587.74901,1,5,1.345571227,1.498996001,119,False,experimento
+Hiperparámetros (C),Dólares,random_compuesto_s11,191206.1747,188714.0339,87440.77937,85587.74901,1,5,1.320591139,2.165064957,119,False,experimento
+Hiperparámetros (C),Dólares,random_compuesto_s23,190685.7551,188714.0339,86886.40737,85587.74901,1,5,1.044819571,1.517341424,119,False,experimento
+Hiperparámetros (C),Dólares,random_compuesto_s37,190861.1291,188714.0339,86066.0412,85587.74901,1,5,1.137750675,0.5588325394,119,False,experimento
+Hiperparámetros (C),Dólares,random_compuesto_s53,189768.7615,188714.0339,86321.39827,85587.74901,1,5,0.5589025516,0.8571895812,119,False,experimento
+Hiperparámetros (C),Dólares,random_compuesto_s71,188592.2703,188714.0339,85890.8573,85587.74901,3,5,-0.06452285311,0.3541491606,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_5semillas,190820.2345,188714.0339,86921.64949,85587.74901,1,5,1.116080536,1.558518012,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_s11,191005.432,188714.0339,86797.15168,85587.74901,1,5,1.214217098,1.413055828,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_s23,191137.0341,188714.0339,86991.87763,85587.74901,1,5,1.283953329,1.64057198,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_s37,191338.8186,188714.0339,87179.2222,85587.74901,1,5,1.39087944,1.859463784,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_s53,190712.2608,188714.0339,87196.15002,85587.74901,0,5,1.058864988,1.879242099,119,False,experimento
+Hiperparámetros (C),Dólares,random_mae_s71,190760.3076,188714.0339,87490.64279,85587.74901,1,5,1.084325122,2.223324953,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_5semillas,188210.2789,188714.0339,87016.77549,85587.74901,2,5,-0.2669409707,1.669662428,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_s11,192997.7443,188714.0339,88076.91132,85587.74901,2,5,2.269947951,2.908316138,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_s23,189312.3567,188714.0339,86299.79226,85587.74901,2,5,0.3170526184,0.8319452993,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_s37,189037.3914,188714.0339,85735.83196,85587.74901,3,5,0.1713478738,0.173018864,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_s53,187732.9155,188714.0339,86242.72231,85587.74901,2,5,-0.5198969041,0.7652652583,119,False,experimento
+Hiperparámetros (C),Dólares,random_rmse_s71,188955.7632,188714.0339,86316.44088,85587.74901,4,5,0.1280929003,0.8513974076,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_5semillas,191590.7905,188714.0339,88867.61307,85587.74901,2,5,1.524399882,3.832165349,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_s11,189085.0736,188714.0339,87124.56161,85587.74901,2,5,0.1966147743,1.795598806,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_s23,190371.3147,188714.0339,87528.92871,85587.74901,1,5,0.8781968762,2.268057898,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_s37,193416.4437,188714.0339,89677.80127,85587.74901,1,5,2.49181774,4.778782378,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_s53,191602.6516,188714.0339,88106.27174,85587.74901,2,5,1.530685126,2.942620606,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_compuesto_s71,191003.9269,188714.0339,88627.02328,85587.74901,2,5,1.213419533,3.551062278,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_5semillas,190058.9508,188714.0339,86331.78222,85587.74901,2,5,0.7126745176,0.8693220947,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_s11,190768.078,188714.0339,87170.68378,85587.74901,1,5,1.088442639,1.849487566,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_s23,190118.5807,188714.0339,86788.05493,85587.74901,1,5,0.7442725529,1.402427266,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_s37,191063.7233,188714.0339,87542.66878,85587.74901,1,5,1.245105813,2.284111681,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_s53,190395.4316,188714.0339,86085.462,85587.74901,2,5,0.8909764859,0.5815236452,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_mae_s71,190203.898,188714.0339,86350.34047,85587.74901,1,5,0.7894823916,0.8910053966,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_5semillas,191025.9966,188714.0339,88126.54484,85587.74901,2,5,1.225114315,2.966307521,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_s11,189042.8268,188714.0339,87714.12383,85587.74901,2,5,0.1742280791,2.484438306,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_s23,187909.6921,188714.0339,86667.0888,85587.74901,2,5,-0.4262225623,1.261091466,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_s37,192040.3365,188714.0339,88901.54706,85587.74901,1,5,1.762615385,3.871813538,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_s53,193087.2381,188714.0339,88260.99357,85587.74901,0,5,2.317370931,3.12339627,119,False,experimento
+Hiperparámetros (C),Dólares,tpe_rmse_s71,192704.8351,188714.0339,88958.53681,85587.74901,3,5,2.114734691,3.938399881,119,False,experimento
+Hiperparámetros (C),Soles,elastic_net_ampliado,333833.171,233620.7583,89585.09801,75331.16471,0,5,42.89533751,18.9216951,547,False,experimento
+Hiperparámetros (C),Soles,elastic_net_original,333833.171,233620.7583,89585.09801,75331.16471,0,5,42.89533751,18.9216951,547,False,repetido
+Hiperparámetros (C),Soles,huber,381600.7958,233620.7583,93310.91069,75331.16471,0,5,63.34199006,23.86760652,547,False,experimento
+Hiperparámetros (C),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Hiperparámetros (C),Soles,persistencia|boosting_abs:E1,233620.7583,233620.7583,75331.16471,75331.16471,0,5,-2.428057755e-11,-1.17461596e-11,547,False,igual a E1
+Hiperparámetros (C),Soles,persistencia|ridge:E1,441640.3962,233620.7583,100112.41,75331.16471,0,5,89.04159008,32.89640529,547,False,repetido
+Hiperparámetros (C),Soles,random_compuesto_5semillas,235182.8301,233620.7583,76566.52538,75331.16471,1,5,0.6686357321,1.639906505,547,False,experimento
+Hiperparámetros (C),Soles,random_compuesto_s11,236402.7826,233620.7583,77390.51402,75331.16471,0,5,1.19082925,2.733728223,547,False,experimento
+Hiperparámetros (C),Soles,random_compuesto_s23,236334.131,233620.7583,76853.49273,75331.16471,1,5,1.161443337,2.020847578,547,False,experimento
+Hiperparámetros (C),Soles,random_compuesto_s37,235102.9426,233620.7583,76743.42002,75331.16471,1,5,0.6344403276,1.87472916,547,False,experimento
+Hiperparámetros (C),Soles,random_compuesto_s53,237322.9103,233620.7583,77144.89994,75331.16471,1,5,1.584684514,2.407682453,547,False,experimento
+Hiperparámetros (C),Soles,random_compuesto_s71,235121.8099,233620.7583,75858.04075,75331.16471,1,5,0.6425163653,0.6994131096,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_5semillas,236178.355,233620.7583,76435.06948,75331.16471,2,5,1.094764339,1.465402494,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_s11,234935.3514,233620.7583,75949.23196,75331.16471,2,5,0.5627039247,0.8204668722,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_s23,235389.9617,233620.7583,75765.71801,75331.16471,1,5,0.7572971674,0.5768572733,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_s37,235140.8388,233620.7583,76905.5654,75331.16471,2,5,0.6506615693,2.089972578,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_s53,237383.2816,233620.7583,76527.14477,75331.16471,1,5,1.610526107,1.587629852,547,False,experimento
+Hiperparámetros (C),Soles,random_mae_s71,235522.1312,233620.7583,76421.29618,75331.16471,2,5,0.8138715665,1.447118826,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_5semillas,236906.8702,233620.7583,77515.51797,75331.16471,0,5,1.406600996,2.899667446,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_s11,237872.0977,233620.7583,77679.96499,75331.16471,0,5,1.819760983,3.117966232,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_s23,235627.7977,233620.7583,75430.90771,75331.16471,1,5,0.8591014973,0.1324060201,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_s37,236210.2652,233620.7583,77142.51613,75331.16471,1,5,1.108423285,2.404518012,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_s53,238363.8968,233620.7583,77168.26037,75331.16471,0,5,2.03027272,2.438692753,547,False,experimento
+Hiperparámetros (C),Soles,random_rmse_s71,236886.5566,233620.7583,76964.29873,75331.16471,0,5,1.397905898,2.167939431,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_5semillas,234371.0084,233620.7583,77097.39195,75331.16471,2,5,0.3211401832,2.34461693,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_s11,237788.4899,233620.7583,76920.15609,75331.16471,0,5,1.78397314,2.109341316,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_s23,236462.9032,233620.7583,76712.11585,75331.16471,0,5,1.216563532,1.833173759,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_s37,235179.5101,233620.7583,77491.69762,75331.16471,2,5,0.6672146246,2.868046599,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_s53,234995.2836,233620.7583,76361.97159,75331.16471,1,5,0.5883575248,1.368367109,547,False,experimento
+Hiperparámetros (C),Soles,tpe_compuesto_s71,236901.5835,233620.7583,77202.70357,75331.16471,0,5,1.404338048,2.48441514,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_5semillas,232820.8106,233620.7583,76183.03978,75331.16471,3,5,-0.3424129301,1.13084017,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_s11,238187.9505,233620.7583,77775.91819,75331.16471,1,5,1.954959931,3.245341407,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_s23,235806.0116,233620.7583,76492.55931,75331.16471,1,5,0.9353849015,1.541718629,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_s37,234124.9136,233620.7583,76243.76895,75331.16471,2,5,0.2158007547,1.211456428,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_s53,236501.2715,233620.7583,76446.24604,75331.16471,1,5,1.232986828,1.480239068,547,False,experimento
+Hiperparámetros (C),Soles,tpe_mae_s71,235257.2702,233620.7583,76172.94779,75331.16471,1,5,0.7004993439,1.117443334,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_5semillas,235516.8968,233620.7583,76767.70999,75331.16471,0,5,0.8116310243,1.906973409,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_s11,238762.0812,233620.7583,77898.05416,75331.16471,0,5,2.200713233,3.407473466,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_s23,237416.8546,233620.7583,76926.23438,75331.16471,0,5,1.624896841,2.117410079,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_s37,236411.9614,233620.7583,77206.38564,75331.16471,0,5,1.194758182,2.489302984,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_s53,237351.424,233620.7583,76848.18051,75331.16471,0,5,1.596889645,2.013795757,547,False,experimento
+Hiperparámetros (C),Soles,tpe_rmse_s71,235175.2899,233620.7583,76908.73647,75331.16471,1,5,0.6654081909,2.094182092,547,False,experimento
+Calibración por moneda y sector (M3),Dólares,pool_moneda,186819.3234,188714.0339,85415.00219,85587.74901,4,5,-1.004011446,-0.2018359144,119,True,experimento
+Calibración por moneda y sector (M3),Dólares,pool_sector_moneda,187209.0818,188714.0339,86004.64203,85587.74901,4,5,-0.797477569,0.4870942685,119,False,experimento
+Calibración por moneda y sector (M3),Dólares,pool_sector_robusto,187173.3361,188714.0339,85828.40004,85587.74901,4,5,-0.8164193037,0.2811746264,119,False,experimento
+Calibración por moneda y sector (M3),Soles,pool_moneda,271097.4575,233620.7583,123401.9441,75331.16471,1,5,16.04168206,63.81260607,547,False,experimento
+Calibración por moneda y sector (M3),Soles,pool_sector_moneda,311152.5936,233620.7583,145039.6052,75331.16471,1,5,33.18704894,92.53599191,547,False,experimento
+Calibración por moneda y sector (M3),Soles,pool_sector_robusto,233360.1155,233620.7583,75695.47819,75331.16471,3,5,-0.1115666198,0.4836158892,547,False,experimento
+Ensambles (M4),Dólares,m4_anclado,194710.5773,188714.0339,87212.34719,85587.74901,1,5,3.177582118,1.898166742,119,False,experimento
+Ensambles (M4),Dólares,m4_convexo,204993.5981,188714.0339,92177.08704,85587.74901,1,5,8.62657844,7.698926668,119,False,experimento
+Ensambles (M4),Dólares,mezcla_fija_75_25,180570.222,188714.0339,83123.8776,85587.74901,2,5,-4.315424631,-2.878766455,119,False,experimento
+Ensambles (M4),Soles,m4_anclado,231011.8058,233620.7583,74183.93058,75331.16471,3,5,-1.116746867,-1.522921,547,False,experimento
+Ensambles (M4),Soles,m4_convexo,235520.1018,233620.7583,75757.72504,75331.16471,3,5,0.8130029056,0.5662468207,547,False,experimento
+Ensambles (M4),Soles,mezcla_fija_75_25,231011.8058,233620.7583,74183.93058,75331.16471,3,5,-1.116746867,-1.522921,547,False,repetido
+Modelo fundacional tabular (M5),Dólares,e1_tabicl_75_25,182529.2231,188714.0339,83456.00751,85587.74901,2,5,-3.277345443,-2.490708685,119,False,experimento
+Modelo fundacional tabular (M5),Dólares,tabicl_relativo,186554.6666,188714.0339,88894.02823,85587.74901,1,5,-1.14425372,3.863028603,119,False,experimento
+Modelo fundacional tabular (M5),Dólares,tabicl_residual,201607.1591,188714.0339,94499.1399,85587.74901,1,5,6.832096631,10.41199353,119,False,experimento
+Modelo fundacional tabular (M5),Soles,e1_tabicl_75_25,414762.891,233620.7583,153150.6824,75331.16471,1,5,77.5368311,103.3032186,547,False,experimento
+Modelo fundacional tabular (M5),Soles,tabicl_relativo,1388940.72,233620.7583,517928.7626,75331.16471,1,5,494.5279564,587.5358486,547,False,experimento
+Modelo fundacional tabular (M5),Soles,tabicl_residual,276749.6479,233620.7583,81288.8921,75331.16471,1,5,18.46106912,7.908715359,547,False,experimento
+Algoritmos alternativos (D),Dólares,D1_compuesto,189428.2133,188714.0339,86600.02041,85587.74901,3,5,0.3784452969,1.18272932,119,False,experimento
+Algoritmos alternativos (D),Dólares,D1_rmse,188501.3415,188714.0339,89590.9885,85587.74901,2,5,-0.1127062309,4.677351065,119,False,experimento
+Algoritmos alternativos (D),Dólares,D2_compuesto,187802.1944,188714.0339,88080.92036,85587.74901,1,5,-0.4831858466,2.913000267,119,False,experimento
+Algoritmos alternativos (D),Dólares,D2_rmse,193393.5417,188714.0339,89913.49487,85587.74901,1,5,2.479681909,5.054164774,119,False,experimento
+Algoritmos alternativos (D),Dólares,D3_E1_huber,200255.0083,188714.0339,94534.37229,85587.74901,1,5,6.115588795,10.45315876,119,False,experimento
+Algoritmos alternativos (D),Dólares,D3_E1_huber_acotado,189116.9965,188714.0339,86743.01895,85587.74901,1,5,0.2135308115,1.3498076,119,False,experimento
+Algoritmos alternativos (D),Dólares,D3_E1_huber_protegido,200240.4209,188714.0339,94383.25071,85587.74901,1,5,6.107858931,10.27658959,119,False,experimento
+Algoritmos alternativos (D),Dólares,D3_E1_otro_arbol,187880.0785,188714.0339,86151.3552,85587.74901,3,5,-0.4419148789,0.6585126952,119,False,experimento
+Algoritmos alternativos (D),Dólares,D3_alternativo_huber,201874.0173,188714.0339,94111.07475,85587.74901,1,5,6.973505418,9.958581507,119,False,experimento
+Algoritmos alternativos (D),Dólares,E1_calibrado_por_moneda,186819.3234,188714.0339,85415.00219,85587.74901,4,5,-1.004011446,-0.2018359144,119,True,repetido
+Algoritmos alternativos (D),Dólares,Huber_C3,211012.0584,188714.0339,103188.6277,85587.74901,2,5,11.81577436,20.56471733,119,False,repetido
+Algoritmos alternativos (D),Dólares,Huber_acotado,197028.8742,188714.0339,96999.61057,85587.74901,2,5,4.406052972,13.33352226,119,False,experimento
+Algoritmos alternativos (D),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Algoritmos alternativos (D),Dólares,persistencia|boosting_abs:E1,188714.0339,188714.0339,85587.74901,85587.74901,0,5,0,0,119,False,igual a E1
+Algoritmos alternativos (D),Dólares,persistencia|ridge:E1,201244.4725,188714.0339,97750.66865,85587.74901,2,5,6.639908188,14.21105215,119,False,repetido
+Algoritmos alternativos (D),Soles,D1_compuesto,236139.812,233620.7583,76600.79629,75331.16471,1,5,1.078266238,1.68540017,547,False,experimento
+Algoritmos alternativos (D),Soles,D1_rmse,236836.9873,233620.7583,76896.49613,75331.16471,0,5,1.376688039,2.077933382,547,False,experimento
+Algoritmos alternativos (D),Soles,D2_compuesto,236418.6595,233620.7583,77576.09842,75331.16471,0,5,1.197625259,2.980086286,547,False,experimento
+Algoritmos alternativos (D),Soles,D2_rmse,238903.1305,233620.7583,78511.35545,75331.16471,1,5,2.261088568,4.221613661,547,False,experimento
+Algoritmos alternativos (D),Soles,D3_E1_huber,379823.2635,233620.7583,91891.90884,75331.16471,0,5,62.58112777,21.98392152,547,False,experimento
+Algoritmos alternativos (D),Soles,D3_E1_huber_acotado,233897.1448,233620.7583,75571.05674,75331.16471,0,5,0.1183056475,0.3184499106,547,False,experimento
+Algoritmos alternativos (D),Soles,D3_E1_huber_protegido,379203.6426,233620.7583,91586.08139,75331.16471,0,5,62.31590267,21.57794419,547,False,experimento
+Algoritmos alternativos (D),Soles,D3_E1_otro_arbol,233895.3743,233620.7583,75595.95131,75331.16471,1,5,0.1175478041,0.3514967614,547,False,experimento
+Algoritmos alternativos (D),Soles,D3_alternativo_huber,380918.9764,233620.7583,92199.61937,75331.16471,0,5,63.05014127,22.39239859,547,False,experimento
+Algoritmos alternativos (D),Soles,E1_calibrado_por_moneda,233620.7583,233620.7583,75331.16471,75331.16471,0,5,0,0,547,False,igual a E1
+Algoritmos alternativos (D),Soles,Huber_C3,381600.7958,233620.7583,93310.91069,75331.16471,0,5,63.34199006,23.86760652,547,False,repetido
+Algoritmos alternativos (D),Soles,Huber_acotado,236793.1823,233620.7583,77971.73383,75331.16471,1,5,1.357937539,3.50528115,547,False,experimento
+Algoritmos alternativos (D),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Algoritmos alternativos (D),Soles,persistencia|boosting_abs:E1,233620.7583,233620.7583,75331.16471,75331.16471,0,5,0,0,547,False,igual a E1
+Algoritmos alternativos (D),Soles,persistencia|ridge:E1,441640.3962,233620.7583,100112.41,75331.16471,0,5,89.04159008,32.89640529,547,False,repetido
+Mineras y precios de metales (M6),Dólares,boosting_G0,188714.0339,188714.0339,85587.74901,85587.74901,0,5,0,0,119,False,igual a E1
+Mineras y precios de metales (M6),Dólares,boosting_G1,190639.2215,188714.0339,86651.64711,85587.74901,0,5,1.020161292,1.243049521,119,False,experimento
+Mineras y precios de metales (M6),Dólares,boosting_G1_oraculo,186390.8312,188714.0339,85256.91658,85587.74901,3,5,-1.231070451,-0.3865418028,119,False,experimento
+Mineras y precios de metales (M6),Dólares,boosting_S0,189891.6187,188714.0339,87895.6358,85587.74901,3,5,0.6240048589,2.696515357,119,False,experimento
+Mineras y precios de metales (M6),Dólares,boosting_S1,189650.6396,188714.0339,87555.06964,85587.74901,2,5,0.4963095054,2.298600748,119,False,experimento
+Mineras y precios de metales (M6),Dólares,boosting_S1_oraculo,185535.7311,188714.0339,84868.22511,85587.74901,3,5,-1.684189954,-0.8406856196,119,False,experimento
+Mineras y precios de metales (M6),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Mineras y precios de metales (M6),Dólares,ridge_G0,201244.4725,188714.0339,97750.66865,85587.74901,2,5,6.639908188,14.21105215,119,False,repetido
+Mineras y precios de metales (M6),Dólares,ridge_G1,206288.5955,188714.0339,99499.18492,85587.74901,2,5,9.312800556,16.25400373,119,False,experimento
+Mineras y precios de metales (M6),Dólares,ridge_G1_oraculo,208112.8,188714.0339,100135.1669,85587.74901,2,5,10.27945066,16.99707966,119,False,experimento
+Mineras y precios de metales (M6),Dólares,ridge_S0,197285.7972,188714.0339,93710.67078,85587.74901,2,5,4.542197034,9.490752905,119,False,experimento
+Mineras y precios de metales (M6),Dólares,ridge_S1,200792.9278,188714.0339,94729.45367,85587.74901,2,5,6.400633575,10.68109019,119,False,experimento
+Mineras y precios de metales (M6),Dólares,ridge_S1_oraculo,202971.5984,188714.0339,94946.26436,85587.74901,2,5,7.555116151,10.93440996,119,False,experimento
+Mineras y precios de metales (M6),Soles,boosting_G0,233620.7583,233620.7583,75331.16471,75331.16471,0,5,0,0,547,False,igual a E1
+Mineras y precios de metales (M6),Soles,boosting_G1,233425.5866,233620.7583,75580.04891,75331.16471,3,5,-0.08354209899,0.3303867717,547,False,experimento
+Mineras y precios de metales (M6),Soles,boosting_G1_oraculo,233064.1449,233620.7583,74893.10074,75331.16471,2,5,-0.2382550958,-0.5815175868,547,False,experimento
+Mineras y precios de metales (M6),Soles,boosting_S0,235084.8901,233620.7583,75713.97478,75331.16471,1,5,0.6267130843,0.5081695837,547,False,experimento
+Mineras y precios de metales (M6),Soles,boosting_S1,235165.9437,233620.7583,75979.87475,75331.16471,1,5,0.661407575,0.861144309,547,False,experimento
+Mineras y precios de metales (M6),Soles,boosting_S1_oraculo,233500.6149,233620.7583,75296.62534,75331.16471,3,5,-0.05142668507,-0.04585004087,547,False,experimento
+Mineras y precios de metales (M6),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Mineras y precios de metales (M6),Soles,ridge_G0,441640.3962,233620.7583,100112.41,75331.16471,0,5,89.04159008,32.89640529,547,False,repetido
+Mineras y precios de metales (M6),Soles,ridge_G1,443574.4111,233620.7583,100351.5732,75331.16471,0,5,89.86943384,33.21388774,547,False,experimento
+Mineras y precios de metales (M6),Soles,ridge_G1_oraculo,442500.6788,233620.7583,100245.5477,75331.16471,0,5,89.40982903,33.07314192,547,False,experimento
+Mineras y precios de metales (M6),Soles,ridge_S0,517253.7087,233620.7583,107064.5805,75331.16471,1,5,121.4074265,42.12521587,547,False,experimento
+Mineras y precios de metales (M6),Soles,ridge_S1,516497.6776,233620.7583,106976.6041,75331.16471,1,5,121.0838118,42.00842978,547,False,experimento
+Mineras y precios de metales (M6),Soles,ridge_S1_oraculo,516522.0126,233620.7583,106974.9348,75331.16471,1,5,121.0942283,42.00621381,547,False,experimento
+Redes LSTM y GRU (M7),Dólares,E1_GRU_75_25,190075.7651,188714.0339,86219.44968,85587.74901,2,5,0.7215844801,0.7380737102,119,False,experimento
+Redes LSTM y GRU (M7),Dólares,E1_LSTM_75_25,188547.7047,188714.0339,85677.17051,85587.74901,3,5,-0.0881382426,0.1044793323,119,False,experimento
+Redes LSTM y GRU (M7),Dólares,GRU,198224.464,188714.0339,92773.03249,85587.74901,2,5,5.039598721,8.395224283,119,False,experimento
+Redes LSTM y GRU (M7),Dólares,LSTM,195602.2961,188714.0339,91817.20314,85587.74901,1,5,3.650105939,7.278441375,119,False,experimento
+Redes LSTM y GRU (M7),Dólares,persistencia,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Redes LSTM y GRU (M7),Dólares,persistencia|boosting_abs:E1,188714.0339,188714.0339,85587.74901,85587.74901,0,5,0,0,119,False,igual a E1
+Redes LSTM y GRU (M7),Soles,E1_GRU_75_25,233135.7773,233620.7583,75318.16996,75331.16471,3,5,-0.2075932519,-0.01725016391,547,False,experimento
+Redes LSTM y GRU (M7),Soles,E1_LSTM_75_25,233593.4551,233620.7583,75130.61342,75331.16471,3,5,-0.01168696181,-0.2662261941,547,False,experimento
+Redes LSTM y GRU (M7),Soles,GRU,234589.7906,233620.7583,80183.74666,75331.16471,3,5,0.4147886124,6.441665907,547,False,experimento
+Redes LSTM y GRU (M7),Soles,LSTM,236173.9501,233620.7583,78645.06731,75331.16471,3,5,1.092878816,4.399112385,547,False,experimento
+Redes LSTM y GRU (M7),Soles,persistencia,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Redes LSTM y GRU (M7),Soles,persistencia|boosting_abs:E1,233620.7583,233620.7583,75331.16471,75331.16471,0,5,0,0,547,False,igual a E1
+Calidad de los datos (avance 05),Dólares,modelo_ampliado,199110.3042,188714.0339,91468.89488,85587.74901,0,5,5.509007481,6.87148096,119,False,experimento
+Calidad de los datos (avance 05),Dólares,modelo_recuperado,193890.0922,188714.0339,88041.31228,85587.74901,0,5,2.742805176,2.866722515,119,False,experimento
+Calidad de los datos (avance 05),Dólares,modelo_reoptimizado,198746.2521,188714.0339,92525.44112,85587.74901,0,5,5.316095437,8.105940626,119,False,experimento
+Calidad de los datos (avance 05),Dólares,persistencia_recuperada,192066.2797,188714.0339,89316.41238,85587.74901,0,5,1.776362735,4.356538659,119,False,referencia
+Calidad de los datos (avance 05),Soles,modelo_ampliado,236152.067,233620.7583,75710.44285,75331.16471,1,5,1.083511887,0.5034810458,547,False,experimento
+Calidad de los datos (avance 05),Soles,modelo_recuperado,236828.8779,233620.7583,76280.25805,75331.16471,1,5,1.373216856,1.259894678,547,False,experimento
+Calidad de los datos (avance 05),Soles,modelo_reoptimizado,235157.3399,233620.7583,76176.70539,75331.16471,2,5,0.6577247724,1.122431437,547,False,experimento
+Calidad de los datos (avance 05),Soles,persistencia_recuperada,236116.9125,233620.7583,77871.54484,75331.16471,1,5,1.068464242,3.372283084,547,False,referencia
+Datos mejorados y ensamble (avance 10),Dólares,anclado_documental,180071.9344,188714.0339,83474.99459,85587.74901,2,5,-4.579468394,-2.468524337,119,False,experimento
+Datos mejorados y ensamble (avance 10),Dólares,anclado_original,180570.222,188714.0339,83123.8776,85587.74901,2,5,-4.315424631,-2.878766455,119,False,repetido
+Datos mejorados y ensamble (avance 10),Dólares,ensamble_documental,207118.8245,188714.0339,96945.36195,85587.74901,1,5,9.752740775,13.27013863,119,False,experimento
+Datos mejorados y ensamble (avance 10),Dólares,ensamble_original,197195.6003,188714.0339,93586.02975,85587.74901,1,5,4.494401481,9.345123384,119,False,experimento
+Datos mejorados y ensamble (avance 10),Soles,anclado_documental,235585.0053,233620.7583,74910.53312,75331.16471,1,5,0.8407844728,-0.5583765956,547,False,experimento
+Datos mejorados y ensamble (avance 10),Soles,anclado_original,231011.8058,233620.7583,74183.93058,75331.16471,3,5,-1.116746867,-1.522921,547,False,repetido
+Datos mejorados y ensamble (avance 10),Soles,ensamble_documental,250032.4096,233620.7583,77673.75167,75331.16471,1,5,7.024911411,3.109718225,547,False,experimento
+Datos mejorados y ensamble (avance 10),Soles,ensamble_original,238528.5051,233620.7583,75985.94072,75331.16471,1,5,2.100732344,0.8691967177,547,False,experimento
