@@ -53,9 +53,13 @@ LIMA, PERÚ<br>
 
 ### 1.1 Identificación y descripción del problema de estudio
 
-**Relevancia del FCL.** El flujo de caja libre (FCL) mide el efectivo que una empresa genera después de financiar sus inversiones de capital. Es una variable central para valorar compañías, evaluar su capacidad de pago de deuda y definir su política de dividendos. Jensen (1986) mostró que el FCL excedente genera conflictos de agencia entre gerentes y accionistas. Por eso anticiparlo con precisión es útil para el accionista y el analista, que deben decidir qué empresas requieren una revisión más detallada de su generación futura de caja.
+**Contexto.** El flujo de caja libre (FCL) mide el efectivo que una empresa genera después de financiar sus inversiones de capital. Es una variable central para valorar compañías, evaluar su capacidad de pago de deuda y definir su política de dividendos, y Jensen (1986) mostró que su exceso genera conflictos de agencia entre gerentes y accionistas. Pronosticarlo con precisión es útil para el accionista y el analista, que deben decidir qué empresas requieren una revisión más detallada de su generación futura de caja.
 
-**Dificultad del pronóstico.** Predecir el FCL es difícil por cuatro razones:
+**Síntoma 1: la práctica descansa en herramientas simples.** En la práctica financiera predominan procedimientos sencillos. En una encuesta a 392 directores financieros, el 73,5 % declaró usar siempre o casi siempre el modelo de valoración de activos de capital (CAPM) para estimar el costo del patrimonio, el 74,9 % usaba el valor actual neto y solo el 13,7 % empleaba simulación o valor en riesgo (Graham & Harvey, 2001). Las hojas de cálculo, omnipresentes en las organizaciones (Caulkins et al., 2007), son el soporte de muchas decisiones críticas. En las hojas grandes aparecen errores en un pequeño porcentaje de las celdas, de modo que la pregunta no es si contienen errores sino cuántos, y su desarrollo suele ser informal (Panko, 1998). Las revisiones de la literatura coinciden en que estos errores son frecuentes y pueden llevar a malas decisiones con costos elevados (Powell et al., 2008). En entrevistas a 45 ejecutivos y analistas, casi todos dijeron que los errores son comunes, la mayoría conocía casos con pérdidas o malas decisiones y el control de calidad era en general informal (Caulkins et al., 2007).
+
+**Síntoma 2: los supuestos lineales tienen bajo desempeño empírico.** El CAPM es una relación lineal entre el rendimiento esperado y un único factor de riesgo. Sigue siendo muy usado, pero su desempeño empírico es tan pobre que invalida la forma en que se aplica (Fama & French, 2004), y sus supuestos se han criticado por no tener respaldo en el mercado real (Fernández, 2015). En el pronóstico de variables contables, los modelos lineales de utilidades más usados no funcionan fuera de muestra y rinden menos que los analistas (van Binsbergen et al., 2023). Por el contrario, los modelos flexibles mejoran el pronóstico: los árboles y las redes neuronales llegan a duplicar el desempeño de las estrategias basadas en regresión (Gu et al., 2020), y el aprendizaje automático supera a las regresiones y a los analistas al predecir los cambios y el nivel de las utilidades (Chen et al., 2022; Cao & You, 2024).
+
+**Causas.** La literatura atribuye la ventaja de los modelos flexibles a las interacciones no lineales entre predictores, que una regresión lineal no capta (Gu et al., 2020; Chen et al., 2022), y a su capacidad para identificar predictores relevantes en conjuntos amplios de datos (Cao & You, 2024). En el caso del FCL se suman cuatro dificultades propias del dato:
 
 1. **Baja frecuencia y series cortas.** Los datos fundamentales se publican una vez al año, por lo que las muestras son pequeñas frente a las series de precios de alta frecuencia que dominan la literatura (Evdokimov et al., 2023). En el panel del estudio, cada empresa tiene como máximo 21 ejercicios. En el piloto de redes recurrentes, las secuencias de entrenamiento tuvieron en promedio entre 3,0 y 3,4 de los 4 años posibles, por la frecuencia de huecos.
 2. **Heterogeneidad de monedas y sectores.** Las empresas reportan en soles o en dólares, y no es válido convertir una moneda en otra sin una regla acreditada. Además, los bancos, seguros, financieras y AFP tienen un FCL de naturaleza distinta a la de las empresas productivas. En la prueba del Sprint 06 en soles, las 82 observaciones bancarias concentraron el 95,3 % del error cuadrático.
@@ -97,9 +101,13 @@ LIMA, PERÚ<br>
 
 *Nota.* Elaboración propia a partir de los reportes de los Sprints 06, 08 y 09 y de los avances 04 y 11 de mejora del dataset.
 
-**Brecha de conocimiento.** La revisión de antecedentes muestra tres vacíos. Primero, la evidencia sobre predicción del FCL es escasa y se apoya en una empresa o en muestras reducidas (Evdokimov et al., 2023; Zhu et al., 2022). Segundo, los trabajos con modelos de ensamble y redes profundas reportan mejoras frente a métodos clásicos (Singh & Gupta, 2025; Yang, 2025), pero no siempre las contrastan con referencias ingenuas como la persistencia. Tercero, en la revisión realizada no se identificaron comparaciones sistemáticas con datos de la SMV que combinen auditoría de la calidad del dato, validación temporal sin fuga de información y reglas de decisión fijadas de antemano.
+**Pronóstico.** Si el pronóstico del FCL se mantiene en extrapolaciones lineales construidas en hojas de cálculo, sin contrastarlas con alternativas más flexibles ni con referencias simples, el analista no puede saber cuánto error comete ni si un método mejor estaba disponible. Los errores no detectados en las hojas pueden derivar en malas decisiones (Caulkins et al., 2007; Powell et al., 2008), y un modelo lineal que no capta las interacciones del dato desaprovecha información predictiva (Gu et al., 2020). Las consecuencias recaen en las decisiones de inversión, de financiamiento y de revisión de empresas que se apoyan en esos pronósticos.
 
-**Planteamiento.** El problema es, por tanto, establecer si la información financiera, macroeconómica y bursátil, procesada con aprendizaje automático, reduce el error de predicción del FCL de empresas peruanas frente a referencias simples. Los resultados exploratorios del propio proyecto refuerzan su relevancia: en dólares, repetir el FCL del año actual superó a los modelos con atributos, de modo que la ventaja del aprendizaje automático no puede darse por supuesta. Delimitar cuándo ayuda y cuándo no tiene valor científico, porque evita atribuir a un modelo complejo una mejora que no existe, y valor práctico para analistas e inversionistas que priorizan la revisión de empresas.
+**Evidencia en sentido contrario.** La superioridad de los modelos flexibles no es automática. Da et al. (2012) sostienen que la evidencia contra el CAPM basada en rendimientos de acciones no invalida su uso para estimar el costo de capital de proyectos. En el propio proyecto, el modelo lineal Ridge obtuvo un R² negativo en su primera evaluación (Sprint 06), pero en dólares la persistencia, que repite el FCL del año actual, superó tanto a Ridge como a boosting en el Sprint 08 (Cuadro 2). Por eso la ventaja del aprendizaje automático debe demostrarse frente a referencias simples y no darse por supuesta.
+
+**Brecha de conocimiento.** La revisión de antecedentes muestra tres vacíos. Primero, la evidencia de que los modelos flexibles superan a los lineales proviene sobre todo del pronóstico de utilidades y rendimientos bursátiles (Gu et al., 2020; van Binsbergen et al., 2023; Chen et al., 2022; Cao & You, 2024), mientras que la evidencia sobre el FCL es escasa y se apoya en una empresa o en muestras reducidas (Evdokimov et al., 2023; Zhu et al., 2022). Segundo, los trabajos con ensambles y redes profundas reportan mejoras frente a métodos clásicos (Singh & Gupta, 2025; Yang, 2025), pero no siempre las contrastan con referencias ingenuas como la persistencia. Tercero, en la revisión realizada no se identificaron comparaciones sistemáticas con datos de la SMV que combinen auditoría de la calidad del dato, validación temporal sin fuga de información y reglas de decisión fijadas de antemano.
+
+**Control al pronóstico y delimitación.** Esta investigación aborda el problema por el lado del flujo de caja: compara un modelo lineal regularizado (Ridge) con un modelo flexible (boosting de gradiente) y con dos referencias simples, la media histórica y la persistencia, para pronosticar el FCL preliminar del ejercicio siguiente, con validación temporal y por moneda. No estima la tasa de descuento ni contrasta el CAPM, que se mencionan solo como parte de la práctica que motiva el estudio. El problema es, por tanto, establecer si la información financiera, macroeconómica y bursátil, procesada con aprendizaje automático, reduce el error de predicción del FCL de empresas peruanas frente a referencias simples. Delimitar cuándo ayuda y cuándo no tiene valor científico, porque evita atribuir a un modelo complejo una mejora que no existe, y valor práctico para analistas e inversionistas que priorizan la revisión de empresas.
 
 #### 1.1.1 Formulación del problema general
 
@@ -578,9 +586,25 @@ Bergmeir, C., & Benítez, J. M. (2012). On the use of cross-validation for time 
 
 Bergstra, J., & Bengio, Y. (2012). Random search for hyper-parameter optimization. *Journal of Machine Learning Research, 13*, 281-305.
 
+Cao, K., & You, H. (2024). Fundamental analysis via machine learning. *Financial Analysts Journal, 80*(2), 74-98. https://doi.org/10.1080/0015198X.2024.2313692
+
+Caulkins, J. P., Morrison, E. L., & Weidemann, T. (2007). Spreadsheet errors and decision making: Evidence from field interviews. *Journal of Organizational and End User Computing, 19*(3), 1-23. https://doi.org/10.4018/joeuc.2007070101
+
+Chen, X., Cho, Y. H., Dou, Y., & Lev, B. (2022). Predicting future earnings changes using machine learning and detailed financial data. *Journal of Accounting Research, 60*(2), 467-515. https://doi.org/10.1111/1475-679X.12429
+
+Da, Z., Guo, R.-J., & Jagannathan, R. (2012). CAPM for estimating the cost of equity capital: Interpreting the empirical evidence. *Journal of Financial Economics, 103*(1), 204-220. https://doi.org/10.1016/j.jfineco.2011.08.011
+
 Evdokimov, I., Kampouridis, M., & Papastylianou, T. (2023). Application of machine learning algorithms to free cash flows growth rate estimation. *Procedia Computer Science, 222*, 529-538. https://doi.org/10.1016/j.procs.2023.08.191
 
+Fama, E. F., & French, K. R. (2004). The capital asset pricing model: Theory and evidence. *Journal of Economic Perspectives, 18*(3), 25-46. https://doi.org/10.1257/0895330042162430
+
+Fernández, P. (2015). CAPM: An absurd model. *Business Valuation Review, 34*(1), 4-23. https://doi.org/10.5791/0882-2875-34.1.4
+
 Friedman, J. H. (2001). Greedy function approximation: A gradient boosting machine. *The Annals of Statistics, 29*(5), 1189-1232.
+
+Graham, J. R., & Harvey, C. R. (2001). The theory and practice of corporate finance: Evidence from the field. *Journal of Financial Economics, 60*(2-3), 187-243. https://doi.org/10.1016/S0304-405X(01)00044-7
+
+Gu, S., Kelly, B., & Xiu, D. (2020). Empirical asset pricing via machine learning. *The Review of Financial Studies, 33*(5), 2223-2273. https://doi.org/10.1093/rfs/hhaa009
 
 Hoerl, A. E., & Kennard, R. W. (1970). Ridge regression: Biased estimation for nonorthogonal problems. *Technometrics, 12*(1), 55-67.
 
@@ -596,11 +620,17 @@ Mishra, M. K., & Pattnaik, S. (2026). Explainable deep sequential learning for s
 
 Özlem, Ş., & Tan, O. F. (2022). Predicting cash holdings using supervised machine learning algorithms. *Financial Innovation, 8*, Article 44. https://doi.org/10.1186/s40854-022-00351-8
 
+Panko, R. R. (1998). What we know about spreadsheet errors. *Journal of Organizational and End User Computing, 10*(2), 15-21. https://doi.org/10.4018/joeuc.1998040102
+
 Pedregosa, F., Varoquaux, G., Gramfort, A., Michel, V., Thirion, B., Grisel, O., Blondel, M., Prettenhofer, P., Weiss, R., Dubourg, V., Vanderplas, J., Passos, A., Cournapeau, D., Brucher, M., Perrot, M., & Duchesnay, É. (2011). Scikit-learn: Machine learning in Python. *Journal of Machine Learning Research, 12*, 2825-2830.
+
+Powell, S. G., Baker, K. R., & Lawson, B. (2008). A critical review of the literature on spreadsheet errors. *Decision Support Systems, 46*(1), 128-138. https://doi.org/10.1016/j.dss.2008.06.001
 
 Shawakha, M. J. (2025). Beyond the numbers: Machine learning forecasting of cash flows in emerging markets. *International Journal of Accounting and Economics Studies, 12*(2).
 
 Singh, V., & Gupta, P. (2025). AI-driven cash flow forecasting in ERP systems: Integrating economic indicators. *Journal of Information Systems Engineering and Management, 10*(42s).
+
+van Binsbergen, J. H., Han, X., & Lopez-Lira, A. (2023). Man versus machine learning: The term structure of earnings expectations and conditional biases. *The Review of Financial Studies, 36*(6), 2361-2396. https://doi.org/10.1093/rfs/hhac085
 
 Yang, A. (2025). Big data-driven corporate financial forecasting and decision support: A study of CNN-LSTM machine learning models. *Frontiers in Applied Mathematics and Statistics, 11*, Article 1566078. https://doi.org/10.3389/fams.2025.1566078
 
