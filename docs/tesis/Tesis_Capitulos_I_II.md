@@ -53,15 +53,53 @@ LIMA, PERÚ<br>
 
 ### 1.1 Identificación y descripción del problema de estudio
 
-El flujo de caja libre (FCL) mide el efectivo que una empresa genera después de financiar sus inversiones de capital. Es una variable central para valorar compañías, evaluar su capacidad de pago de deuda y definir su política de dividendos. Jensen (1986) mostró que el FCL excedente genera conflictos de agencia entre gerentes y accionistas, lo que vuelve relevante anticiparlo con precisión.
+**Relevancia del FCL.** El flujo de caja libre (FCL) mide el efectivo que una empresa genera después de financiar sus inversiones de capital. Es una variable central para valorar compañías, evaluar su capacidad de pago de deuda y definir su política de dividendos. Jensen (1986) mostró que el FCL excedente genera conflictos de agencia entre gerentes y accionistas. Por eso anticiparlo con precisión es útil para el accionista y el analista, que deben decidir qué empresas requieren una revisión más detallada de su generación futura de caja.
 
-Predecir el FCL es difícil. Los datos fundamentales se publican con baja frecuencia, por lo que las muestras son pequeñas frente a las series de precios de alta frecuencia que dominan la literatura (Evdokimov et al., 2023). En el Perú, además, el historial público es corto, las empresas reportan en soles y en dólares y los estados financieros pueden haber sido reexpresados. La unidad de análisis es la empresa-ejercicio con información financiera anual de la Superintendencia del Mercado de Valores (SMV), entre 2005 y 2025.
+**Dificultad del pronóstico.** Predecir el FCL es difícil por cuatro razones:
 
-El panel construido reúne 4.221 observaciones de 336 empresas. De ellas, 3.560 observaciones de 309 empresas son elegibles para predecir el FCL preliminar del ejercicio siguiente. La partición temporal asigna 2.869 observaciones al entrenamiento (años objetivo 2006-2021) y 691 a la prueba (2022-2025). Soles y dólares se modelan por separado.
+1. **Baja frecuencia y series cortas.** Los datos fundamentales se publican una vez al año, por lo que las muestras son pequeñas frente a las series de precios de alta frecuencia que dominan la literatura (Evdokimov et al., 2023). En el panel del estudio, cada empresa tiene como máximo 21 ejercicios. En el piloto de redes recurrentes, las secuencias de entrenamiento tuvieron en promedio entre 3,0 y 3,4 de los 4 años posibles, por la frecuencia de huecos.
+2. **Heterogeneidad de monedas y sectores.** Las empresas reportan en soles o en dólares, y no es válido convertir una moneda en otra sin una regla acreditada. Además, los bancos, seguros, financieras y AFP tienen un FCL de naturaleza distinta a la de las empresas productivas. En la prueba del Sprint 06 en soles, las 82 observaciones bancarias concentraron el 95,3 % del error cuadrático.
+3. **Calidad y trazabilidad del dato.** La escala monetaria por emisor (unidades o miles) no está acreditada. Tampoco existen fechas de publicación ni versiones históricas (vintages) para todo el panel, de modo que un valor archivado puede diferir del que estaba disponible al pronosticar. La auditoría del Sprint 08 registró 21 hallazgos de calidad y 12 atributos con posible fuga temporal.
+4. **Concentración del error.** Pocas empresas grandes explican casi todo el error cuadrático. En el experimento final del Sprint 09, tres empresas concentraron entre el 77 % y el 92 % del error en dólares y entre el 71 % y el 100 % en soles, según el procedimiento.
 
-La revisión de antecedentes permite identificar la brecha de conocimiento. Primero, la evidencia sobre predicción del FCL es escasa y se apoya en una empresa o en muestras reducidas (Evdokimov et al., 2023; Zhu et al., 2022). Segundo, los trabajos con modelos de ensamble y redes profundas reportan mejoras frente a métodos clásicos (Singh & Gupta, 2025; Yang, 2025), pero no siempre las contrastan con referencias ingenuas como la persistencia. Tercero, en la revisión realizada no se identificaron comparaciones sistemáticas con datos de la SMV que combinen auditoría de la calidad del dato, validación temporal sin fuga de información y reglas de decisión fijadas de antemano.
+**Unidad de análisis y panel.** La unidad de análisis es la empresa-ejercicio con información financiera anual de la Superintendencia del Mercado de Valores (SMV) entre 2005 y 2025. El Cuadro 1 resume las características del panel construido.
 
-El problema es, por tanto, establecer si la información financiera, macroeconómica y bursátil, procesada con aprendizaje automático, reduce el error de predicción del FCL de empresas peruanas frente a referencias simples. Los resultados exploratorios del propio proyecto refuerzan su relevancia: en dólares, repetir el FCL del año actual superó a los modelos con atributos, de modo que la ventaja del aprendizaje automático no puede darse por supuesta. Delimitar cuándo ayuda y cuándo no tiene valor científico y práctico para analistas e inversionistas.
+**Cuadro 1.** *Caracterización del panel empresa-ejercicio*
+
+| **Característica** | **Valor** | **Observación** |
+|----|----|----|
+| Observaciones y empresas | 4.221 filas de 336 empresas | Ejercicios 2005–2025; 68 columnas en el panel de entrenamiento |
+| Observaciones elegibles | 3.560 de 309 empresas | Tienen FCL observado en t+1 y la misma moneda en t y t+1 |
+| Entrenamiento (años objetivo 2006–2021) | 2.869: 2.516 en soles y 353 en dólares | 269 empresas en soles y 49 en dólares |
+| Prueba (años objetivo 2022–2025) | 691: 599 en soles y 92 en dólares | Ya consultada en el Sprint 06; no es confirmatoria |
+| Observaciones con los 22 predictores completos | 2.251 de 3.560 | Por eso no se eliminan filas con datos faltantes |
+| Datos faltantes | 7,2 % de las celdas del panel; 11,1 % de las celdas E2 en entrenamiento | Causas identificadas en la auditoría del Sprint 08 |
+| Cobertura del FCL preliminar | 92,35 % en el panel original y 94,46 % tras la mejora documental | Las filas sin FCL bajaron de 323 a 234 (Avance 05) |
+| Población no financiera evaluada (2017–2021) | 666 observaciones: 547 en soles y 119 en dólares | Excluye bancos, seguros, financieras y AFP |
+| Orígenes no financieros con año siguiente | 2.822: 2.361 en soles y 461 en dólares | Base de la verificación histórica al corte |
+
+*Nota.* Elaboración propia a partir de `docs/DATASETS_Y_TRAZABILIDAD.md`, `reports/resumen_feature_engineering.md` y los avances 05 y 11 de mejora del dataset del repositorio del proyecto.
+
+**Problemas identificados.** El Cuadro 2 reúne los problemas del dato y del pronóstico que el proyecto documentó y que justifican el diseño metodológico.
+
+**Cuadro 2.** *Problemas del dato y del pronóstico identificados en el proyecto*
+
+| **Problema** | **Evidencia** | **Consecuencia para el estudio** |
+|----|----|----|
+| Referencia ingenua difícil de superar | En dólares, la persistencia (RMSE 192.066) superó a Ridge (247.885) y a boosting (234.081) en el Sprint 08 | Toda mejora debe medirse frente a la persistencia y la media histórica |
+| Sector financiero heterogéneo | En el Sprint 06, 82 filas bancarias concentraron el 95,3 % del error cuadrático de prueba en soles | Las etapas finales usan la población no financiera |
+| Escala monetaria no acreditada | Casos sospechosos sin conciliar, como CD0009 2016 y FOSSAL 2017 | Se modela en la unidad reportada y por moneda, sin convertir |
+| Disponibilidad temporal no verificada | 0 de 26 atributos con disponibilidad acreditada y 12 con posible fuga | Se fija un corte operativo al 30 de abril de t+1 |
+| Linaje de FCO y CAPEX | Una sola contradicción en 6.047 casos evaluables (J40989, FCO 2025); FCO coincide en 4.130 de 4.131 y CAPEX en 3.974 de 3.974 | Se acredita el linaje y se documenta la excepción |
+| Verificación histórica limitada | 23 pares con insumos fechados al corte, 0,82 % de 2.822 orígenes | La confirmación independiente queda pendiente |
+| Concentración del error | Cerro Verde explica el 60 % del error de la persistencia en dólares; Shougang y Backus, el 44 % y 38 % en soles | Se reporta una sensibilidad sin la empresa dominante |
+| Reutilización de años de evaluación | 2017–2021 se examinaron en varias etapas | Los resultados se declaran exploratorios |
+
+*Nota.* Elaboración propia a partir de los reportes de los Sprints 06, 08 y 09 y de los avances 04 y 11 de mejora del dataset.
+
+**Brecha de conocimiento.** La revisión de antecedentes muestra tres vacíos. Primero, la evidencia sobre predicción del FCL es escasa y se apoya en una empresa o en muestras reducidas (Evdokimov et al., 2023; Zhu et al., 2022). Segundo, los trabajos con modelos de ensamble y redes profundas reportan mejoras frente a métodos clásicos (Singh & Gupta, 2025; Yang, 2025), pero no siempre las contrastan con referencias ingenuas como la persistencia. Tercero, en la revisión realizada no se identificaron comparaciones sistemáticas con datos de la SMV que combinen auditoría de la calidad del dato, validación temporal sin fuga de información y reglas de decisión fijadas de antemano.
+
+**Planteamiento.** El problema es, por tanto, establecer si la información financiera, macroeconómica y bursátil, procesada con aprendizaje automático, reduce el error de predicción del FCL de empresas peruanas frente a referencias simples. Los resultados exploratorios del propio proyecto refuerzan su relevancia: en dólares, repetir el FCL del año actual superó a los modelos con atributos, de modo que la ventaja del aprendizaje automático no puede darse por supuesta. Delimitar cuándo ayuda y cuándo no tiene valor científico, porque evita atribuir a un modelo complejo una mejora que no existe, y valor práctico para analistas e inversionistas que priorizan la revisión de empresas.
 
 #### 1.1.1 Formulación del problema general
 
@@ -129,9 +167,9 @@ Las reglas de decisión de todas las hipótesis son exploratorias y no constituy
 
 **HE7 (PE7, OE7).** La combinación de menor RMSE reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a la media histórica y frente a la persistencia, en cada moneda.
 
-El Cuadro 1 resume la correspondencia entre problemas, objetivos, hipótesis y variables.
+El Cuadro 3 resume la correspondencia entre problemas, objetivos, hipótesis y variables.
 
-**Cuadro 1.** *Matriz de alineación entre problemas, objetivos, hipótesis y variables*
+**Cuadro 3.** *Matriz de alineación entre problemas, objetivos, hipótesis y variables*
 
 | **Problema** | **Objetivo** | **Hipótesis** | **Variables** |
 |----|----|----|----|
@@ -148,9 +186,11 @@ El Cuadro 1 resume la correspondencia entre problemas, objetivos, hipótesis y v
 
 #### 1.3.3 Variables
 
-El Cuadro 2 presenta la matriz de operacionalización de las variables y el Cuadro 3 los indicadores de evaluación. El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago externo son factores del experimento computacional; no representan causas económicas intervenidas sobre las empresas. RMSE y MAE evalúan la predicción y no sustituyen al FCL como variable dependiente. El objetivo es un FCL preliminar y no un FCFF validado; la disponibilidad efectiva de los datos al pronosticar, las revisiones históricas y la escala monetaria no están acreditadas, y un rezago externo no prueba por sí solo disponibilidad real.
+El Cuadro 4 presenta la matriz de operacionalización de las variables. Los Cuadros 5 y 6 detallan cada atributo con su fórmula y fuente, el Cuadro 7 define las variantes de atributos, el Cuadro 8 describe las variables de control y el Cuadro 9 registra las variables del plan inicial que no se pudieron medir. El Cuadro 10 resume los indicadores de evaluación.
 
-**Cuadro 2.** *Operacionalización de variables*
+El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago externo son factores del experimento computacional; no representan causas económicas intervenidas sobre las empresas. RMSE y MAE evalúan la predicción y no sustituyen al FCL como variable dependiente. El objetivo es un FCL preliminar y no un FCFF validado; la disponibilidad efectiva de los datos al pronosticar, las revisiones históricas y la escala monetaria no están acreditadas, y un rezago externo no prueba por sí solo disponibilidad real.
+
+**Cuadro 4.** *Operacionalización de variables*
 
 | **Variable y papel** | **Definición conceptual** | **Dimensión e indicadores** | **Definición operacional** |
 |----|----|----|----|
@@ -164,43 +204,241 @@ El Cuadro 2 presenta la matriz de operacionalización de las variables y el Cuad
 
 *Nota.* Elaboración propia a partir de la matriz de operacionalización de variables del Sprint 09 (propuesta para revisión académica). Unidad de análisis: empresa-ejercicio; horizonte: un ejercicio; soles y dólares se analizan por separado. FCO: flujo de caja operativo; CAPEX: inversión de capital.
 
-**Cuadro 3.** *Indicadores de evaluación*
+**Atributos financieros.** La ingeniería de atributos generó 22 predictores: 8 ratios, 4 variaciones y 10 atributos temporales. Se excluyeron tres que son combinaciones lineales exactas de otros (`fcl_activo`, `FCO_mean3_previa` y `FCL_preliminar_mean3_previa`), de modo que E0 usa los 19 del Cuadro 5. Todo denominador debe ser positivo; en caso contrario, el atributo queda faltante y no se imputa en el panel.
+
+**Cuadro 5.** *Atributos financieros de la variante E0 (19)*
+
+| **N.º** | **Atributo** | **Fórmula** | **Unidad** | **Grupo** |
+|----|----|----|----|----|
+| 1 | pasivo_activo | PasivoTotal(t) / ActivoTotal(t) | Adimensional | Endeudamiento |
+| 2 | margen_neto | UtilidadNeta(t) / TotalIngreso(t) | Adimensional | Rentabilidad |
+| 3 | rentabilidad_activo_cierre | UtilidadNeta(t) / ActivoTotal(t) | Adimensional | Rentabilidad |
+| 4 | rotacion_activo_cierre | TotalIngreso(t) / ActivoTotal(t); ingreso > 0 | Adimensional | Actividad |
+| 5 | fco_activo | FCO(t) / ActivoTotal(t) | Adimensional | Flujo operativo |
+| 6 | fco_ingresos | FCO(t) / TotalIngreso(t) | Adimensional | Flujo operativo |
+| 7 | inversion_capex_activo | −CAPEX(t) / ActivoTotal(t); solo CAPEX ≤ 0 | Adimensional | Inversión |
+| 8 | crecimiento_ActivoTotal | (ActivoTotal(t) − ActivoTotal(t−1)) / ActivoTotal(t−1) | Adimensional | Crecimiento |
+| 9 | crecimiento_TotalIngreso | (TotalIngreso(t) − TotalIngreso(t−1)) / TotalIngreso(t−1) | Adimensional | Crecimiento |
+| 10 | cambio_FCO_activo_previo | (FCO(t) − FCO(t−1)) / ActivoTotal(t−1) | Adimensional | Variación del flujo |
+| 11–13 | FCO_lag1, FCO_lag2, FCO_lag3 | FCO(t−1), FCO(t−2), FCO(t−3) | Moneda reportada | Historia del FCO |
+| 14 | FCO_std3_previa | Desviación estándar de FCO(t−3) a FCO(t−1), ddof = 1 | Moneda reportada | Volatilidad del FCO |
+| 15 | cambio_FCL_preliminar_activo_previo | (FCL(t) − FCL(t−1)) / ActivoTotal(t−1) | Adimensional | Variación del flujo |
+| 16–18 | FCL_preliminar_lag1, lag2, lag3 | FCL(t−1), FCL(t−2), FCL(t−3) | Moneda reportada | Historia del FCL |
+| 19 | FCL_preliminar_std3_previa | Desviación estándar de FCL(t−3) a FCL(t−1), ddof = 1 | Moneda reportada | Volatilidad del FCL |
+
+*Nota.* Elaboración propia a partir de `reports/diccionario_features.md` y `reports/sprint_09/protocolo.json`. FCL: FCL preliminar = FCO + CAPEX reportado, invalidado si el CAPEX de su año es positivo. Los valores monetarios conservan la moneda y escala reportadas.
+
+**Atributos externos.** Las series macroeconómicas se obtienen de la API de BCRPData y las bursátiles de series de la Bolsa de Valores de Lima distribuidas por el BCRP. Se unen al panel por año y son iguales para todas las empresas de un mismo ejercicio (Cuadro 6).
+
+**Cuadro 6.** *Atributos macroeconómicos y bursátiles*
+
+| **Bloque** | **Atributo** | **Serie de origen** | **Transformación anual** | **Unidad** |
+|----|----|----|----|----|
+| Macroeconómico | crecimiento_pbi_real_pct | PM04863AA (BCRP) | Variación anual oficial del PBI real | % |
+| Macroeconómico | inflacion_lima_dic_dic_pct | PN38705PM, IPC Lima Metropolitana | 100 × (IPC dic(t) / IPC dic(t−1) − 1) | % |
+| Macroeconómico | tipo_cambio_promedio_soles_usd | PN01206PM, interbancario venta | Media de 12 observaciones mensuales | S/ por US$ |
+| Macroeconómico | tasa_referencia_promedio_pct | PD04722MM, tasa de política monetaria | Media de 12 observaciones mensuales | % |
+| Bursátil | rentabilidad_indice_anual_pct | PN01142MM, índice general BVL | 100 × (índice dic(t) / índice dic(t−1) − 1) | % |
+| Bursátil | volatilidad_diaria_anualizada_pct | PD04694MD, variación diaria del índice | 100 × desviación estándar de los rendimientos logarítmicos diarios × √252; al menos 200 días | % anualizado |
+| Bursátil | monto_renta_variable_anual_millones_pen | PM06345MA | Valor anual original | Millones de S/ |
+
+*Nota.* Elaboración propia a partir de `reports/diccionario_macroeconomia_bcrp.csv` y `reports/bursatil_diccionario_indicadores.csv`. Las series son la versión revisada consultada, no versiones históricas; su fecha efectiva de publicación no está verificada.
+
+**Cuadro 7.** *Variantes de atributos del experimento*
+
+| **Variante** | **Composición** | **N.º de atributos** | **Contraste que permite** |
+|----|----|----|----|
+| E0 | Financieros (Cuadro 5) | 19 | Línea base con información de la empresa |
+| E1 | E0 + 4 macroeconómicos | 23 | Aporte macroeconómico (E1 frente a E0) |
+| E2 | E1 + 3 bursátiles | 26 | Aporte bursátil sobre E1 y conjunto completo |
+| E3 | E0 + 3 bursátiles | 22 | Aporte bursátil (E3 frente a E0) |
+| E4 | Selección dentro de cada entrenamiento externo, a partir de E2 | Variable | Efecto de seleccionar atributos (E4 frente a E2) |
+| E1, E2 y E3 con rezago | Los 7 externos se reemplazan por su valor de t−1 | 23, 26 y 22 | Sensibilidad a la disponibilidad temporal |
+
+*Nota.* Elaboración propia a partir del informe del Sprint 09. En E4 se aplica eliminación hacia atrás con los hiperparámetros de E2 congelados; una retirada se acepta si reduce el error en al menos 1 % en 2 de 3 años internos, con un máximo de 5 retiradas, y luego se reajustan los hiperparámetros.
+
+**Cuadro 8.** *Variables de control y de identificación*
+
+| **Variable** | **Uso en el estudio** | **Tratamiento** |
+|----|----|----|
+| Moneda | Separa los modelos en soles y en dólares | No se convierte una moneda en otra |
+| Año objetivo (t+1) | Define particiones y pliegues temporales | Entrenamiento hasta 2021; prueba 2022–2025 reservada |
+| TipoSector | Define la población no financiera | Se excluyen BANCOS, SEGUROS, FINANCIERAS y A.F.P. |
+| RPJ, RUC y nombre | Identifican a la empresa y la trazabilidad | No ingresan a la matriz predictiva |
+| CIIU y clasificación sectorial | Análisis del error por grupo (Sprint 07) | No ingresan a la matriz predictiva |
+| FCL(t) | Predicción de la persistencia y base de la corrección de persistencia | Comparador ingenuo |
+
+*Nota.* Elaboración propia a partir de `reports/diccionario_features.md`, el Sprint 07 y `src/alineacion_investigacion.py`.
+
+**Cuadro 9.** *Variables del plan inicial que no se pudieron medir*
+
+| **Variable planeada** | **Situación en el repositorio** | **Implicancia** |
+|----|----|----|
+| Efectivo de la empresa | No existe en los datos del panel | Su efecto sobre el FCL o el valor no se evalúa |
+| Componentes del FCFF (EBIT, impuestos, depreciación, capital de trabajo, deuda financiera) | No están en el panel; el pasivo total incluye pasivos no financieros | El objetivo es un FCL preliminar, no un FCFF; solo hay un piloto FCFF 2021 de dos empresas |
+| Precio y acciones por emisor | Solo hay agregados del mercado; la API histórica de la BVL figura como no verificada | No se compara el valor estimado con el precio de mercado |
+| Índices de incertidumbre global | No se incorporaron | La interacción incertidumbre × tamaño no se evalúa |
+| Tasa libre de riesgo, riesgo país, beta y costo de deuda locales | Solo hay betas sectoriales de EE. UU. (Damodaran, enero de 2026), sin uso validado | No se estima una tasa de descuento |
+| Explicabilidad tipo SHAP y gobernanza con intervención humana | Solo hay importancia por retirada con reajuste | La gobernanza de la IA queda fuera del alcance |
+
+*Nota.* Elaboración propia a partir de `reports/sprint_09/alineacion_investigacion/informe_alineacion.md` y `viabilidad_pendientes.md`.
+
+**Cuadro 10.** *Indicadores de evaluación*
 
 | **Indicador** | **Cálculo o medición** | **Interpretación** |
 |----|----|----|
 | RMSE | Raíz del promedio del error al cuadrado, por año y moneda; luego promedio simple de años | Menor error predictivo es mejor |
 | MAE | Promedio del valor absoluto del error, por año y moneda; luego promedio simple de años | Menor error predictivo es mejor |
+| R² | 1 − suma de errores al cuadrado / suma de cuadrados respecto a la media | Indicador complementario; inestable con pocas filas por año |
 | Cambio porcentual de error | 100 × (error del candidato / error del comparador − 1) | Un valor negativo indica reducción del error |
 | Estabilidad temporal | Número de años externos con RMSE menor que el comparador | Evita identificar una mejora promedio con una mejora estable |
 | Importancia predictiva por retirada | RMSE sin el atributo o bloque − RMSE completo, con reajuste según el protocolo | Un valor positivo indica que retirarlo perjudica la predicción; no demuestra causalidad |
+| Concentración del error | Proporción del error cuadrático explicada por las tres empresas con mayor error | Identifica resultados que dependen de pocas empresas |
 
-*Nota.* Elaboración propia a partir de la matriz de operacionalización del Sprint 09. La regla de mejora (al menos 1 % menos de RMSE anual medio, mejora en al menos 4 de 5 años y MAE no mayor) es un criterio exploratorio y no una prueba de significancia.
+*Nota.* Elaboración propia a partir de la matriz de operacionalización del Sprint 09 y del experimento final. La regla de mejora (al menos 1 % menos de RMSE anual medio, mejora en al menos 4 de 5 años y MAE no mayor) es un criterio exploratorio y no una prueba de significancia.
 
 ### 1.4 Metodología
 
-**Diseño.** El estudio es cuantitativo, predictivo, longitudinal y observacional, con experimentos computacionales sobre variantes de atributos y algoritmos. Se adopta el método hipotético-deductivo: las hipótesis se formulan con reglas de decisión fijadas antes de ejecutar los experimentos, y los resultados describen capacidad predictiva, no causalidad.
+**Tipo y diseño de la investigación.**
 
-**Datos e instrumentos.** La población es el conjunto de empresas con información financiera anual en la SMV entre 2005 y 2025; no se extrae una muestra, sino que se usan todas las observaciones elegibles (3.560 de 309 empresas). La información financiera proviene del servicio web de información financiera de la SMV, consumido con scripts en Python, y se complementa con series macroeconómicas del BCRP e indicadores bursátiles. Las monedas se modelan por separado: soles (2.516 observaciones de entrenamiento, 269 empresas) y dólares (353, 49 empresas). La calidad del dato se documenta con una auditoría de 26 atributos que clasifica sus hallazgos como comprobados o sospechas pendientes.
+El estudio es cuantitativo, predictivo, longitudinal y observacional, con experimentos computacionales sobre variantes de atributos y algoritmos. Se adopta el método hipotético-deductivo: las hipótesis se formulan con reglas de decisión fijadas antes de ejecutar los experimentos, y los resultados describen capacidad predictiva, no causalidad. Cada etapa experimental se rige por un protocolo versionado en el repositorio antes de su ejecución (por ejemplo, el protocolo del Sprint 09 en el commit `cdf93a1` y el del experimento final con su huella SHA-256).
 
-**Procedimiento y evaluación.** (1) Se extraen y trazan los datos y se calculan 22 predictores, de los cuales se conservan 19 tras retirar tres redundancias lineales exactas. (2) Se define el objetivo FCL(t+1) = FCO(t+1) + CAPEX(t+1) y se fijan las particiones por año objetivo. (3) Se construyen las variantes E0 a E4. (4) Se ajustan Ridge, Elastic Net y HistGradientBoosting, con rejillas fijadas antes de ejecutar, imputación por mediana y estandarización ajustadas solo con el entrenamiento. (5) La validación es anidada con ventana expansiva: años externos 2017-2021, tres años internos con al menos ocho años de historia, y las mismas filas para todos los procedimientos (119 en dólares y 829 en soles). (6) Se comparan los procedimientos con la media histórica y la persistencia mediante MAE, RMSE y R2. Un candidato se recomienda solo si reduce el RMSE anual medio en 1 % o más, tiene menor RMSE en al menos 4 de 5 años y no empeora el MAE anual medio.
+**Población y muestra.**
 
-**Validez y reproducibilidad.** El Cuadro 4 vincula cada objetivo con su método y evidencia. Las principales amenazas a la validez son las siguientes: los años 2017-2021 se reutilizaron en varias etapas y la partición 2022-2025 ya se consultó en el Sprint 06, por lo que los resultados son exploratorios; no existen fechas de publicación ni versiones históricas de los estados financieros; la escala monetaria por emisor no está acreditada; y el error se concentra en pocas empresas. Como controles, la selección de hiperparámetros usa solo pliegues internos, las reglas se fijan antes de ejecutar, no se excluyen empresas para mejorar resultados y se reportan los resultados adversos. El código, los reportes y las pruebas automatizadas están versionados en el repositorio del proyecto (RicardoVillena/tesis-flujo-caja-ia), y los experimentos se ejecutaron con Python 3.12, scikit-learn 1.9.1, NumPy 2.5.4 y pandas 3.0.6.
+La población es el conjunto de empresas con información financiera anual individual en la SMV entre 2005 y 2025. No se extrae una muestra: se usan todas las observaciones elegibles. Una observación es elegible si tiene FCL observado en t+1, ejercicio consecutivo exacto y la misma moneda en t y t+1.
 
-**Cuadro 4.** *Vinculación entre objetivos, método y evidencia*
+Se trabaja con dos poblaciones de análisis. En los Sprints 06 a 09 se usa el panel completo: 3.560 observaciones elegibles de 309 empresas, con 119 filas de evaluación en dólares y 829 en soles en los años 2017–2021. En el experimento final y en las etapas posteriores se usa la población no financiera, que excluye los tipos de sector BANCOS, SEGUROS, FINANCIERAS y A.F.P. según la clasificación de la SMV; se evalúan 666 observaciones (119 en dólares y 547 en soles). Las 78 empresas con clasificación sectorial dudosa se documentan y no se excluyen para mejorar los resultados.
+
+**Fuentes e instrumentos.**
+
+**Cuadro 11.** *Fuentes de datos e instrumentos de recolección*
+
+| **Fuente** | **Contenido** | **Instrumento** | **Originales conservados** |
+|----|----|----|----|
+| SMV, servicio de información financiera | Estados financieros anuales individuales 2005–2025 | Script de Python `src/ingestion/ingest_smv.py`, respuestas XML | 22 XML en `data/raw/smv/` con 5.997 registros, que concuerdan con las 4.221 filas del panel; licencia ODbL |
+| SMV, reportes de flujo y balance por ejercicio | Partidas para verificar el linaje de FCO y CAPEX | Consultas documentadas en `mejora_dataset/` | Respuestas con SHA-256 en cada avance |
+| BCRPData | PBI, IPC Lima, tipo de cambio y tasa de referencia | API oficial y notebook `03_extraccion_macroeconomica` | 8 archivos en `data/raw/bcrp/` con SHA-256 |
+| BCRP y BVL | Índice general, volatilidad y montos negociados | Notebooks de extracción bursátil | 1.062 archivos en `data/raw/bvl/` |
+| Damodaran (NYU) | Vocabulario de 94 industrias | Descarga del HTML original | 3 archivos en `data/raw/damodaran/` |
+
+*Nota.* Elaboración propia a partir de `docs/DATASETS_Y_TRAZABILIDAD.md` y de los manifiestos de cada carpeta. El script que consolidó el panel base a partir de la SMV no está versionado; la mejora del dataset reprodujo sus filas desde los XML oficiales.
+
+**Procedimiento.**
+
+El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pruebas automatizadas. El Cuadro 12 resume las fases en el orden en que se realizaron.
+
+**Cuadro 12.** *Fases del procedimiento de investigación*
+
+| **Fase** | **Actividad** | **Producto** | **Evidencia en el repositorio** |
+|----|----|----|----|
+| 1. Ingesta | Descarga y normalización de la información financiera de la SMV | Panel empresa-ejercicio 2005–2025 | `src/ingestion/ingest_smv.py` |
+| 2. Análisis exploratorio | Distribuciones, faltantes y valores extremos | Diagnóstico del panel | `notebooks/EDA_FCL_2005_2025.ipynb` |
+| 3. Ingeniería de atributos | 22 predictores y objetivo FCL(t+1) | `features_financieras.csv` | `notebooks/02_feature_engineering.ipynb`, `src/feature_engineering.py` |
+| 4. Variables externas | Extracción macroeconómica y bursátil e integración por año | Panel de 4.221 × 68 | `notebooks/03–06` |
+| 5. Sprint 06 | Línea base Ridge con E0–E2 y mejoras de regularización | Primeros resultados; R² negativo | `reports/sprint_06/` |
+| 6. Sprint 07 | Clasificación sectorial trazable | Jerarquía sectorial y evidencias | `reports/sprint_07/` |
+| 7. Sprint 08 | Auditoría de calidad de 26 atributos, ablación y comparación de modelos | 21 hallazgos; persistencia como referencia | `reports/sprint_08/` |
+| 8. Sprint 09 | Variantes E0–E4, sensibilidad t−1 e importancia por retirada | Respuesta a las hipótesis | `reports/sprint_09/` |
+| 9. Experimento final | Población no financiera, 3 formulaciones, 3 modelos y 4 variantes | Procedimiento recomendado | `reports/sprint_09/experimento_final/` |
+| 10. Optimización (IA07) | Ajuste de alpha y comparación de métodos de búsqueda | Sensibilidad a la optimización | `reports/ia07/` |
+| 11. Mejora del dataset | Linaje, cobertura, escala y verificación al corte (avances 01–14) | Cobertura del FCL de 94,46 %; 23 pares verificados | `mejora_dataset/` |
+| 12. Mejoras metodológicas | Líneas B, C y D y módulos M2 a M8 | Contraste con modelos y atributos alternativos | `reports/mejoras_metodologicas/` |
+| 13. Último sprint | Ablación por grupos, curva de tamaño y plan de despliegue | Evidencia de aporte y escalabilidad | `reports/ultimo_sprint/` |
+
+*Nota.* Elaboración propia a partir del historial de commits y de `docs/EXPERIMENTOS_Y_RESULTADOS.md`. Las fases 1 a 9 están en la rama `main` y en las ramas de cada sprint; las fases 10 a 13 están en la rama `mejora-de-sprint`.
+
+**Preprocesamiento.** La imputación de faltantes por mediana y la estandarización se ajustan solo con los datos de entrenamiento de cada pliegue y se aplican después a las filas de validación. No se eliminan filas por datos faltantes, no se imputa el objetivo y no se convierten monedas.
+
+**Formulaciones del objetivo.** El experimento final compara tres maneras de predecir el FCL(t+1), descritas en el Cuadro 13. En todas, la predicción se reconstruye en unidades monetarias antes de calcular el error.
+
+**Cuadro 13.** *Formulaciones del objetivo de predicción*
+
+| **Formulación** | **Qué aprende el modelo** | **Predicción final** | **Observación** |
+|----|----|----|----|
+| Directa | FCL(t+1) | Salida del modelo | Formulación de los Sprints 06 a 09 |
+| Corrección de persistencia | FCL(t+1) − FCL(t) | FCL(t) + salida del modelo | Parte de la persistencia y aprende su corrección |
+| Relativa al activo | FCL(t+1) / ActivoTotal(t) | Salida × ActivoTotal(t) | No validada económicamente; sensible a activos extremos |
+
+*Nota.* Elaboración propia a partir de `reports/sprint_09/experimento_final/resumen_tecnico.md`.
+
+**Modelos y referencias.** Se comparan la regresión Ridge (Hoerl & Kennard, 1970), el boosting de gradiente con histogramas (Friedman, 2001; Pedregosa et al., 2011), con pérdida cuadrática y con pérdida absoluta, y dos referencias ingenuas: la persistencia, que repite el FCL(t), y la media histórica de la empresa. En total, el experimento final evalúa 38 procedimientos por moneda.
+
+**Hiperparámetros.** Las rejillas se fijaron antes de ejecutar y son iguales para todas las variantes (Cuadro 14). La selección se hace con el promedio simple del RMSE monetario de los años internos.
+
+**Cuadro 14.** *Espacio de búsqueda de hiperparámetros*
+
+| **Modelo** | **Hiperparámetro** | **Valores** | **Valores fijos** |
+|----|----|----|----|
+| Ridge | alpha | 8 valores entre 0,1 y 1.000.000 | — |
+| Boosting con histogramas | max_depth | 2 y 3 | learning_rate 0,05; min_samples_leaf 20 |
+| Boosting con histogramas | max_iter | 100 y 300 | early_stopping desactivado |
+| Boosting con histogramas | l2_regularization | 0 y 10 | random_state 0 |
+
+*Nota.* Elaboración propia a partir de `reports/sprint_09/protocolo.json`. Cada modelo tiene 8 configuraciones.
+
+**Validación anidada.** Se usa una ventana expansiva por año objetivo (Bergmeir & Benítez, 2012). Para cada año externo de 2017 a 2021, el modelo se entrena con todos los años objetivo anteriores. Dentro de ese entrenamiento, los hiperparámetros se eligen con los 3 años previos como validación interna, exigiendo al menos 8 años de historia. Todos los procedimientos se evalúan sobre las mismas filas. La partición 2022–2025 queda reservada y no se usa en las decisiones de los Sprints 08 y 09 ni del experimento final.
+
+**Regla de decisión.** Un candidato se considera mejor que su comparador si cumple tres condiciones: reduce el RMSE anual medio en 1 % o más, tiene menor RMSE en al menos 4 de los 5 años externos y no empeora el MAE anual medio. La regla es exploratoria y no reemplaza una prueba de significancia; como el experimento final hace 156 comparaciones por moneda, algunos cumplimientos pueden ser casuales.
+
+**Importancia de atributos.** La importancia se mide retirando un atributo o un bloque, reajustando el modelo y calculando el cambio del RMSE. Un atributo se considera importante si su retirada aumenta el RMSE en 1 % o más en al menos 4 de 5 años.
+
+**Sensibilidades.** Se evalúan dos sensibilidades fijadas de antemano: el rezago t−1 de los siete atributos externos y la exclusión de la empresa dominante en el error, sin reajustar el modelo. Además, la mejora del dataset estableció un corte operativo al 30 de abril de t+1 para verificar qué insumos estaban publicados al pronosticar.
+
+**Procedimientos complementarios.** Después del experimento final se evaluaron alternativas para reducir el error o medir la incertidumbre, con la misma validación y la misma regla (Cuadro 15).
+
+**Cuadro 15.** *Procedimientos complementarios evaluados*
+
+| **Código** | **Procedimiento** | **Comparador** | **Resultado principal** |
+|----|----|----|----|
+| Línea B | Atributos alternativos, recorte y transformación asinh | Boosting E1 y Ridge E1 | Ridge con recorte y asinh mejora a Ridge (USD −10,71 %, PEN −46,51 %), pero no supera a boosting E1 |
+| Línea C | 6.000 intentos de optimización (TPE frente a búsqueda aleatoria), Elastic Net y Huber | Boosting E1 | Sin ganador frente a E1 |
+| Línea D | LightGBM y XGBoost, 640 configuraciones | Boosting E1 | No superan a E1 |
+| M2 y M4 | Ensamble anclado e intervalos escalados | Persistencia | PEN −2,16 % de RMSE; al 95 %, amplitud −52,45 % en USD y −35,47 % en PEN con cobertura similar |
+| M3 | Corrección por moneda y por sector con residuos de años anteriores | Boosting E1 | Solo cumple la corrección por moneda en USD (−1,00 %, 4 de 5 años); en PEN empeora |
+| M5 | Modelo tabular preentrenado (TabICLv2) | Boosting E1 | No mejora |
+| M6 | Precios de metales para empresas mineras | Boosting E1 | No mejora |
+| M7 | LSTM y GRU con secuencias de t−3 a t, 5 semillas | Boosting E1 | Peores que E1 (LSTM en USD: +3,65 % de RMSE) |
+| M8 | Monte Carlo con 10.000 escenarios por bootstrap de residuos escalados | Monte Carlo centrado en la persistencia | CRPS −1,44 % en USD y −2,84 % en PEN, 4 de 5 años |
+| Último sprint | Ablación por grupos y curva de tamaño de entrenamiento | Boosting E1 completo | En USD, la historia del flujo aporta de forma estable; pasar de 75 % a 100 % de los datos reduce el RMSE menos de 1 % |
+
+*Nota.* Elaboración propia a partir de los informes de `reports/mejoras_metodologicas/` y `reports/ultimo_sprint/` de la rama `mejora-de-sprint`. Boosting E1 se refiere al procedimiento `persistencia|boosting_abs:E1`. Los resultados son exploratorios.
+
+**Validez y reproducibilidad.**
+
+El Cuadro 16 presenta las amenazas a la validez y los controles aplicados, y el Cuadro 17 vincula cada objetivo con su método y evidencia.
+
+**Cuadro 16.** *Amenazas a la validez y controles*
+
+| **Amenaza** | **Descripción** | **Control aplicado** |
+|----|----|----|
+| Reutilización de años | 2017–2021 se examinaron en varias etapas y 2022–2025 se consultó en el Sprint 06 | Protocolos versionados antes de ejecutar; resultados declarados exploratorios |
+| Disponibilidad temporal | No hay fechas de publicación ni versiones históricas para todo el panel | Sensibilidad t−1 y corte operativo al 30 de abril de t+1 |
+| Escala monetaria | La escala por emisor no está acreditada | Modelos por moneda, sin conversión, y auditoría de unidades |
+| Concentración del error | Pocas empresas explican la mayor parte del error | Sensibilidad sin la empresa dominante y reporte de concentración |
+| Comparaciones múltiples | 156 comparaciones por moneda en el experimento final | Regla de estabilidad en 4 de 5 años y reporte de todos los resultados |
+| Fuga en el preprocesamiento | La imputación o la escala podrían usar datos de validación | Ajuste solo con el entrenamiento de cada pliegue |
+| Selección optimista | Elegir el mejor de muchos procedimientos | Selección con pliegues internos; se reportan los resultados adversos |
+
+*Nota.* Elaboración propia a partir de los reportes de auditoría de los Sprints 08 y 09 y de `docs/GUIA_REPRODUCIBILIDAD.md`.
+
+El código, los datos originales con sus huellas SHA-256, los reportes y las pruebas automatizadas están versionados en el repositorio del proyecto (RicardoVillena/tesis-flujo-caja-ia). Los experimentos se ejecutaron con Python 3.12, scikit-learn 1.9.1, NumPy 2.5.4 y pandas 3.0.6. En la auditoría de reproducibilidad, 151 de 154 pruebas pasaron (los 3 fallos son históricos de integridad) y 4.582 huellas de archivos coincidieron. No se conservan modelos serializados: los resultados se reproducen volviendo a ejecutar los notebooks y scripts.
+
+**Cuadro 17.** *Vinculación entre objetivos, método y evidencia*
 
 | **Objetivo** | **Método** | **Evidencia en el repositorio** | **Criterio de logro** |
 |----|----|----|----|
-| OE1 | Integración del panel y auditoría de 26 atributos | Notebooks 02 a 06; reportes de auditoría; Sprints 07 y 08 | Panel integrado y hallazgos de calidad clasificados |
+| OE1 | Integración del panel y auditoría de 26 atributos | Notebooks 02 a 06; reportes de auditoría; Sprints 07 y 08; mejora del dataset | Panel integrado y hallazgos de calidad clasificados |
 | OE2 | Ridge y boosting con validación anidada y optimización de alpha | Sprints 06, 08 y 09; sesión IA07 | Regla de mejora de boosting frente a Ridge, por moneda |
 | OE3 | Contraste E1 frente a E0 y E2 frente a E3, con rezago t-1 | Sprint 09 | Reducción del RMSE de 1 % o más, 4 de 5 años y MAE no mayor |
 | OE4 | Contraste E3 frente a E0 y E2 frente a E1 | Sprint 09 | Misma regla de mejora |
-| OE5 | Importancia por retirada y reajuste | Sprint 09 | Aumento del RMSE de 1 % o más en 4 de 5 años |
+| OE5 | Importancia por retirada y reajuste | Sprint 09; último sprint | Aumento del RMSE de 1 % o más en 4 de 5 años |
 | OE6 | Selección interna E4 frente a E2 | Sprint 09 | Regla de mejora de E4 frente a E2 |
-| OE7 | Comparación con media histórica y persistencia | Sprints 08 y 09 | Regla de mejora frente a ambas referencias |
+| OE7 | Comparación con media histórica y persistencia | Sprints 08 y 09; experimento final | Regla de mejora frente a ambas referencias |
 
-*Nota.* Elaboración propia a partir de los reportes de los Sprints 06 a 09 y de la sesión IA07. OE: objetivo específico.
+*Nota.* Elaboración propia a partir de los reportes de los Sprints 06 a 09, del experimento final, de la sesión IA07 y de la rama `mejora-de-sprint`. OE: objetivo específico.
 
 ---
+
 
 ## CAPÍTULO II. MARCO TEÓRICO
 
@@ -212,9 +450,9 @@ En el pronóstico directo del FCL, Zhu et al. (2022) propusieron una red neurona
 
 En variables cercanas, Özlem y Tan (2022) mostraron que XGBoost supera a la regresión lineal, k-NN y SVR al predecir la tenencia de efectivo en Borsa Istanbul. Yang (2025) obtuvo un R2 de 0,411 con un híbrido CNN-LSTM sobre más de 54.000 observaciones de empresas chinas, y Singh y Gupta (2025) reportaron mejoras de hasta 30 % al combinar modelos de series de tiempo y ensambles con indicadores económicos externos. Mishra y Pattnaik (2026) y Jiang (2025) aplican SHAP y LIME al pronóstico de precios de acciones. En una economía emergente, Shawakha (2025) comparó un modelo de árboles potenciados con GMM para predecir flujos de caja futuros a partir de flujos operativos y utilidades pasados de doce empresas industriales de la Bolsa de Palestina (2014-2021). El modelo no lineal mostró un alto poder predictivo, mientras que GMM no arrojó resultados estadísticamente significativos.
 
-El Cuadro 5 compara los antecedentes. Ninguno aborda el FCL de empresas peruanas con datos de la SMV, ni contrasta de forma sistemática los modelos con referencias ingenuas bajo una regla de decisión fijada de antemano. Esa es la brecha que esta tesis busca cubrir: aporta un panel reproducible, un diagnóstico de la calidad del dato, la comparación con la media histórica y la persistencia y la medición del aporte de los bloques macroeconómico y bursátil.
+El Cuadro 18 compara los antecedentes. Ninguno aborda el FCL de empresas peruanas con datos de la SMV, ni contrasta de forma sistemática los modelos con referencias ingenuas bajo una regla de decisión fijada de antemano. Esa es la brecha que esta tesis busca cubrir: aporta un panel reproducible, un diagnóstico de la calidad del dato, la comparación con la media histórica y la persistencia y la medición del aporte de los bloques macroeconómico y bursátil.
 
-**Cuadro 5.** *Comparación de antecedentes*
+**Cuadro 18.** *Comparación de antecedentes*
 
 | **Estudio** | **Enfoque y datos** | **Resultado o evidencia** | **Límite y pertinencia** |
 |----|----|----|----|
