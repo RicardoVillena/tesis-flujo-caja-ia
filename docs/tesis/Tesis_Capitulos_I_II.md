@@ -118,45 +118,21 @@ El problema es, por tanto, establecer si la información financiera, macroeconó
 
 #### 1.1.1 Formulación del problema general
 
-**PG.** ¿Un modelo de aprendizaje automático basado en información financiera, macroeconómica y bursátil predice el flujo de caja libre preliminar del ejercicio siguiente de las empresas peruanas con menor error que la media histórica y la persistencia?
+De lo expuesto se desprende el problema general de la investigación: ¿en qué porcentaje varía la raíz del error cuadrático medio (RMSE) anual de la predicción del flujo de caja libre preliminar del ejercicio siguiente de las empresas peruanas no financieras que reportan a la SMV cuando se emplea un modelo de aprendizaje automático con información financiera, macroeconómica y bursátil, frente a la media histórica y la persistencia, en los años de evaluación 2017 a 2021 y por separado en soles y en dólares?
 
 #### 1.1.2 Formulación de los problemas específicos
 
-**PE1.** ¿Qué cobertura y calidad tiene el panel empresa-ejercicio construido con datos de la SMV, el BCRP y el mercado bursátil?
-
-**PE2.** ¿Reduce el error de predicción el modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal, en cada moneda?
-
-**PE3.** ¿Reduce el error de predicción el bloque macroeconómico frente al uso exclusivo de variables financieras?
-
-**PE4.** ¿Reduce el error de predicción el bloque bursátil frente a las variables financieras y a las financieras con macroeconómicas?
-
-**PE5.** ¿Qué atributos y bloques aportan de forma estable a la predicción del FCL preliminar?
-
-**PE6.** ¿Reduce el error de predicción la selección interna de atributos frente al uso de todos los atributos?
-
-**PE7.** ¿Qué combinación de algoritmo y conjunto de atributos presenta menor error por moneda frente a la media histórica y la persistencia?
+Este problema general se descompone en siete problemas específicos. El primero es de carácter descriptivo: ¿qué cobertura del FCL, qué proporción de datos faltantes y cuántos hallazgos de calidad presenta el panel empresa-ejercicio construido con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025? El segundo se refiere al algoritmo: ¿en qué porcentaje varía el RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda? El tercero y el cuarto se refieren a la información externa: ¿en qué porcentaje varía el RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras?, y ¿en qué porcentaje varía al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas? El quinto precisa el aporte de cada componente: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y cada bloque del modelo, en cada uno de los cinco años de evaluación? El sexto se refiere a la selección de atributos: ¿en qué porcentaje varía el RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos? Por último, el séptimo integra los anteriores: ¿qué combinación de algoritmo y conjunto de atributos obtiene el menor RMSE anual medio en cada moneda y en qué porcentaje varía ese error frente a la media histórica y la persistencia?
 
 ### 1.2 Objetivos
 
 #### 1.2.1 Formulación del objetivo general
 
-**OG.** Determinar si un modelo de aprendizaje automático basado en variables financieras, macroeconómicas y bursátiles predice el flujo de caja libre preliminar del ejercicio siguiente de las empresas peruanas con menor error que la media histórica y la persistencia, mediante validación temporal por moneda.
+En correspondencia con el problema general, el objetivo general es cuantificar la variación porcentual del RMSE anual de la predicción del flujo de caja libre preliminar del ejercicio siguiente de las empresas peruanas no financieras que reportan a la SMV cuando se emplea un modelo de aprendizaje automático con información financiera, macroeconómica y bursátil, frente a la media histórica y la persistencia, en los años de evaluación 2017 a 2021 y por separado en soles y en dólares.
 
 #### 1.2.2 Formulación de los objetivos específicos
 
-**OE1 (PE1).** Construir el panel empresa-ejercicio con datos de la SMV, el BCRP y el mercado bursátil (2005-2025) y diagnosticar la calidad de sus atributos.
-
-**OE2 (PE2).** Determinar si el modelo boosting reduce el error de predicción frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda.
-
-**OE3 (PE3).** Determinar si el bloque macroeconómico reduce el error de predicción frente al uso exclusivo de variables financieras.
-
-**OE4 (PE4).** Determinar si el bloque bursátil reduce el error de predicción frente a las variables financieras y a las financieras con macroeconómicas.
-
-**OE5 (PE5).** Identificar los atributos y bloques con aporte estable a la predicción mediante su retiro y el reajuste del modelo.
-
-**OE6 (PE6).** Determinar si la selección interna de atributos reduce el error de predicción frente al uso de todos los atributos.
-
-**OE7 (PE7).** Seleccionar, por moneda, la combinación de algoritmo y atributos de menor error frente a la media histórica y la persistencia, bajo una regla de decisión predefinida.
+Para alcanzarlo se plantean siete objetivos específicos, cada uno en correspondencia con el problema específico del mismo orden. El primero es construir el panel empresa-ejercicio con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025, y cuantificar su cobertura del FCL, su proporción de datos faltantes y el número de hallazgos de calidad de sus atributos. El segundo es cuantificar la variación porcentual del RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda. El tercero es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras. El cuarto es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas. El quinto es medir el aumento porcentual del RMSE al retirar cada atributo y cada bloque, con reajuste del modelo, en cada uno de los cinco años de evaluación. El sexto es cuantificar la variación porcentual del RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos. El séptimo es determinar, en cada moneda, la combinación de algoritmo y conjunto de atributos con menor RMSE anual medio, y cuantificar su variación porcentual frente a la media histórica y la persistencia.
 
 ### 1.3 Hipótesis y variables
 
@@ -188,14 +164,14 @@ El Cuadro 3 resume la correspondencia entre problemas, objetivos, hipótesis y v
 
 | **Problema** | **Objetivo** | **Hipótesis** | **Variables** |
 |----|----|----|----|
-| PG: ¿un modelo de aprendizaje automático predice el FCL con menor error que las referencias simples? | OG: determinar si el modelo predice con menor error que la media histórica y la persistencia | HG: al menos una combinación reduce el RMSE 1 % o más frente a ambas referencias | VI: atributos financieros, macro y bursátiles; VD: FCL preliminar (t+1) |
-| PE1: cobertura y calidad del panel | OE1: construir el panel y diagnosticar su calidad | HE1: no aplica (descriptiva) | Cobertura, faltantes y calidad del panel |
-| PE2: ¿boosting reduce el error frente a Ridge? | OE2: determinar si boosting reduce el error frente a Ridge | HE2: boosting reduce el RMSE 1 % o más frente a Ridge | Factor: algoritmo; VD: error de predicción |
-| PE3: ¿el bloque macro reduce el error? | OE3: determinar el aporte del bloque macroeconómico | HE3: E1 reduce el RMSE frente a E0 | VI: bloque macro; VD: error |
-| PE4: ¿el bloque bursátil reduce el error? | OE4: determinar el aporte del bloque bursátil | HE4: E3 frente a E0 y E2 frente a E1 reducen el RMSE | VI: bloque bursátil; VD: error |
-| PE5: ¿qué atributos y bloques aportan de forma estable? | OE5: identificar atributos y bloques con aporte estable | HE5: existe aporte estable (ΔRMSE de 1 % o más en 4 de 5 años) | VI: atributo o bloque retirado; respuesta: ΔRMSE |
-| PE6: ¿la selección interna reduce el error? | OE6: determinar el efecto de la selección interna | HE6: E4 reduce el RMSE frente a E2 | Factor: conjunto de atributos (E4 y E2); VD: error |
-| PE7: ¿qué combinación presenta menor error por moneda? | OE7: seleccionar la combinación de menor error | HE7: la combinación de menor RMSE supera a ambas referencias | Factores: algoritmo y atributos; referencias: media histórica y persistencia |
+| PG: ¿en qué porcentaje varía el RMSE del modelo frente a la media histórica y la persistencia? | OG: cuantificar la variación porcentual del RMSE frente a ambas referencias | HG: al menos una combinación reduce el RMSE 1 % o más frente a ambas referencias | VI: atributos financieros, macro y bursátiles; VD: FCL preliminar (t+1) |
+| PE1: ¿qué cobertura, faltantes y hallazgos de calidad presenta el panel? | OE1: construir el panel y cuantificar su cobertura, faltantes y hallazgos de calidad | HE1: no aplica (descriptiva) | Cobertura, faltantes y calidad del panel |
+| PE2: ¿en qué porcentaje varía el RMSE de boosting frente a Ridge? | OE2: cuantificar la variación porcentual del RMSE de boosting frente a Ridge | HE2: boosting reduce el RMSE 1 % o más frente a Ridge | Factor: algoritmo; VD: error de predicción |
+| PE3: ¿en qué porcentaje varía el RMSE al incorporar el bloque macroeconómico? | OE3: cuantificar la variación porcentual del RMSE al incorporar el bloque macroeconómico | HE3: E1 reduce el RMSE frente a E0 | VI: bloque macro; VD: error |
+| PE4: ¿en qué porcentaje varía el RMSE al incorporar el bloque bursátil? | OE4: cuantificar la variación porcentual del RMSE al incorporar el bloque bursátil | HE4: E3 frente a E0 y E2 frente a E1 reducen el RMSE | VI: bloque bursátil; VD: error |
+| PE5: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y bloque? | OE5: medir el aumento porcentual del RMSE al retirar cada atributo y bloque | HE5: existe aporte estable (ΔRMSE de 1 % o más en 4 de 5 años) | VI: atributo o bloque retirado; respuesta: ΔRMSE |
+| PE6: ¿en qué porcentaje varía el RMSE con la selección interna? | OE6: cuantificar la variación porcentual del RMSE con la selección interna | HE6: E4 reduce el RMSE frente a E2 | Factor: conjunto de atributos (E4 y E2); VD: error |
+| PE7: ¿qué combinación logra el menor RMSE y cuánto varía frente a las referencias? | OE7: determinar la combinación de menor RMSE y cuantificar su variación frente a ambas referencias | HE7: la combinación de menor RMSE supera a ambas referencias | Factores: algoritmo y atributos; referencias: media histórica y persistencia |
 
 *Nota.* Elaboración propia a partir de la matriz de consistencia del Sprint 09. PG: problema general; OG: objetivo general; VI: variable independiente; VD: variable dependiente; ΔRMSE: aumento del RMSE al retirar el atributo.
 
