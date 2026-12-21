@@ -122,7 +122,7 @@ De lo expuesto se desprende el problema general de la investigación: ¿en qué 
 
 #### 1.1.2 Formulación de los problemas específicos
 
-Este problema general se descompone en siete problemas específicos. El primero es de carácter descriptivo: ¿qué cobertura del FCL, qué proporción de datos faltantes y cuántos hallazgos de calidad presenta el panel empresa-ejercicio construido con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025? El segundo se refiere al algoritmo: ¿en qué porcentaje varía el RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda? El tercero y el cuarto se refieren a la información externa: ¿en qué porcentaje varía el RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras?, y ¿en qué porcentaje varía al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas? El quinto precisa el aporte de cada componente: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y cada bloque del modelo, en cada uno de los cinco años de evaluación? El sexto se refiere a la selección de atributos: ¿en qué porcentaje varía el RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos? Por último, el séptimo integra los anteriores: ¿qué combinación de algoritmo y conjunto de atributos obtiene el menor RMSE anual medio en cada moneda y en qué porcentaje varía ese error frente a la media histórica y la persistencia?
+Este problema general se descompone en siete problemas específicos. El primero es de carácter descriptivo: ¿qué cobertura del FCL, qué proporción de datos faltantes y cuántos hallazgos de calidad presenta el panel empresa-ejercicio construido con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025? El segundo se refiere al algoritmo: ¿en qué porcentaje varía el RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda? El tercero y el cuarto se refieren a la información externa: ¿en qué porcentaje varía el RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras?, y ¿en qué porcentaje varía al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas? El quinto precisa el aporte de cada componente: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y cada bloque del modelo, en cada uno de los cinco años de evaluación? El sexto se refiere a la selección de atributos: ¿en qué porcentaje varía el RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos, en el panel completo de empresas? Por último, el séptimo integra los anteriores: ¿qué combinación de formulación del objetivo, algoritmo y conjunto de atributos obtiene el menor RMSE anual medio en cada moneda y en qué porcentaje varía ese error frente a la media histórica y la persistencia?
 
 ### 1.2 Objetivos
 
@@ -132,31 +132,17 @@ En correspondencia con el problema general, el objetivo general es cuantificar l
 
 #### 1.2.2 Formulación de los objetivos específicos
 
-Para alcanzarlo se plantean siete objetivos específicos, cada uno en correspondencia con el problema específico del mismo orden. El primero es construir el panel empresa-ejercicio con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025, y cuantificar su cobertura del FCL, su proporción de datos faltantes y el número de hallazgos de calidad de sus atributos. El segundo es cuantificar la variación porcentual del RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda. El tercero es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras. El cuarto es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas. El quinto es medir el aumento porcentual del RMSE al retirar cada atributo y cada bloque, con reajuste del modelo, en cada uno de los cinco años de evaluación. El sexto es cuantificar la variación porcentual del RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos. El séptimo es determinar, en cada moneda, la combinación de algoritmo y conjunto de atributos con menor RMSE anual medio, y cuantificar su variación porcentual frente a la media histórica y la persistencia.
+Para alcanzarlo se plantean siete objetivos específicos, cada uno en correspondencia con el problema específico del mismo orden. El primero es cuantificar la cobertura del FCL, la proporción de datos faltantes y el número de hallazgos de calidad del panel empresa-ejercicio integrado con datos de la SMV, el BCRP y el mercado bursátil entre 2005 y 2025. El segundo es cuantificar la variación porcentual del RMSE anual medio del modelo boosting frente a Ridge, con hiperparámetros elegidos en validación temporal anidada, en cada moneda. El tercero es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque macroeconómico frente al uso exclusivo de variables financieras. El cuarto es cuantificar la variación porcentual del RMSE anual medio al incorporar el bloque bursátil frente a las variables financieras y frente a las financieras con macroeconómicas. El quinto es medir el aumento porcentual del RMSE al retirar cada atributo y cada bloque, con reajuste del modelo, en cada uno de los cinco años de evaluación. El sexto es cuantificar la variación porcentual del RMSE anual medio con la selección interna de atributos frente al uso de todos los atributos, en el panel completo de empresas. El séptimo es determinar, en cada moneda, la combinación de formulación del objetivo, algoritmo y conjunto de atributos con menor RMSE anual medio, y cuantificar su variación porcentual frente a la media histórica y la persistencia.
 
 ### 1.3 Hipótesis y variables
 
 #### 1.3.1 Formulación de la hipótesis general
 
-**HG.** Al menos una combinación de algoritmo y conjunto de atributos financieros, macroeconómicos y bursátiles reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a la media histórica y frente a la persistencia, en cada moneda.
-
-Las reglas de decisión de todas las hipótesis son exploratorias y no constituyen pruebas de significancia estadística. Una hipótesis se considera respaldada si cumple la regla en las combinaciones indicadas y no respaldada en caso contrario.
+Las hipótesis se contrastan con una misma regla de decisión, fijada antes de ejecutar los experimentos: un procedimiento mejora a su comparador cuando reduce el RMSE anual medio en 1 % o más, obtiene un RMSE menor en al menos cuatro de los cinco años de evaluación y no aumenta el error absoluto medio (MAE) anual medio. La regla es exploratoria y no equivale a una prueba de significancia estadística. Con ese criterio, la hipótesis general sostiene que, en las empresas peruanas no financieras que reportan a la SMV, al menos una combinación de formulación del objetivo, algoritmo y conjunto de atributos financieros, macroeconómicos y bursátiles reduce en 1 % o más el RMSE anual medio de la predicción del flujo de caja libre preliminar del ejercicio siguiente frente a la media histórica y frente a la persistencia, en los años de evaluación 2017 a 2021 y en cada moneda.
 
 #### 1.3.2 Formulación de las hipótesis específicas
 
-**HE1 (PE1, OE1).** La pregunta es descriptiva y no requiere hipótesis; se responde con indicadores de cobertura, datos faltantes y calidad del panel.
-
-**HE2 (PE2, OE2).** El modelo boosting reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a Ridge con el mismo conjunto de atributos, en cada moneda.
-
-**HE3 (PE3, OE3).** El conjunto E1 (financieros y macroeconómicos) reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a E0 (financieros), con el mismo algoritmo. Se contrasta también con los atributos externos rezagados un año.
-
-**HE4 (PE4, OE4).** El conjunto E3 (financieros y bursátiles) frente a E0, y el conjunto E2 (todos) frente a E1, cumplen la regla anterior con el mismo algoritmo.
-
-**HE5 (PE5, OE5).** Existe al menos un atributo o bloque con aporte estable: retirarlo aumenta el RMSE en 1 % o más en al menos 4 de los 5 años externos.
-
-**HE6 (PE6, OE6).** La selección interna E4 reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a E2, con el mismo algoritmo.
-
-**HE7 (PE7, OE7).** La combinación de menor RMSE reduce el RMSE anual medio en 1 % o más, con menor RMSE en al menos 4 de los 5 años externos y con MAE anual medio no mayor frente a la media histórica y frente a la persistencia, en cada moneda.
+Las hipótesis específicas siguen el orden de los problemas y objetivos específicos. El primer problema es descriptivo y, por eso, no se acompaña de hipótesis: se responde con la cobertura del FCL, la proporción de datos faltantes y el número de hallazgos de calidad del panel. Las seis hipótesis restantes se contrastan con la regla de decisión anterior. La segunda hipótesis sostiene que el modelo boosting reduce el RMSE anual medio en 1 % o más frente a Ridge con el mismo conjunto de atributos, en cada moneda. La tercera sostiene que la incorporación del bloque macroeconómico (conjunto E1) reduce el RMSE anual medio en 1 % o más frente al uso exclusivo de variables financieras (conjunto E0), con el mismo algoritmo; como sensibilidad, se contrasta también con los atributos externos rezagados un año. La cuarta sostiene que la incorporación del bloque bursátil reduce el RMSE anual medio en 1 % o más frente a las variables financieras (E3 frente a E0) y frente a las financieras con macroeconómicas (E2 frente a E1), con el mismo algoritmo. La quinta sostiene que existe al menos un atributo o bloque cuyo retiro, con reajuste del modelo, aumenta el RMSE en 1 % o más en al menos cuatro de los cinco años de evaluación. La sexta sostiene que la selección interna de atributos (E4) reduce el RMSE anual medio en 1 % o más frente al uso de todos los atributos (E2), con el mismo algoritmo, en el panel completo de empresas. La séptima sostiene que la combinación de formulación del objetivo, algoritmo y conjunto de atributos con menor RMSE anual medio en cada moneda reduce ese error en 1 % o más frente a la media histórica y frente a la persistencia.
 
 El Cuadro 3 resume la correspondencia entre problemas, objetivos, hipótesis y variables.
 
@@ -164,40 +150,26 @@ El Cuadro 3 resume la correspondencia entre problemas, objetivos, hipótesis y v
 
 | **Problema** | **Objetivo** | **Hipótesis** | **Variables** |
 |----|----|----|----|
-| PG: ¿en qué porcentaje varía el RMSE del modelo frente a la media histórica y la persistencia? | OG: cuantificar la variación porcentual del RMSE frente a ambas referencias | HG: al menos una combinación reduce el RMSE 1 % o más frente a ambas referencias | VI: atributos financieros, macro y bursátiles; VD: FCL preliminar (t+1) |
-| PE1: ¿qué cobertura, faltantes y hallazgos de calidad presenta el panel? | OE1: construir el panel y cuantificar su cobertura, faltantes y hallazgos de calidad | HE1: no aplica (descriptiva) | Cobertura, faltantes y calidad del panel |
+| PG: ¿en qué porcentaje varía el RMSE del modelo frente a la media histórica y la persistencia? | OG: cuantificar la variación porcentual del RMSE frente a ambas referencias | HG: al menos una combinación reduce el RMSE 1 % o más frente a ambas referencias, en cada moneda | VI: atributos financieros, macro y bursátiles; VD: FCL preliminar (t+1) |
+| PE1: ¿qué cobertura, faltantes y hallazgos de calidad presenta el panel? | OE1: cuantificar la cobertura, los faltantes y los hallazgos de calidad del panel | No aplica: problema descriptivo | Cobertura, faltantes y calidad del panel |
 | PE2: ¿en qué porcentaje varía el RMSE de boosting frente a Ridge? | OE2: cuantificar la variación porcentual del RMSE de boosting frente a Ridge | HE2: boosting reduce el RMSE 1 % o más frente a Ridge | Factor: algoritmo; VD: error de predicción |
-| PE3: ¿en qué porcentaje varía el RMSE al incorporar el bloque macroeconómico? | OE3: cuantificar la variación porcentual del RMSE al incorporar el bloque macroeconómico | HE3: E1 reduce el RMSE frente a E0 | VI: bloque macro; VD: error |
-| PE4: ¿en qué porcentaje varía el RMSE al incorporar el bloque bursátil? | OE4: cuantificar la variación porcentual del RMSE al incorporar el bloque bursátil | HE4: E3 frente a E0 y E2 frente a E1 reducen el RMSE | VI: bloque bursátil; VD: error |
-| PE5: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y bloque? | OE5: medir el aumento porcentual del RMSE al retirar cada atributo y bloque | HE5: existe aporte estable (ΔRMSE de 1 % o más en 4 de 5 años) | VI: atributo o bloque retirado; respuesta: ΔRMSE |
-| PE6: ¿en qué porcentaje varía el RMSE con la selección interna? | OE6: cuantificar la variación porcentual del RMSE con la selección interna | HE6: E4 reduce el RMSE frente a E2 | Factor: conjunto de atributos (E4 y E2); VD: error |
-| PE7: ¿qué combinación logra el menor RMSE y cuánto varía frente a las referencias? | OE7: determinar la combinación de menor RMSE y cuantificar su variación frente a ambas referencias | HE7: la combinación de menor RMSE supera a ambas referencias | Factores: algoritmo y atributos; referencias: media histórica y persistencia |
+| PE3: ¿en qué porcentaje varía el RMSE al incorporar el bloque macroeconómico? | OE3: cuantificar la variación porcentual del RMSE al incorporar el bloque macroeconómico | HE3: E1 reduce el RMSE 1 % o más frente a E0 | VI: bloque macro; VD: error |
+| PE4: ¿en qué porcentaje varía el RMSE al incorporar el bloque bursátil? | OE4: cuantificar la variación porcentual del RMSE al incorporar el bloque bursátil | HE4: E3 frente a E0 y E2 frente a E1 reducen el RMSE 1 % o más | VI: bloque bursátil; VD: error |
+| PE5: ¿en qué porcentaje aumenta el RMSE al retirar cada atributo y bloque? | OE5: medir el aumento porcentual del RMSE al retirar cada atributo y bloque | HE5: al menos un retiro aumenta el RMSE 1 % o más en 4 de 5 años | VI: atributo o bloque retirado; respuesta: ΔRMSE |
+| PE6: ¿en qué porcentaje varía el RMSE con la selección interna, en el panel completo? | OE6: cuantificar la variación porcentual del RMSE con la selección interna, en el panel completo | HE6: E4 reduce el RMSE 1 % o más frente a E2 | Factor: conjunto de atributos (E4 y E2); VD: error |
+| PE7: ¿qué combinación de formulación, algoritmo y atributos logra el menor RMSE y cuánto varía frente a las referencias? | OE7: determinar esa combinación y cuantificar su variación frente a ambas referencias | HE7: la combinación de menor RMSE lo reduce 1 % o más frente a ambas referencias | Factores: algoritmo y atributos; referencias: media histórica y persistencia |
 
 *Nota.* Elaboración propia a partir de la matriz de consistencia del Sprint 09. PG: problema general; OG: objetivo general; VI: variable independiente; VD: variable dependiente; ΔRMSE: aumento del RMSE al retirar el atributo.
 
 #### 1.3.3 Variables
 
-El Cuadro 4 presenta la matriz de operacionalización de las variables. Los Cuadros 5 y 6 detallan cada atributo con su fórmula y fuente, el Cuadro 7 define las variantes de atributos, el Cuadro 8 describe las variables de control y el Cuadro 9 registra las variables del plan inicial que no se pudieron medir. El Cuadro 10 resume los indicadores de evaluación.
+Las variables del estudio se organizan según su papel en la predicción. La variable dependiente es el flujo de caja libre preliminar del ejercicio siguiente, definido como el flujo de caja operativo más la inversión de capital reportada en t+1, en la misma moneda del ejercicio t. Las variables independientes son tres bloques de información del ejercicio t: la información financiera histórica de la empresa, con 19 atributos de endeudamiento, rentabilidad, actividad, flujo operativo, inversión, crecimiento e historia del flujo; la información macroeconómica, con 4 atributos del BCRP; y la información bursátil, con 3 atributos agregados del mercado de valores de Lima. El procedimiento de predicción, que combina la formulación del objetivo, el algoritmo y el conjunto de atributos, es un factor del experimento computacional y no una causa económica intervenida sobre las empresas. La moneda, el año objetivo y el tipo de sector actúan como variables de control: separan los modelos, definen los pliegues temporales y delimitan la población. El RMSE y el MAE miden la precisión de la predicción y no sustituyen al FCL como variable dependiente. El Anexo 1 presenta la matriz de operacionalización, con la definición conceptual y operacional, las dimensiones, los indicadores, la escala de medición y la fuente de cada variable. Los Cuadros 4 y 5 detallan cada atributo con su fórmula y fuente, el Cuadro 6 define las variantes de atributos, el Cuadro 7 describe las variables de control, el Cuadro 8 registra las variables del plan inicial que no se pudieron medir y el Cuadro 9 resume los indicadores de evaluación.
 
 El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago externo son factores del experimento computacional; no representan causas económicas intervenidas sobre las empresas. RMSE y MAE evalúan la predicción y no sustituyen al FCL como variable dependiente. El objetivo es un FCL preliminar y no un FCFF validado; la disponibilidad efectiva de los datos al pronosticar, las revisiones históricas y la escala monetaria no están acreditadas, y un rezago externo no prueba por sí solo disponibilidad real.
 
-**Cuadro 4.** *Operacionalización de variables*
+**Atributos financieros.** La ingeniería de atributos generó 22 predictores: 8 ratios, 4 variaciones y 10 atributos temporales. Se excluyeron tres que son combinaciones lineales exactas de otros (`fcl_activo`, `FCO_mean3_previa` y `FCL_preliminar_mean3_previa`), de modo que E0 usa los 19 del Cuadro 4. Todo denominador debe ser positivo; en caso contrario, el atributo queda faltante y no se imputa en el panel.
 
-| **Variable y papel** | **Definición conceptual** | **Dimensión e indicadores** | **Definición operacional** |
-|----|----|----|----|
-| Información financiera histórica (independiente) | Situación financiera de la empresa | Endeudamiento, rentabilidad y actividad: pasivo/activo, margen neto, rentabilidad sobre activo y rotación del activo | Ratios del ejercicio t según las reglas de ingeniería de atributos existentes |
-| Información financiera histórica (independiente) | Capacidad de generación de efectivo e inversión | Flujo operativo e inversión: FCO/activo, FCO/ingresos y CAPEX/activo | Cocientes del ejercicio t; CAPEX con su signo reportado; reglas de denominadores y faltantes según la implementación |
-| Información financiera histórica (independiente) | Evolución y variabilidad financiera | Crecimiento y memoria temporal: crecimiento de activo e ingresos, cambios de ratios, rezagos 1 a 3 y desviaciones históricas de FCO y FCL preliminar | Construcción por empresa y ejercicio con antecedentes disponibles; ventanas y fórmulas del código y del diccionario vigentes |
-| Información macroeconómica (independiente) | Entorno económico agregado | Actividad económica: crecimiento del PBI real | Variación porcentual anual oficial; año t en el experimento principal y t-1 en la sensibilidad |
-| Información macroeconómica (independiente) | Condiciones de precios, cambio y política monetaria | Precios y condiciones monetarias: inflación Lima dic/dic, tipo de cambio promedio y tasa de referencia promedio | Inflación diciembre/diciembre; promedios mensuales anualizados según el diccionario del BCRP; unión por año |
-| Información bursátil (independiente) | Comportamiento agregado del mercado de valores | Rendimiento, riesgo y negociación: rentabilidad anual del índice, volatilidad diaria anualizada y monto negociado anual en renta variable | Agregaciones del año t según la extracción bursátil; sensibilidad con t-1 |
-| FCL preliminar del siguiente ejercicio (dependiente) | Aproximación al efectivo generado por la operación después de la inversión reportada | Flujo anual futuro de la empresa: objetivo_fcl_t1 | FCO(t+1) + CAPEX reportado(t+1); misma empresa, ejercicio consecutivo exacto y misma moneda; inválido si el CAPEX es positivo; objetivo no imputado |
-
-*Nota.* Elaboración propia a partir de la matriz de operacionalización de variables del Sprint 09 (propuesta para revisión académica). Unidad de análisis: empresa-ejercicio; horizonte: un ejercicio; soles y dólares se analizan por separado. FCO: flujo de caja operativo; CAPEX: inversión de capital.
-
-**Atributos financieros.** La ingeniería de atributos generó 22 predictores: 8 ratios, 4 variaciones y 10 atributos temporales. Se excluyeron tres que son combinaciones lineales exactas de otros (`fcl_activo`, `FCO_mean3_previa` y `FCL_preliminar_mean3_previa`), de modo que E0 usa los 19 del Cuadro 5. Todo denominador debe ser positivo; en caso contrario, el atributo queda faltante y no se imputa en el panel.
-
-**Cuadro 5.** *Atributos financieros de la variante E0 (19)*
+**Cuadro 4.** *Atributos financieros de la variante E0 (19)*
 
 | **N.º** | **Atributo** | **Fórmula** | **Unidad** | **Grupo** |
 |----|----|----|----|----|
@@ -219,9 +191,9 @@ El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago 
 
 *Nota.* Elaboración propia a partir de `reports/diccionario_features.md` y `reports/sprint_09/protocolo.json`. FCL: FCL preliminar = FCO + CAPEX reportado, invalidado si el CAPEX de su año es positivo. Los valores monetarios conservan la moneda y escala reportadas.
 
-**Atributos externos.** Las series macroeconómicas se obtienen de la API de BCRPData y las bursátiles de series de la Bolsa de Valores de Lima distribuidas por el BCRP. Se unen al panel por año y son iguales para todas las empresas de un mismo ejercicio (Cuadro 6).
+**Atributos externos.** Las series macroeconómicas se obtienen de la API de BCRPData y las bursátiles de series de la Bolsa de Valores de Lima distribuidas por el BCRP. Se unen al panel por año y son iguales para todas las empresas de un mismo ejercicio (Cuadro 5).
 
-**Cuadro 6.** *Atributos macroeconómicos y bursátiles*
+**Cuadro 5.** *Atributos macroeconómicos y bursátiles*
 
 | **Bloque** | **Atributo** | **Serie de origen** | **Transformación anual** | **Unidad** |
 |----|----|----|----|----|
@@ -235,11 +207,11 @@ El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago 
 
 *Nota.* Elaboración propia a partir de `reports/diccionario_macroeconomia_bcrp.csv` y `reports/bursatil_diccionario_indicadores.csv`. Las series son la versión revisada consultada, no versiones históricas; su fecha efectiva de publicación no está verificada.
 
-**Cuadro 7.** *Variantes de atributos del experimento*
+**Cuadro 6.** *Variantes de atributos del experimento*
 
 | **Variante** | **Composición** | **N.º de atributos** | **Contraste que permite** |
 |----|----|----|----|
-| E0 | Financieros (Cuadro 5) | 19 | Línea base con información de la empresa |
+| E0 | Financieros (Cuadro 4) | 19 | Línea base con información de la empresa |
 | E1 | E0 + 4 macroeconómicos | 23 | Aporte macroeconómico (E1 frente a E0) |
 | E2 | E1 + 3 bursátiles | 26 | Aporte bursátil sobre E1 y conjunto completo |
 | E3 | E0 + 3 bursátiles | 22 | Aporte bursátil (E3 frente a E0) |
@@ -248,7 +220,7 @@ El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago 
 
 *Nota.* Elaboración propia a partir del informe del Sprint 09. En E4 se aplica eliminación hacia atrás con los hiperparámetros de E2 congelados; una retirada se acepta si reduce el error en al menos 1 % en 2 de 3 años internos, con un máximo de 5 retiradas, y luego se reajustan los hiperparámetros.
 
-**Cuadro 8.** *Variables de control y de identificación*
+**Cuadro 7.** *Variables de control y de identificación*
 
 | **Variable** | **Uso en el estudio** | **Tratamiento** |
 |----|----|----|
@@ -261,7 +233,7 @@ El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago 
 
 *Nota.* Elaboración propia a partir de `reports/diccionario_features.md`, el Sprint 07 y `src/alineacion_investigacion.py`.
 
-**Cuadro 9.** *Variables del plan inicial que no se pudieron medir*
+**Cuadro 8.** *Variables del plan inicial que no se pudieron medir*
 
 | **Variable planeada** | **Situación en el repositorio** | **Implicancia** |
 |----|----|----|
@@ -274,7 +246,7 @@ El algoritmo (Ridge o boosting), el conjunto de atributos (E0 a E4) y el rezago 
 
 *Nota.* Elaboración propia a partir de `reports/sprint_09/alineacion_investigacion/informe_alineacion.md` y `viabilidad_pendientes.md`.
 
-**Cuadro 10.** *Indicadores de evaluación*
+**Cuadro 9.** *Indicadores de evaluación*
 
 | **Indicador** | **Cálculo o medición** | **Interpretación** |
 |----|----|----|
@@ -302,7 +274,7 @@ Se trabaja con dos poblaciones de análisis. En los Sprints 06 a 09 se usa el pa
 
 **Fuentes e instrumentos.**
 
-**Cuadro 11.** *Fuentes de datos e instrumentos de recolección*
+**Cuadro 10.** *Fuentes de datos e instrumentos de recolección*
 
 | **Fuente** | **Contenido** | **Instrumento** | **Originales conservados** |
 |----|----|----|----|
@@ -316,9 +288,9 @@ Se trabaja con dos poblaciones de análisis. En los Sprints 06 a 09 se usa el pa
 
 **Procedimiento.**
 
-El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pruebas automatizadas. El Cuadro 12 resume las fases en el orden en que se realizaron.
+El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pruebas automatizadas. El Cuadro 11 resume las fases en el orden en que se realizaron.
 
-**Cuadro 12.** *Fases del procedimiento de investigación*
+**Cuadro 11.** *Fases del procedimiento de investigación*
 
 | **Fase** | **Actividad** | **Producto** | **Evidencia en el repositorio** |
 |----|----|----|----|
@@ -340,9 +312,9 @@ El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pr
 
 **Preprocesamiento.** La imputación de faltantes por mediana y la estandarización se ajustan solo con los datos de entrenamiento de cada pliegue y se aplican después a las filas de validación. No se eliminan filas por datos faltantes, no se imputa el objetivo y no se convierten monedas.
 
-**Formulaciones del objetivo.** El experimento final compara tres maneras de predecir el FCL(t+1), descritas en el Cuadro 13. En todas, la predicción se reconstruye en unidades monetarias antes de calcular el error.
+**Formulaciones del objetivo.** El experimento final compara tres maneras de predecir el FCL(t+1), descritas en el Cuadro 12. En todas, la predicción se reconstruye en unidades monetarias antes de calcular el error.
 
-**Cuadro 13.** *Formulaciones del objetivo de predicción*
+**Cuadro 12.** *Formulaciones del objetivo de predicción*
 
 | **Formulación** | **Qué aprende el modelo** | **Predicción final** | **Observación** |
 |----|----|----|----|
@@ -354,9 +326,9 @@ El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pr
 
 **Modelos y referencias.** Se comparan la regresión Ridge (Hoerl & Kennard, 1970), el boosting de gradiente con histogramas (Friedman, 2001; Pedregosa et al., 2011), con pérdida cuadrática y con pérdida absoluta, y dos referencias ingenuas: la persistencia, que repite el FCL(t), y la media histórica de la empresa. En total, el experimento final evalúa 38 procedimientos por moneda.
 
-**Hiperparámetros.** Las rejillas se fijaron antes de ejecutar y son iguales para todas las variantes (Cuadro 14). La selección se hace con el promedio simple del RMSE monetario de los años internos.
+**Hiperparámetros.** Las rejillas se fijaron antes de ejecutar y son iguales para todas las variantes (Cuadro 13). La selección se hace con el promedio simple del RMSE monetario de los años internos.
 
-**Cuadro 14.** *Espacio de búsqueda de hiperparámetros*
+**Cuadro 13.** *Espacio de búsqueda de hiperparámetros*
 
 | **Modelo** | **Hiperparámetro** | **Valores** | **Valores fijos** |
 |----|----|----|----|
@@ -375,9 +347,9 @@ El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pr
 
 **Sensibilidades.** Se evalúan dos sensibilidades fijadas de antemano: el rezago t−1 de los siete atributos externos y la exclusión de la empresa dominante en el error, sin reajustar el modelo. Además, la mejora del dataset estableció un corte operativo al 30 de abril de t+1 para verificar qué insumos estaban publicados al pronosticar.
 
-**Procedimientos complementarios.** Después del experimento final se evaluaron alternativas para reducir el error o medir la incertidumbre, con la misma validación y la misma regla (Cuadro 15).
+**Procedimientos complementarios.** Después del experimento final se evaluaron alternativas para reducir el error o medir la incertidumbre, con la misma validación y la misma regla (Cuadro 14).
 
-**Cuadro 15.** *Procedimientos complementarios evaluados*
+**Cuadro 14.** *Procedimientos complementarios evaluados*
 
 | **Código** | **Procedimiento** | **Comparador** | **Resultado principal** |
 |----|----|----|----|
@@ -396,9 +368,9 @@ El trabajo se ejecutó por fases, cada una con su código, sus reportes y sus pr
 
 **Validez y reproducibilidad.**
 
-El Cuadro 16 presenta las amenazas a la validez y los controles aplicados, y el Cuadro 17 vincula cada objetivo con su método y evidencia.
+El Cuadro 15 presenta las amenazas a la validez y los controles aplicados, y el Cuadro 16 vincula cada objetivo con su método y evidencia.
 
-**Cuadro 16.** *Amenazas a la validez y controles*
+**Cuadro 15.** *Amenazas a la validez y controles*
 
 | **Amenaza** | **Descripción** | **Control aplicado** |
 |----|----|----|
@@ -414,7 +386,7 @@ El Cuadro 16 presenta las amenazas a la validez y los controles aplicados, y el 
 
 El código, los datos originales con sus huellas SHA-256, los reportes y las pruebas automatizadas están versionados en el repositorio del proyecto (RicardoVillena/tesis-flujo-caja-ia). Los experimentos se ejecutaron con Python 3.12, scikit-learn 1.9.1, NumPy 2.5.4 y pandas 3.0.6. En la auditoría de reproducibilidad, 151 de 154 pruebas pasaron (los 3 fallos son históricos de integridad) y 4.582 huellas de archivos coincidieron. No se conservan modelos serializados: los resultados se reproducen volviendo a ejecutar los notebooks y scripts.
 
-**Cuadro 17.** *Vinculación entre objetivos, método y evidencia*
+**Cuadro 16.** *Vinculación entre objetivos, método y evidencia*
 
 | **Objetivo** | **Método** | **Evidencia en el repositorio** | **Criterio de logro** |
 |----|----|----|----|
@@ -441,9 +413,9 @@ En el pronóstico directo del FCL, Zhu et al. (2022) propusieron una red neurona
 
 En variables cercanas, Özlem y Tan (2022) mostraron que XGBoost supera a la regresión lineal, k-NN y SVR al predecir la tenencia de efectivo en Borsa Istanbul. Yang (2025) obtuvo un R2 de 0,411 con un híbrido CNN-LSTM sobre más de 54.000 observaciones de empresas chinas, y Singh y Gupta (2025) reportaron mejoras de hasta 30 % al combinar modelos de series de tiempo y ensambles con indicadores económicos externos. Mishra y Pattnaik (2026) y Jiang (2025) aplican SHAP y LIME al pronóstico de precios de acciones. En una economía emergente, Shawakha (2025) comparó un modelo de árboles potenciados con GMM para predecir flujos de caja futuros a partir de flujos operativos y utilidades pasados de doce empresas industriales de la Bolsa de Palestina (2014-2021). El modelo no lineal mostró un alto poder predictivo, mientras que GMM no arrojó resultados estadísticamente significativos.
 
-El Cuadro 18 compara los antecedentes. Ninguno aborda el FCL de empresas peruanas con datos de la SMV, ni contrasta de forma sistemática los modelos con referencias ingenuas bajo una regla de decisión fijada de antemano. Esa es la brecha que esta tesis busca cubrir: aporta un panel reproducible, un diagnóstico de la calidad del dato, la comparación con la media histórica y la persistencia y la medición del aporte de los bloques macroeconómico y bursátil.
+El Cuadro 17 compara los antecedentes. Ninguno aborda el FCL de empresas peruanas con datos de la SMV, ni contrasta de forma sistemática los modelos con referencias ingenuas bajo una regla de decisión fijada de antemano. Esa es la brecha que esta tesis busca cubrir: aporta un panel reproducible, un diagnóstico de la calidad del dato, la comparación con la media histórica y la persistencia y la medición del aporte de los bloques macroeconómico y bursátil.
 
-**Cuadro 18.** *Comparación de antecedentes*
+**Cuadro 17.** *Comparación de antecedentes*
 
 | **Estudio** | **Enfoque y datos** | **Resultado o evidencia** | **Límite y pertinencia** |
 |----|----|----|----|
@@ -620,3 +592,33 @@ Yang, A. (2025). Big data-driven corporate financial forecasting and decision su
 Zhu, L., Yan, M., & Bai, L. (2022). Prediction of enterprise free cash flow based on a backpropagation neural network model of the improved genetic algorithm. *Information, 13*(4), Article 172. https://doi.org/10.3390/info13040172
 
 Zou, H., & Hastie, T. (2005). Regularization and variable selection via the elastic net. *Journal of the Royal Statistical Society: Series B, 67*(2), 301-320.
+
+## ANEXOS
+
+**Anexo 1.** *Matriz de operacionalización de variables*
+
+| **Variable** | **Definición conceptual** | **Definición operacional** | **Dimensiones** | **Indicadores** | **Escala de medición** | **Fuente** |
+|----|----|----|----|----|----|----|
+| V. independiente 1: información financiera histórica | Magnitudes de los estados financieros de la empresa que describen su situación, su generación de efectivo y su evolución | Atributos de cada empresa-ejercicio t calculados de los estados financieros anuales individuales; si el denominador no es positivo, el atributo queda faltante | Endeudamiento | Pasivo total / activo total | Razón | SMV |
+|  |  |  | Rentabilidad | Utilidad neta / ingresos; utilidad neta / activo total | Razón | SMV |
+|  |  |  | Actividad | Ingresos / activo total | Razón | SMV |
+|  |  |  | Flujo operativo e inversión | FCO / activo total; FCO / ingresos; −CAPEX / activo total | Razón | SMV |
+|  |  |  | Crecimiento y variación | Crecimiento del activo y de los ingresos; cambio del FCO y del FCL sobre el activo previo | Razón | SMV |
+|  |  |  | Historia y volatilidad del flujo | FCO y FCL de t−1 a t−3; desviación estándar de FCO y FCL en los tres años previos | Razón | SMV |
+| V. independiente 2: información macroeconómica | Condiciones económicas agregadas del país, comunes a todas las empresas en un mismo ejercicio | Variaciones y promedios anuales de series oficiales del BCRP, unidos al panel por año (t; t−1 en la sensibilidad) | Actividad económica | Crecimiento del PBI real (%) | Razón | BCRPData |
+|  |  |  | Precios | Inflación de Lima Metropolitana, diciembre a diciembre (%) | Razón | BCRPData |
+|  |  |  | Condiciones cambiarias y monetarias | Tipo de cambio interbancario promedio (S/ por US$); tasa de referencia promedio (%) | Razón | BCRPData |
+| V. independiente 3: información bursátil | Comportamiento agregado del mercado de renta variable peruano | Agregaciones anuales de series de la Bolsa de Valores de Lima distribuidas por el BCRP, unidas al panel por año (t; t−1 en la sensibilidad) | Rendimiento | Rentabilidad anual del índice general (%) | Razón | BVL, vía BCRPData |
+|  |  |  | Riesgo | Volatilidad diaria anualizada del índice (%) | Razón | BVL, vía BCRPData |
+|  |  |  | Negociación | Monto anual negociado en renta variable (millones de S/) | Razón | BVL, vía BCRPData |
+| V. dependiente: FCL preliminar del ejercicio siguiente | Efectivo generado por la operación de la empresa después de la inversión de capital reportada | FCO(t+1) + CAPEX reportado(t+1), misma empresa, ejercicio consecutivo y misma moneda; inválido si el CAPEX es positivo; no se imputa | Flujo futuro | FCL preliminar en t+1, en la moneda reportada | Razón | SMV |
+|  |  |  | Precisión de la predicción | RMSE anual medio; MAE anual medio; variación porcentual del RMSE frente al comparador; años con menor RMSE; aumento porcentual del RMSE al retirar un atributo o bloque | Razón | Validación temporal anidada 2017–2021 |
+| Factor del experimento: procedimiento de predicción | Combinación de método y datos con la que se genera la predicción | Opciones fijadas en el protocolo antes de ejecutar los experimentos | Formulación del objetivo | Directa; corrección de persistencia; relativa al activo | Nominal | Protocolo del experimento |
+|  |  |  | Algoritmo | Ridge; boosting con pérdida cuadrática; boosting con pérdida absoluta | Nominal | Protocolo del experimento |
+|  |  |  | Conjunto de atributos | E0 a E4; externos rezagados (t−1) | Nominal | Protocolo del experimento |
+|  |  |  | Referencia de comparación | Media histórica; persistencia | Nominal | Protocolo del experimento |
+| Variables de control | Características que separan los modelos y delimitan la población | Campos de identificación del panel; no ingresan a la matriz predictiva | Moneda | Soles; dólares | Nominal | SMV |
+|  |  |  | Año objetivo | Ejercicio t+1 (2006–2025) | Intervalo | SMV |
+|  |  |  | Tipo de sector | Clasificación sectorial de la SMV (se excluyen bancos, seguros, financieras y AFP) | Nominal | SMV |
+
+*Nota.* Elaboración propia a partir del diccionario de atributos, los diccionarios del BCRP y de la BVL y el protocolo del experimento final del repositorio del proyecto. FCO: flujo de caja operativo; CAPEX: inversión de capital; FCL: flujo de caja libre preliminar; RMSE: raíz del error cuadrático medio; MAE: error absoluto medio. Soles y dólares se analizan por separado.
